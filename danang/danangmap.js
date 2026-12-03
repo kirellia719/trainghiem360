@@ -35,6 +35,11 @@
         enableKeyboardNavigation: true
     };
 
+    const MAP_FILL = "#FFFFFF";
+    const MAP_HOVER_FILL = "#F8E8E8";
+    const MAP_ACTIVE_FILL = "#A51F2B";
+    const MAP_BORDER = "rgba(48, 41, 39, 0.35)";
+
     // =====================================================
     // 2. LẤY PHẦN TỬ HTML
     // =====================================================
@@ -47,10 +52,6 @@
     const infoPanel = document.getElementById("infoPanel");
     const provinceInfo = document.getElementById("provinceInfo");
     const closePanel = document.getElementById("closePanel");
-
-    const zoomInButton = document.getElementById("zoomIn");
-    const zoomOutButton = document.getElementById("zoomOut");
-    const resetButton = document.getElementById("resetZoom");
 
     if (!mapObject || !wrapper) {
         console.error(
@@ -66,6 +67,7 @@
     let svgDocument = null;
     let svgElement = null;
     let transformGroup = null;
+    let mapInitialized = false;
 
     let renderedScale = 1;
     let renderedTranslateX = 0;
@@ -78,6 +80,7 @@
     let translateY = 0;
 
     let activeProvinceId = null;
+    let hoveredProvinceId = null;
     let highlightedPath = null;
 
     let isDragging = false;
@@ -178,6 +181,23 @@
                 /^VN\d+$/i.test(id) ||
                 Boolean(PROVINCES[id])
             );
+        });
+    }
+
+    function styleMap() {
+        if (!svgElement) return;
+
+        svgElement
+            .querySelectorAll("path:not([id])")
+            .forEach(path => {
+                path.style.display = "none";
+            });
+
+        getProvincePaths().forEach(path => {
+            path.dataset.baseFill = MAP_FILL;
+            path.style.fill = MAP_FILL;
+            path.style.stroke = MAP_BORDER;
+            path.style.strokeWidth = "1.5";
         });
     }
 
@@ -330,23 +350,37 @@
     // 6. TÊN TỈNH TRÊN BẢN ĐỒ
     // =====================================================
 
-    function showProvinceLabel(provinceId) {
+    function renderProvinceLabels() {
         if (!svgDocument) return;
 
-        const labels = svgDocument.querySelectorAll(
-            "#province-labels .province-label"
-        );
+        svgDocument
+            .querySelectorAll("#province-labels .province-label")
+            .forEach(label => {
+                const id = label.getAttribute("data-province-id");
 
-        labels.forEach(label => {
-            const isSelected =
-                provinceId !== null &&
-                label.getAttribute("data-province-id") === provinceId;
+                const isActive =
+                    activeProvinceId !== null &&
+                    id === String(activeProvinceId);
 
-            label.setAttribute(
-                "display",
-                isSelected ? "inline" : "none"
-            );
-        });
+                const isHovered =
+                    hoveredProvinceId !== null &&
+                    id === String(hoveredProvinceId);
+
+                label.setAttribute(
+                    "display",
+                    isActive || isHovered ? "inline" : "none"
+                );
+
+                label.setAttribute(
+                    "fill",
+                    isActive ? "#FFFDF7" : "#801B25"
+                );
+
+                label.setAttribute(
+                    "stroke",
+                    isActive ? "#801B25" : "#FFFDF7"
+                );
+            });
     }
 
     function addProvinceLabels() {
@@ -408,9 +442,9 @@
             label.setAttribute("font-family", "Arial, sans-serif");
             label.setAttribute("font-weight", "600");
 
-            label.setAttribute("fill", "#334155");
+            label.setAttribute("fill", "#FFFDF7");
 
-            label.setAttribute("stroke", "#ffffff");
+            label.setAttribute("stroke", "#801B25");
             label.setAttribute("stroke-width", "2.5");
             label.setAttribute("paint-order", "stroke");
             label.setAttribute("stroke-linejoin", "round");
@@ -423,7 +457,7 @@
         transformGroup.appendChild(labelGroup);
 
         // Bình thường không hiển thị tên tỉnh.
-        showProvinceLabel(null);
+        renderProvinceLabels();
     }
 
     // =====================================================
@@ -481,6 +515,8 @@
     }
 
     function initializeMap() {
+        if (mapInitialized) return;
+
         try {
             svgDocument = mapObject.contentDocument;
 
@@ -505,15 +541,18 @@
 
             createTransformGroup();
             addProvinceLabels();
+            styleMap();
 
             setupProvinceInteractions();
-            setupMapControls();
             setupSearch();
             setupPanel();
             setupPanAndZoom();
 
             applyTransform(false);
             updateCursor();
+
+            mapInitialized = true;
+            openProvinceFromUrl();
 
             console.info("[MapZoom] Bản đồ đã sẵn sàng.");
         } catch (error) {
@@ -522,6 +561,20 @@
                 error
             );
         }
+    }
+
+    function openProvinceFromUrl() {
+        const rawId = new URLSearchParams(window.location.search).get("xa");
+
+        if (rawId === null) return;
+
+        const id = Number(rawId);
+
+        if (!Number.isInteger(id) || !PROVINCES[id]) return;
+        if (!svgDocument.getElementById(id)) return;
+        if (String(activeProvinceId) === String(id)) return;
+
+        requestAnimationFrame(() => selectProvince(id));
     }
 
     // =====================================================
@@ -546,14 +599,21 @@
 
             path.addEventListener("mouseenter", () => {
                 if (path !== highlightedPath) {
-                    path.style.filter = "brightness(1.08)";
+                    path.style.fill = MAP_HOVER_FILL;
                 }
+
+                hoveredProvinceId = path.id;
+                renderProvinceLabels();
             });
 
             path.addEventListener("mouseleave", () => {
                 if (path !== highlightedPath) {
-                    path.style.filter = "";
+                    path.style.fill =
+                        path.dataset.baseFill || MAP_FILL;
                 }
+
+                hoveredProvinceId = null;
+                renderProvinceLabels();
             });
         });
     }
@@ -578,13 +638,14 @@
         if (!path) return;
 
         if (path.dataset.originalFill === undefined) {
-            path.dataset.originalFill = path.style.fill;
+            path.dataset.originalFill =
+                path.dataset.baseFill || path.style.fill;
             path.dataset.originalStroke = path.style.stroke;
             path.dataset.originalStrokeWidth = path.style.strokeWidth;
         }
 
-        path.style.fill = "#FACC15";
-        path.style.stroke = "#B45309";
+        path.style.fill = MAP_ACTIVE_FILL;
+        path.style.stroke = "#801B25";
         path.style.strokeWidth = "2";
         path.style.paintOrder = "stroke";
 
@@ -607,10 +668,14 @@
         activeProvinceId = id;
 
         highlightProvince(path);
-        showProvinceLabel(id);
+        renderProvinceLabels();
 
         showInfo(id, path);
         zoomToProvince(path);
+
+        const url = new URL(window.location.href);
+        url.searchParams.set("xa", id);
+        window.history.replaceState(null, "", url);
     }
 
     // =====================================================
@@ -742,6 +807,12 @@
                 .join("")}
 
                 </div>
+
+                <a href="/danang/xa-phuong.html?id=${encodeURIComponent(id)}"
+                    class="flex items-center justify-between gap-2 rounded-xl bg-vietnam-cream px-3.5 py-3 text-sm font-bold text-vietnam-red transition hover:bg-vietnam-light">
+                    <span>Xem hồ sơ đầy đủ</span>
+                    <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
+                </a>
             </div>
         `;
 
@@ -1065,26 +1136,6 @@
         applyTransform();
     }
 
-    function zoomIn() {
-        const rect = getWrapperRect();
-
-        zoomAt(
-            rect.left + rect.width / 2,
-            rect.top + rect.height / 2,
-            scale * CONFIG.zoomStep
-        );
-    }
-
-    function zoomOut() {
-        const rect = getWrapperRect();
-
-        zoomAt(
-            rect.left + rect.width / 2,
-            rect.top + rect.height / 2,
-            scale / CONFIG.zoomStep
-        );
-    }
-
     function zoomTo(options = {}) {
         const nextScale = clamp(
             Number(options.scale ?? CONFIG.provinceScale.desktop),
@@ -1203,6 +1254,7 @@
         translateY = 0;
 
         activeProvinceId = null;
+        hoveredProvinceId = null;
 
         highlightProvince(null);
         hideInfo();
@@ -1213,17 +1265,7 @@
         }
 
         applyTransform();
-        showProvinceLabel(null);
-    }
-
-    // =====================================================
-    // 13. NÚT ĐIỀU KHIỂN BẢN ĐỒ
-    // =====================================================
-
-    function setupMapControls() {
-        zoomInButton?.addEventListener("click", zoomIn);
-        zoomOutButton?.addEventListener("click", zoomOut);
-        resetButton?.addEventListener("click", resetMap);
+        renderProvinceLabels();
     }
 
     // =====================================================

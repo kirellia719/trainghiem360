@@ -11,10 +11,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
     const currentPage = getCurrentPage();
 
-    console.log(currentPage);
-
-
-
     // Tô màu liên kết của trang hiện tại.
     document.querySelectorAll('.nav-link, .mobile-nav-link').forEach(function (link) {
         const href = link.getAttribute('href');

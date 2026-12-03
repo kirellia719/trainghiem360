@@ -1,0 +1,560 @@
+{
+  "1": {
+    "name": "Phường Hải Châu",
+    "lat": 16.079737,
+    "lng": 108.215988,
+    "display": "Phường Hải Châu, Thành phố Đà Nẵng, 50206, Việt Nam"
+  },
+  "2": {
+    "name": "Phường Hòa Cường",
+    "lat": 16.041629,
+    "lng": 108.21753,
+    "display": "Phường Hòa Cường, Thành phố Đà Nẵng, 50219, Việt Nam"
+  },
+  "3": {
+    "name": "Phường Thanh Khê",
+    "lat": 16.071571,
+    "lng": 108.209303,
+    "display": "Đà Nẵng, Đường Hải Phòng, Tổ dân phố 13 Tân Chính, Phường Thanh Khê, Thành phố Đà Nẵng, 50316, Việt Nam"
+  },
+  "4": {
+    "name": "Phường An Khê",
+    "lat": 16.049953,
+    "lng": 108.185536,
+    "display": "Phường An Khê, Thành phố Đà Nẵng, 50309, Việt Nam"
+  },
+  "5": {
+    "name": "Phường An Hải",
+    "lat": 16.070062,
+    "lng": 108.236422,
+    "display": "Phường An Hải, Thành phố Đà Nẵng, 50413, Việt Nam"
+  },
+  "6": {
+    "name": "Phường Sơn Trà",
+    "lat": 16.102173,
+    "lng": 108.248582,
+    "display": "Phường Sơn Trà, Thành phố Đà Nẵng, 50414, Việt Nam"
+  },
+  "7": {
+    "name": "Phường Ngũ Hành Sơn",
+    "lat": 16.010798,
+    "lng": 108.253178,
+    "display": "Phường Ngũ Hành Sơn, Hội An, Thành phố Đà Nẵng, 50510, Việt Nam"
+  },
+  "8": {
+    "name": "Phường Hòa Khánh",
+    "lat": 16.050269,
+    "lng": 108.15464,
+    "display": "Phường Hòa Khánh, Thành phố Đà Nẵng, 50613, Việt Nam"
+  },
+  "9": {
+    "name": "Phường Hải Vân",
+    "lat": 16.1348,
+    "lng": 108.114855,
+    "display": "Phường Hải Vân, Thành phố Đà Nẵng, 50611, Việt Nam"
+  },
+  "10": {
+    "name": "Phường Liên Chiểu",
+    "lat": 16.076707,
+    "lng": 108.139244,
+    "display": "Phường Liên Chiểu, Thành phố Đà Nẵng, 50612, Việt Nam"
+  },
+  "11": {
+    "name": "Phường Cẩm Lệ",
+    "lat": 16.015305,
+    "lng": 108.201309,
+    "display": "Phường Cẩm Lệ, Thành phố Đà Nẵng, 50712, Việt Nam"
+  },
+  "12": {
+    "name": "Phường Hòa Xuân",
+    "lat": 16.004949,
+    "lng": 108.220449,
+    "display": "Phường Hòa Xuân, Hội An, Thành phố Đà Nẵng, 50707, Việt Nam"
+  },
+  "13": {
+    "name": "Phường Tam Kỳ",
+    "lat": 15.563794,
+    "lng": 108.482196,
+    "display": "Phường Tam Kỳ, Tam Kỳ, Thành phố Đà Nẵng, 51119, Việt Nam"
+  },
+  "14": {
+    "name": "Phường Quảng Phú",
+    "lat": 15.598396,
+    "lng": 108.496264,
+    "display": "Phường Quảng Phú, Tam Kỳ, Thành phố Đà Nẵng, 51120, Việt Nam"
+  },
+  "15": {
+    "name": "Phường Hương Trà",
+    "lat": 15.559363,
+    "lng": 108.509749,
+    "display": "Phường Hương Trà, Tam Kỳ, Thành phố Đà Nẵng, 51122, Việt Nam"
+  },
+  "16": {
+    "name": "Phường Bàn Thạch",
+    "lat": 15.585247,
+    "lng": 108.467209,
+    "display": "Phường Bàn Thạch, Tam Kỳ, Thành phố Đà Nẵng, 51121, Việt Nam"
+  },
+  "17": {
+    "name": "Phường Điện Bàn",
+    "lat": 15.889179,
+    "lng": 108.249252,
+    "display": "Phường Điện Bàn, Thành phố Đà Nẵng, 51426, Việt Nam"
+  },
+  "18": {
+    "name": "Phường Điện Bàn Đông",
+    "lat": 15.931622,
+    "lng": 108.270311,
+    "display": "Phường Điện Bàn Đông, Hội An, Thành phố Đà Nẵng, 51427, Việt Nam"
+  },
+  "19": {
+    "name": "Phường An Thắng",
+    "lat": 15.905997,
+    "lng": 108.22537,
+    "display": "Phường An Thắng, Hội An, Thành phố Đà Nẵng, 51428, Việt Nam"
+  },
+  "20": {
+    "name": "Phường Điện Bàn Bắc",
+    "lat": 15.931924,
+    "lng": 108.194358,
+    "display": "Phường Điện Bàn Bắc, Hội An, Thành phố Đà Nẵng, 51429, Việt Nam"
+  },
+  "21": {
+    "name": "Phường Hội An",
+    "lat": 15.879426,
+    "lng": 108.332543,
+    "display": "Phường Hội An, Hội An, Thành phố Đà Nẵng, 51319, Việt Nam"
+  },
+  "22": {
+    "name": "Phường Hội An Đông",
+    "lat": 15.878608,
+    "lng": 108.363978,
+    "display": "Phường Hội An Đông, Hội An, Thành phố Đà Nẵng, 51320, Việt Nam"
+  },
+  "23": {
+    "name": "Phường Hội An Tây",
+    "lat": 15.897364,
+    "lng": 108.31088,
+    "display": "Phường Hội An Tây, Hội An, Thành phố Đà Nẵng, 51321, Việt Nam"
+  },
+  "24": {
+    "name": "Xã Hòa Vang",
+    "lat": 15.970357,
+    "lng": 108.028329,
+    "display": "Xã Hòa Vang, Thành phố Đà Nẵng, 50817, Việt Nam"
+  },
+  "25": {
+    "name": "Xã Hòa Tiến",
+    "lat": 15.960125,
+    "lng": 108.132419,
+    "display": "Xã Hòa Tiến, Thành phố Đà Nẵng, 50814, Việt Nam"
+  },
+  "26": {
+    "name": "Xã Bà Nà",
+    "lat": 16.050204,
+    "lng": 108.023974,
+    "display": "Xã Bà Nà, Thành phố Đà Nẵng, 50818, Việt Nam"
+  },
+  "27": {
+    "name": "Xã Núi Thành",
+    "lat": 15.434206,
+    "lng": 108.655926,
+    "display": "Xã Núi Thành, Thành phố Đà Nẵng, 52806, Việt Nam"
+  },
+  "28": {
+    "name": "Xã Tam Mỹ",
+    "lat": 15.367367,
+    "lng": 108.554974,
+    "display": "Xã Tam Mỹ, Thành phố Đà Nẵng, 52823, Việt Nam"
+  },
+  "29": {
+    "name": "Xã Tam Anh",
+    "lat": 15.483135,
+    "lng": 108.570601,
+    "display": "Xã Tam Anh, Thành phố Đà Nẵng, 52824, Việt Nam"
+  },
+  "30": {
+    "name": "Xã Đức Phú",
+    "lat": 15.44336,
+    "lng": 108.497162,
+    "display": "Xã Đức Phú, Thành phố Đà Nẵng, 52825, Việt Nam"
+  },
+  "31": {
+    "name": "Xã Tam Xuân",
+    "lat": 15.534568,
+    "lng": 108.548534,
+    "display": "Xã Tam Xuân, Thành phố Đà Nẵng, 52826, Việt Nam"
+  },
+  "32": {
+    "name": "Xã Tây Hồ",
+    "lat": 15.588755,
+    "lng": 108.376854,
+    "display": "Xã Tây Hồ, Thành phố Đà Nẵng, 52717, Việt Nam"
+  },
+  "33": {
+    "name": "Xã Chiên Đàn",
+    "lat": 15.551756,
+    "lng": 108.414456,
+    "display": "Xã Chiên Đàn, Thành phố Đà Nẵng, 52718, Việt Nam"
+  },
+  "34": {
+    "name": "Xã Phú Ninh",
+    "lat": 15.471583,
+    "lng": 108.431892,
+    "display": "Xã Phú Ninh, Thành phố Đà Nẵng, 52719, Việt Nam"
+  },
+  "35": {
+    "name": "Xã Lãnh Ngọc",
+    "lat": 15.443998,
+    "lng": 108.202747,
+    "display": "Xã Lãnh Ngọc, Thành phố Đà Nẵng, 52621, Việt Nam"
+  },
+  "36": {
+    "name": "Xã Tiên Phước",
+    "lat": 15.500384,
+    "lng": 108.335718,
+    "display": "Xã Tiên Phước, Thành phố Đà Nẵng, 52622, Việt Nam"
+  },
+  "37": {
+    "name": "Xã Thạnh Bình",
+    "lat": 15.43957,
+    "lng": 108.323362,
+    "display": "Xã Thạnh Bình, Thành phố Đà Nẵng, 52623, Việt Nam"
+  },
+  "38": {
+    "name": "Xã Sơn Cẩm Hà",
+    "lat": 15.537983,
+    "lng": 108.255497,
+    "display": "Xã Sơn Cẩm Hà, Thành phố Đà Nẵng, 52624, Việt Nam"
+  },
+  "39": {
+    "name": "Xã Trà Liên",
+    "lat": 15.339842,
+    "lng": 108.373534,
+    "display": "Xã Trà Liên, Thành phố Đà Nẵng, 52519, Việt Nam"
+  },
+  "40": {
+    "name": "Xã Trà Giáp",
+    "lat": 15.198917,
+    "lng": 108.24832,
+    "display": "Xã Trà Giáp, Thành phố Đà Nẵng, 52517, Việt Nam"
+  },
+  "41": {
+    "name": "Xã Trà Tân",
+    "lat": 15.256506,
+    "lng": 108.182481,
+    "display": "Xã Trà Tân, Thành phố Đà Nẵng, 52511, Việt Nam"
+  },
+  "42": {
+    "name": "Xã Trà Đốc",
+    "lat": 15.352465,
+    "lng": 108.063727,
+    "display": "Xã Trà Đốc, Thành phố Đà Nẵng, 52509, Việt Nam"
+  },
+  "43": {
+    "name": "Xã Trà My",
+    "lat": 15.339287,
+    "lng": 108.220196,
+    "display": "Xã Trà My, Thành phố Đà Nẵng, 52506, Việt Nam"
+  },
+  "44": {
+    "name": "Xã Nam Trà My",
+    "lat": 15.125431,
+    "lng": 108.151753,
+    "display": "Xã Nam Trà My, Thành phố Đà Nẵng, 52416, Việt Nam"
+  },
+  "45": {
+    "name": "Xã Trà Tập",
+    "lat": 15.140379,
+    "lng": 108.057309,
+    "display": "Xã Trà Tập, Thành phố Đà Nẵng, 52407, Việt Nam"
+  },
+  "46": {
+    "name": "Xã Trà Vân",
+    "lat": 15.089285,
+    "lng": 108.216972,
+    "display": "Xã Trà Vân, Thành phố Đà Nẵng, 52414, Việt Nam"
+  },
+  "47": {
+    "name": "Xã Trà Linh",
+    "lat": 15.023565,
+    "lng": 108.041263,
+    "display": "Xã Trà Linh, Thành phố Đà Nẵng, 52410, Việt Nam"
+  },
+  "48": {
+    "name": "Xã Trà Leng",
+    "lat": 15.228767,
+    "lng": 107.999619,
+    "display": "Xã Trà Leng, Thành phố Đà Nẵng, 52409, Việt Nam"
+  },
+  "49": {
+    "name": "Xã Thăng Bình",
+    "lat": 15.722639,
+    "lng": 108.362291,
+    "display": "Xã Thăng Bình, Thành phố Đà Nẵng, 51228, Việt Nam"
+  },
+  "50": {
+    "name": "Xã Thăng An",
+    "lat": 15.772151,
+    "lng": 108.403353,
+    "display": "Xã Thăng An, Thành phố Đà Nẵng, 51229, Việt Nam"
+  },
+  "51": {
+    "name": "Xã Thăng Trường",
+    "lat": 15.684442,
+    "lng": 108.46692,
+    "display": "Xã Thăng Trường, Thành phố Đà Nẵng, 51230, Việt Nam"
+  },
+  "52": {
+    "name": "Xã Thăng Điền",
+    "lat": 15.67161,
+    "lng": 108.420102,
+    "display": "Xã Thăng Điền, Thành phố Đà Nẵng, 51231, Việt Nam"
+  },
+  "53": {
+    "name": "Xã Thăng Phú",
+    "lat": 15.637038,
+    "lng": 108.353216,
+    "display": "Xã Thăng Phú, Thành phố Đà Nẵng, 51232, Việt Nam"
+  },
+  "54": {
+    "name": "Xã Đồng Dương",
+    "lat": 15.647158,
+    "lng": 108.290401,
+    "display": "Xã Đồng Dương, Thành phố Đà Nẵng, 51233, Việt Nam"
+  },
+  "55": {
+    "name": "Xã Quế Sơn Trung",
+    "lat": 15.713387,
+    "lng": 108.250097,
+    "display": "Xã Quế Sơn Trung, Thành phố Đà Nẵng, 52122, Việt Nam"
+  },
+  "56": {
+    "name": "Xã Quế Sơn",
+    "lat": 15.667077,
+    "lng": 108.192903,
+    "display": "Xã Quế Sơn, Thành phố Đà Nẵng, 52121, Việt Nam"
+  },
+  "57": {
+    "name": "Xã Xuân Phú",
+    "lat": 15.790705,
+    "lng": 108.303487,
+    "display": "Xã Xuân Phú, Thành phố Đà Nẵng, 52120, Việt Nam"
+  },
+  "58": {
+    "name": "Xã Nông Sơn",
+    "lat": 15.702386,
+    "lng": 108.100479,
+    "display": "Xã Nông Sơn, Thành phố Đà Nẵng, 52123, Việt Nam"
+  },
+  "59": {
+    "name": "Xã Quế Phước",
+    "lat": 15.641504,
+    "lng": 107.986295,
+    "display": "Xã Quế Phước, Thành phố Đà Nẵng, 52124, Việt Nam"
+  },
+  "60": {
+    "name": "Xã Duy Nghĩa",
+    "lat": 15.841893,
+    "lng": 108.379404,
+    "display": "Xã Duy Nghĩa, Thành phố Đà Nẵng, 51510, Việt Nam"
+  },
+  "61": {
+    "name": "Xã Nam Phước",
+    "lat": 15.827672,
+    "lng": 108.257729,
+    "display": "Xã Nam Phước, Thành phố Đà Nẵng, 51506, Việt Nam"
+  },
+  "62": {
+    "name": "Xã Duy Xuyên",
+    "lat": 15.782165,
+    "lng": 108.204551,
+    "display": "Xã Duy Xuyên, Thành phố Đà Nẵng, 51520, Việt Nam"
+  },
+  "63": {
+    "name": "Xã Thu Bồn",
+    "lat": 15.791927,
+    "lng": 108.10407,
+    "display": "Xã Thu Bồn, Thành phố Đà Nẵng, 51521, Việt Nam"
+  },
+  "64": {
+    "name": "Xã Điện Bàn Tây",
+    "lat": 15.889029,
+    "lng": 108.175743,
+    "display": "Xã Điện Bàn Tây, Thành phố Đà Nẵng, 51430, Việt Nam"
+  },
+  "65": {
+    "name": "Xã Gò Nổi",
+    "lat": 15.85527,
+    "lng": 108.224542,
+    "display": "Xã Gò Nổi, Thành phố Đà Nẵng, 51431, Việt Nam"
+  },
+  "66": {
+    "name": "Xã Đại Lộc",
+    "lat": 15.883854,
+    "lng": 108.11115,
+    "display": "Xã Đại Lộc, Thành phố Đà Nẵng, 51624, Việt Nam"
+  },
+  "67": {
+    "name": "Xã Hà Nha",
+    "lat": 15.859979,
+    "lng": 108.008481,
+    "display": "Xã Hà Nha, Thành phố Đà Nẵng, 51625, Việt Nam"
+  },
+  "68": {
+    "name": "Xã Thượng Đức",
+    "lat": 15.836252,
+    "lng": 107.870423,
+    "display": "Xã Thượng Đức, Thành phố Đà Nẵng, 51626, Việt Nam"
+  },
+  "69": {
+    "name": "Xã Vu Gia",
+    "lat": 15.85439,
+    "lng": 108.067858,
+    "display": "Xã Vu Gia, Thành phố Đà Nẵng, 51627, Việt Nam"
+  },
+  "70": {
+    "name": "Xã Phú Thuận",
+    "lat": 15.78319,
+    "lng": 107.993986,
+    "display": "Xã Phú Thuận, Thành phố Đà Nẵng, 51628, Việt Nam"
+  },
+  "71": {
+    "name": "Xã Thạnh Mỹ",
+    "lat": 15.750151,
+    "lng": 107.836194,
+    "display": "Xã Thạnh Mỹ, Thành phố Đà Nẵng, 51906, Việt Nam"
+  },
+  "72": {
+    "name": "Xã Bến Giằng",
+    "lat": 15.667269,
+    "lng": 107.733471,
+    "display": "Xã Bến Giằng, Thành phố Đà Nẵng, 51918, Việt Nam"
+  },
+  "73": {
+    "name": "Xã Nam Giang",
+    "lat": 15.674985,
+    "lng": 107.513214,
+    "display": "Xã Nam Giang, Thành phố Đà Nẵng, 51919, Việt Nam"
+  },
+  "74": {
+    "name": "Xã Đắc Pring",
+    "lat": 15.500401,
+    "lng": 107.597329,
+    "display": "Xã Đắc Pring, Thành phố Đà Nẵng, 51915, Việt Nam"
+  },
+  "75": {
+    "name": "Xã La Dêê",
+    "lat": 15.553485,
+    "lng": 107.441317,
+    "display": "Xã La Dêê, Thành phố Đà Nẵng, 51911, Việt Nam"
+  },
+  "76": {
+    "name": "Xã La Êê",
+    "lat": 15.659592,
+    "lng": 107.352298,
+    "display": "Xã La Êê, Thành phố Đà Nẵng, 51909, Việt Nam"
+  },
+  "77": {
+    "name": "Xã Sông Vàng",
+    "lat": 15.987705,
+    "lng": 107.919725,
+    "display": "Xã Sông Vàng, Thành phố Đà Nẵng, 51718, Việt Nam"
+  },
+  "78": {
+    "name": "Xã Sông Kôn",
+    "lat": 15.977196,
+    "lng": 107.789302,
+    "display": "Xã Sông Kôn, Thành phố Đà Nẵng, 51708, Việt Nam"
+  },
+  "79": {
+    "name": "Xã Đông Giang",
+    "lat": 15.924207,
+    "lng": 107.64832,
+    "display": "Xã Đông Giang, Thành phố Đà Nẵng, 51717, Việt Nam"
+  },
+  "80": {
+    "name": "Xã Bến Hiên",
+    "lat": 15.847293,
+    "lng": 107.718321,
+    "display": "Xã Bến Hiên, Thành phố Đà Nẵng, 51719, Việt Nam"
+  },
+  "81": {
+    "name": "Xã Avương",
+    "lat": 15.970133,
+    "lng": 107.555035,
+    "display": "Xã Avương, Thành phố Đà Nẵng, 51807, Việt Nam"
+  },
+  "82": {
+    "name": "Xã Tây Giang",
+    "lat": 15.875803,
+    "lng": 107.488633,
+    "display": "Xã Tây Giang, Thành phố Đà Nẵng, 51816, Việt Nam"
+  },
+  "83": {
+    "name": "Xã Hùng Sơn",
+    "lat": 15.808779,
+    "lng": 107.307498,
+    "display": "Xã Hùng Sơn, Thành phố Đà Nẵng, 51817, Việt Nam"
+  },
+  "84": {
+    "name": "Xã Hiệp Đức",
+    "lat": 15.581986,
+    "lng": 108.116849,
+    "display": "Xã Hiệp Đức, Thành phố Đà Nẵng, 52218, Việt Nam"
+  },
+  "85": {
+    "name": "Xã Việt An",
+    "lat": 15.568053,
+    "lng": 108.169396,
+    "display": "Xã Việt An, Thành phố Đà Nẵng, 52219, Việt Nam"
+  },
+  "86": {
+    "name": "Xã Phước Trà",
+    "lat": 15.482287,
+    "lng": 108.066123,
+    "display": "Xã Phước Trà, Thành phố Đà Nẵng, 52214, Việt Nam"
+  },
+  "87": {
+    "name": "Xã Khâm Đức",
+    "lat": 15.439968,
+    "lng": 107.789886,
+    "display": "Xã Khâm Đức, Thành phố Đà Nẵng, 52306, Việt Nam"
+  },
+  "88": {
+    "name": "Xã Phước Năng",
+    "lat": 15.369808,
+    "lng": 107.727148,
+    "display": "Xã Phước Năng, Thành phố Đà Nẵng, 52309, Việt Nam"
+  },
+  "89": {
+    "name": "Xã Phước Chánh",
+    "lat": 15.321676,
+    "lng": 107.803695,
+    "display": "Xã Phước Chánh, Thành phố Đà Nẵng, 52311, Việt Nam"
+  },
+  "90": {
+    "name": "Xã Phước Thành",
+    "lat": 15.314229,
+    "lng": 107.886437,
+    "display": "Xã Phước Thành, Thành phố Đà Nẵng, 52314, Việt Nam"
+  },
+  "91": {
+    "name": "Xã Phước Hiệp",
+    "lat": 15.46943,
+    "lng": 107.916813,
+    "display": "Xã Phước Hiệp, Thành phố Đà Nẵng, 52317, Việt Nam"
+  },
+  "93": {
+    "name": "Xã Tam Hải",
+    "lat": 15.493844,
+    "lng": 108.664079,
+    "display": "Xã Tam Hải, Thành phố Đà Nẵng, 52809, Việt Nam"
+  },
+  "94": {
+    "name": "Xã Tân Hiệp",
+    "lat": 15.957893,
+    "lng": 108.50697,
+    "display": "Xã Tân Hiệp, Thành phố Đà Nẵng, 51318, Việt Nam"
+  }
+}

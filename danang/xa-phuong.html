@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F8F2E9">
+
+    <title>Hồ sơ xã, phường - Đà Nẵng</title>
+    <meta name="description" id="pageDescription"
+        content="Hồ sơ chi tiết các xã, phường thành phố Đà Nẵng: giới thiệu, thông tin cơ bản, vị trí địa lý và hình ảnh địa phương.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Be Vietnam Pro"', 'sans-serif'],
+                    },
+                    colors: {
+                        vietnam: {
+                            red: '#A51F2B',
+                            dark: '#801B25',
+                            light: '#F8E8E8',
+                            cream: '#F8F2E9',
+                            paper: '#FFFEFC',
+                            ink: '#302927',
+                            muted: '#766B66',
+                        },
+                    },
+                    boxShadow: {
+                        soft: '0 12px 35px rgba(89, 34, 34, 0.08)',
+                        card: '0 18px 45px rgba(89, 34, 34, 0.10)',
+                    },
+                },
+            },
+        };
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="/style.css">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        #imageModal {
+            transition: opacity 0.2s ease;
+        }
+
+        #imageModal img {
+            max-height: 82vh;
+        }
+
+        #miniMap {
+            border: 0;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen bg-[#FAF8F5] font-sans text-vietnam-ink antialiased">
+
+    <!-- HEADER -->
+    <header class="sticky top-0 z-50 border-b border-red-900/10 bg-white/95 shadow-sm backdrop-blur-md">
+        <div class="mx-auto flex max-w-5xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+
+            <a href="/" class="group flex min-w-0 items-center gap-3">
+                <div
+                    class="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-full border border-red-900/10">
+                    <img src="/assets/images/logo.jpg" alt="Logo Module Trải Nghiệm Thông Minh" width="96" height="96"
+                        class="h-full w-full object-contain">
+                </div>
+
+                <div class="min-w-0">
+                    <span class="block text-sm font-extrabold tracking-[0.12em] text-vietnam-red sm:text-base">
+                        VIỆT NAM
+                    </span>
+                    <span class="mt-0.5 block text-xs font-medium text-vietnam-muted sm:text-sm">
+                        Khám Phá Tổ Quốc
+                    </span>
+                </div>
+            </a>
+
+            <nav id="desktop-nav" aria-label="Điều hướng chính" class="hidden items-center gap-1 lg:flex">
+                <a href="/" class="nav-link rounded-full px-4 py-2.5 text-sm font-semibold transition">
+                    Giới thiệu
+                </a>
+                <a href="/vietnam" class="nav-link rounded-full px-4 py-2.5 text-sm font-semibold transition">
+                    Việt Nam
+                </a>
+                <a href="/danang" class="nav-link rounded-full px-4 py-2.5 text-sm font-semibold transition">
+                    Đà Nẵng
+                </a>
+                <a href="/dantoc" class="nav-link rounded-full px-4 py-2.5 text-sm font-semibold transition">
+                    Dân tộc
+                </a>
+                <a href="/tulieu" class="nav-link rounded-full px-4 py-2.5 text-sm font-semibold transition">
+                    Tư liệu
+                </a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfLw5YvkzZ0DEHrtd4pybU4x7wrW7r-hZXSpBBSn3szOhEhuw/viewform"
+                    target="_blank" rel="noopener noreferrer"
+                    class="nav-link rounded-full px-4 py-2.5 text-sm font-semibold transition">
+                    Liên hệ
+                </a>
+            </nav>
+
+            <button id="menu-toggle" type="button"
+                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-red-900/10 text-vietnam-red transition hover:bg-vietnam-light focus:outline-none focus:ring-2 focus:ring-vietnam-red/30 lg:hidden"
+                aria-label="Mở menu điều hướng" aria-controls="mobile-nav" aria-expanded="false">
+                <i id="menu-icon" class="fa-solid fa-bars text-xl" aria-hidden="true"></i>
+            </button>
+        </div>
+
+        <nav id="mobile-nav" aria-label="Điều hướng di động"
+            class="hidden border-t border-red-900/10 bg-white px-4 pb-4 pt-3 shadow-lg lg:hidden">
+            <div class="mx-auto flex max-w-5xl flex-col gap-1">
+                <a href="/" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold transition">
+                    Giới thiệu
+                </a>
+                <a href="/vietnam" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold transition">
+                    Việt Nam
+                </a>
+                <a href="/danang" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold transition">
+                    Đà Nẵng
+                </a>
+                <a href="/dantoc" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold transition">
+                    Dân tộc
+                </a>
+                <a href="/tulieu" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold transition">
+                    Tư liệu
+                </a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfLw5YvkzZ0DEHrtd4pybU4x7wrW7r-hZXSpBBSn3szOhEhuw/viewform"
+                    target="_blank" rel="noopener noreferrer"
+                    class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-semibold transition">
+                    Liên hệ
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- LOADING -->
+    <section id="loadingState" class="mx-auto max-w-7xl px-4 py-24 text-center sm:px-6">
+        <div
+            class="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-vietnam-light text-vietnam-red">
+            <i class="fa-solid fa-spinner fa-spin text-2xl" aria-hidden="true"></i>
+        </div>
+
+        <h2 class="text-lg font-bold text-vietnam-ink">Đang tải hồ sơ</h2>
+        <p class="mt-2 text-sm text-vietnam-muted">Vui lòng chờ trong giây lát...</p>
+    </section>
+
+    <!-- ERROR -->
+    <section id="errorState" class="hidden mx-auto max-w-3xl px-4 py-24 text-center sm:px-6">
+        <div class="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-red-50 text-red-600">
+            <i class="fa-solid fa-circle-exclamation text-2xl" aria-hidden="true"></i>
+        </div>
+
+        <h2 class="text-2xl font-extrabold text-vietnam-ink">Không tìm thấy hồ sơ</h2>
+
+        <p id="errorMessage" class="mx-auto mt-3 max-w-xl text-sm leading-7 text-vietnam-muted">
+            Hồ sơ địa phương này chưa có trong dữ liệu.
+        </p>
+
+        <a href="/danang"
+            class="mt-6 inline-flex items-center gap-2 rounded-full bg-vietnam-red px-6 py-3 text-sm font-bold text-white transition hover:bg-vietnam-dark">
+            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+            Quay lại bản đồ Đà Nẵng
+        </a>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main id="pageContent" class="hidden">
+
+        <!-- HERO -->
+        <section id="heroSection" class="relative overflow-hidden bg-vietnam-cream/50 pb-14 pt-6 sm:pb-16 sm:pt-8">
+            <div class="pointer-events-none absolute -right-24 -top-28 h-72 w-72 rounded-full bg-red-200/25 blur-3xl">
+            </div>
+            <div
+                class="pointer-events-none absolute -bottom-28 -left-20 h-64 w-64 rounded-full bg-amber-200/25 blur-3xl">
+            </div>
+
+            <div class="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+                <nav class="flex flex-wrap items-center gap-2 text-xs font-medium text-vietnam-muted"
+                    aria-label="Đường dẫn">
+                    <a href="/danang" class="inline-flex items-center py-1 transition hover:text-vietnam-red">Đà
+                        Nẵng</a>
+                    <i class="fa-solid fa-chevron-right text-[10px] text-vietnam-muted/60" aria-hidden="true"></i>
+                    <span id="crumbType">Hồ sơ địa phương</span>
+                </nav>
+
+                <div id="heroGrid" class="mt-5 grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.92fr)]">
+                    <div>
+                        <h1 id="unitName"
+                            class="text-3xl font-black leading-tight tracking-tight text-vietnam-ink sm:text-4xl lg:text-5xl">
+                        </h1>
+
+                        <div class="mt-5 h-1.5 w-20 rounded-full bg-vietnam-red"></div>
+
+                        <p id="locationLine" class="mt-4 hidden items-center gap-2 text-base text-vietnam-muted">
+                            <i class="fa-solid fa-location-crosshairs text-vietnam-red/70" aria-hidden="true"></i>
+                            <span id="locationLineText"></span>
+                        </p>
+
+                        <div class="mt-7 flex flex-wrap gap-3">
+                            <a id="mapLink" href="/danang"
+                                class="inline-flex items-center gap-2 rounded-full bg-vietnam-red px-5 py-3 text-sm font-bold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-vietnam-dark">
+                                <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+                                Xem trên bản đồ
+                            </a>
+
+                            <button id="shareButton" type="button"
+                                class="inline-flex items-center gap-2 rounded-full border border-vietnam-red/20 bg-white px-5 py-3 text-sm font-bold text-vietnam-red transition hover:bg-vietnam-light">
+                                <i class="fa-solid fa-link" aria-hidden="true"></i>
+                                Chia sẻ
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="unitShapeBlock" class="hidden">
+                        <div
+                            class="mx-auto flex h-[240px] w-[240px] items-center justify-center rounded-full border border-vietnam-red/15 bg-white/60 p-7 text-vietnam-red/85 sm:h-[300px] sm:w-[300px] sm:p-9">
+                            <div id="unitShape" class="h-full w-full"></div>
+                        </div>
+                        <p class="mt-3 text-center text-xs leading-5 text-vietnam-muted">
+                            Hình dạng đơn vị trên bản đồ hành chính
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- THÔNG BÁO HỒ SƠ ĐANG CẬP NHẬT -->
+        <section id="noticeSection" class="hidden mx-auto max-w-5xl px-4 pt-10 sm:px-6 lg:px-8">
+            <div class="flex items-start gap-3 rounded-2xl border border-amber-200 bg-amber-50 px-5 py-4">
+                <i class="fa-solid fa-circle-info mt-0.5 text-amber-600" aria-hidden="true"></i>
+                <p class="text-sm leading-6 text-amber-900">
+                    Hồ sơ chi tiết của đơn vị này đang được cập nhật. Nội dung bên dưới là thông tin tóm tắt hiện có
+                    và sẽ được thay bằng hồ sơ đầy đủ.
+                </p>
+            </div>
+        </section>
+
+        <!-- GIỚI THIỆU -->
+        <section id="introSection" class="mx-auto max-w-5xl px-4 pb-10 pt-12 sm:px-6 sm:pt-16 lg:px-8">
+            <article>
+                <h2 class="text-xl font-extrabold uppercase tracking-wide text-vietnam-red">Giới thiệu</h2>
+                <div class="mt-2 h-0.5 w-20 rounded-full bg-vietnam-red"></div>
+
+                <div id="introText" class="mt-5 text-base leading-8 text-vietnam-ink/85"></div>
+
+                <div id="mergedBlock" class="mt-7 hidden">
+                    <p class="text-sm font-bold text-vietnam-ink">Sáp nhập từ</p>
+                    <div id="mergedChips" class="mt-3 flex flex-wrap gap-2"></div>
+                </div>
+            </article>
+        </section>
+
+        <!-- 1. HÌNH ẢNH ĐỊA PHƯƠNG -->
+        <section id="gallerySection" class="hidden border-y border-stone-200/80 bg-white">
+            <div class="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+                <div>
+                    <div class="mb-7">
+                        <h2 class="text-xl font-extrabold uppercase tracking-wide text-vietnam-red">Hình ảnh địa phương</h2>
+                        <div class="mt-2 h-0.5 w-20 rounded-full bg-vietnam-red"></div>
+                    </div>
+
+                    <div id="galleryGrid" class="grid grid-cols-1 gap-5 sm:grid-cols-2"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. THÔNG TIN CƠ BẢN -->
+        <section id="infoSection" class="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+            <div class="mb-7">
+                <h2 class="text-xl font-extrabold uppercase tracking-wide text-vietnam-red">Thông tin cơ bản</h2>
+                <div class="mt-2 h-0.5 w-20 rounded-full bg-vietnam-red"></div>
+            </div>
+
+            <div class="overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-soft">
+                <div class="grid grid-cols-1 divide-y divide-stone-100 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+                    <div class="px-5 py-5 sm:px-7 sm:py-6">
+                        <p class="text-xs font-bold uppercase tracking-wider text-vietnam-muted">Diện tích</p>
+                        <p id="infoArea" class="mt-2 text-2xl font-black text-vietnam-ink"></p>
+                    </div>
+
+                    <div class="px-5 py-5 sm:px-7 sm:py-6">
+                        <p class="text-xs font-bold uppercase tracking-wider text-vietnam-muted">Dân số</p>
+                        <p id="infoPopulation" class="mt-2 text-2xl font-black text-vietnam-ink"></p>
+                    </div>
+
+                    <div class="px-5 py-5 sm:px-7 sm:py-6">
+                        <p class="text-xs font-bold uppercase tracking-wider text-vietnam-muted">Mật độ</p>
+                        <p id="infoDensity" class="mt-2 text-2xl font-black text-vietnam-ink"></p>
+                    </div>
+                </div>
+
+                <div class="border-t border-stone-100 px-5 py-5 sm:px-7 sm:py-6">
+                    <p class="text-xs font-bold uppercase tracking-wider text-vietnam-muted">Đặc điểm hành chính</p>
+                    <p id="infoAdmin" class="mt-2 text-base leading-7 text-vietnam-ink/85"></p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- 3. VỊ TRÍ ĐỊA LÝ & TIẾP GIÁP -->
+        <section id="locationSection" class="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+            <div class="mb-7">
+                <h2 class="text-xl font-extrabold uppercase tracking-wide text-vietnam-red">Vị trí địa lý &amp; tiếp giáp</h2>
+                <div class="mt-2 h-0.5 w-20 rounded-full bg-vietnam-red"></div>
+            </div>
+
+            <div class="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+                <div>
+                    <div class="mb-3 inline-flex rounded-full border border-stone-200 bg-white p-1 shadow-sm"
+                        role="group" aria-label="Chế độ xem vị trí">
+                        <button id="modeMap" type="button" aria-pressed="true"
+                            class="rounded-full px-4 py-1.5 text-sm font-bold transition">
+                            Bản đồ
+                        </button>
+                        <button id="mode360" type="button" aria-pressed="false"
+                            class="rounded-full px-4 py-1.5 text-sm font-bold transition">
+                            Xem 360°
+                        </button>
+                    </div>
+
+                    <div class="overflow-hidden rounded-2xl border border-stone-200 bg-vietnam-cream/60 shadow-soft">
+                        <div id="mapPane">
+                            <object id="miniMap" data="/danang/xa.svg" type="image/svg+xml"
+                                aria-label="Bản đồ vị trí đơn vị trong thành phố Đà Nẵng"
+                                class="block h-[300px] w-full sm:h-[360px] lg:h-[420px]">
+                                <p class="p-6 text-center text-sm text-vietnam-muted">Không thể tải bản đồ.</p>
+                            </object>
+                        </div>
+
+                        <div id="streetViewPane" class="hidden bg-stone-100">
+                            <iframe id="streetViewFrame" title="Ảnh 360° tại đơn vị"
+                                class="block h-[300px] w-full sm:h-[360px] lg:h-[420px]" loading="lazy"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <p class="border-t border-stone-200 bg-white px-4 py-3 text-xs text-vietnam-muted">
+                            <i id="locationCaptionIcon" class="fa-solid fa-location-dot mr-1 text-vietnam-red"
+                                aria-hidden="true"></i>
+                            <span id="locationCaptionText">Đơn vị được tô đỏ trên bản đồ hành chính</span>
+                            <a id="streetViewLink" target="_blank" rel="noopener"
+                                class="ml-1 hidden font-bold text-vietnam-red hover:underline">
+                                Mở trên Google Maps <i class="fa-solid fa-arrow-up-right-from-square"
+                                    aria-hidden="true"></i>
+                            </a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col justify-center">
+                    <div id="directionCard" class="rounded-2xl border border-stone-200 bg-white p-5 shadow-soft sm:p-6">
+                        <h3 id="directionTitle" class="font-extrabold text-vietnam-ink">Tiếp giáp</h3>
+                        <div id="directionList" class="mt-2 divide-y divide-stone-100"></div>
+
+                        <div id="neighborBlock" class="mt-6 hidden border-t border-stone-100 pt-5">
+                            <h4 class="font-extrabold text-vietnam-ink">Các đơn vị lân cận</h4>
+                            <p class="mt-1 text-xs text-vietnam-muted">Chọn để xem hồ sơ đơn vị bên cạnh</p>
+                            <div id="neighborChips" class="mt-4 flex flex-wrap gap-2"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ĐIỀU HƯỚNG TRƯỚC / SAU -->
+        <section id="pagerSection" class="border-t border-stone-200/80 bg-white">
+            <div class="mx-auto grid max-w-5xl gap-4 px-4 py-8 sm:grid-cols-2 sm:px-6 lg:px-8">
+                <a id="prevLink" href="#"
+                    class="group flex items-center gap-4 rounded-2xl border border-stone-200 bg-[#FFFEFC] px-5 py-4 transition hover:border-vietnam-red/30 hover:shadow-soft">
+                    <i class="fa-solid fa-arrow-left text-vietnam-red" aria-hidden="true"></i>
+                    <span class="min-w-0">
+                        <span class="block text-xs font-bold uppercase tracking-wider text-vietnam-muted">Đơn vị
+                            trước</span>
+                        <span id="prevName" class="mt-0.5 block truncate font-bold text-vietnam-ink"></span>
+                    </span>
+                </a>
+
+                <a id="nextLink" href="#"
+                    class="group flex items-center justify-end gap-4 rounded-2xl border border-stone-200 bg-[#FFFEFC] px-5 py-4 text-right transition hover:border-vietnam-red/30 hover:shadow-soft">
+                    <span class="min-w-0">
+                        <span class="block text-xs font-bold uppercase tracking-wider text-vietnam-muted">Đơn vị
+                            sau</span>
+                        <span id="nextName" class="mt-0.5 block truncate font-bold text-vietnam-ink"></span>
+                    </span>
+                    <i class="fa-solid fa-arrow-right text-vietnam-red" aria-hidden="true"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="mt-8 bg-vietnam-dark px-4 py-6 text-white sm:mt-10 sm:px-8 sm:py-7">
+            <div
+                class="mx-auto flex max-w-5xl flex-col items-center justify-between gap-3 text-center sm:flex-row sm:text-left">
+                <a href="/" class="flex items-center gap-2 text-sm font-extrabold tracking-wide">
+                    <i class="fa-solid fa-compass text-lg" aria-hidden="true"></i>
+                    <span>MODULE TRẢI NGHIỆM THÔNG MINH</span>
+                </a>
+
+                <p class="text-xs leading-6 text-white/75 sm:text-sm">
+                    © 2026 MODULE TRẢI NGHIỆM THÔNG MINH
+                    <span class="hidden sm:inline">—</span>
+                    <span class="block sm:inline">Hành trình khám phá Tổ quốc</span>
+                </p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- IMAGE MODAL -->
+    <div id="imageModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/90 p-4 opacity-0"
+        role="dialog" aria-modal="true" aria-label="Xem hình ảnh phóng to">
+
+        <button id="closeImageModal" type="button"
+            class="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-white/20"
+            aria-label="Đóng hình ảnh">
+            <i class="fa-solid fa-xmark text-xl" aria-hidden="true"></i>
+        </button>
+
+        <div class="flex w-full max-w-5xl flex-col items-center">
+            <img id="modalImage" src="" alt="" class="max-w-full rounded-xl object-contain shadow-2xl">
+            <p id="modalImageCaption" class="mt-4 text-center text-sm text-white/85"></p>
+        </div>
+    </div>
+
+    <script src="/danang/da-nang-data.js"></script>
+    <script src="/danang/xa-phuong.js"></script>
+    <script src="/assets/js/header.js"></script>
+
+</body>
+
+</html>

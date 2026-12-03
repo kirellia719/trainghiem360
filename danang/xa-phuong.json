@@ -1,0 +1,6010 @@
+[
+  {
+    "id": 1,
+    "mapId": 1,
+    "docNo": 1,
+    "slug": "phuong-hai-chau",
+    "name": "Phường Hải Châu",
+    "type": "Phường",
+    "title": "Phường Hải Châu - Đà Nẵng",
+    "introduction": "Phường Hải Châu (mới) được sáp nhập từ các phường Thanh Bình, Thuận Phước, Thạch Thang, Phước Ninh và Hải Châu (cũ), là trung tâm hành chính, chính trị, kinh tế và dịch vụ sầm uất bậc nhất của thành phố Đà Nẵng. Với hạ tầng đô thị hiện đại ven sông Hàn cùng nhiều di tích lịch sử, văn hóa lâu đời, phường giữ vai trò hạt nhân trong phát triển thương mại, du lịch và chuyển đổi số.",
+    "mergedFrom": [
+      "Thanh Bình",
+      "Thuận Phước",
+      "Thạch Thang",
+      "Phước Ninh",
+      "Hải Châu (cũ)"
+    ],
+    "areaKm2": 7.58,
+    "population": 131427,
+    "density": 17339,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "7,58 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "131.427 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường trung tâm đô thị loại I, đầu não hành chính – chính trị – dịch vụ của thành phố."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp sông Hàn và phường An Hải."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp phường Thanh Khê."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp phường Hòa Cường."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp Vịnh Đà Nẵng."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-hai-chau/1.webp",
+        "label": "Hình 1.1",
+        "caption": "Toàn cảnh sông Hàn và lễ hội pháo hoa quốc tế tại trung tâm phường Hải Châu",
+        "alt": "Toàn cảnh sông Hàn và lễ hội pháo hoa quốc tế tại trung tâm phường Hải Châu"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-hai-chau/2.webp",
+        "label": "Hình 1.2",
+        "caption": "Bảo tàng Mỹ thuật Đà Nẵng – công trình kiến trúc và không gian văn hóa tiêu biểu",
+        "alt": "Bảo tàng Mỹ thuật Đà Nẵng – công trình kiến trúc và không gian văn hóa tiêu biểu"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "mapId": 2,
+    "docNo": 2,
+    "slug": "phuong-hoa-cuong",
+    "name": "Phường Hòa Cường",
+    "type": "Phường",
+    "title": "Phường Hòa Cường - Đà Nẵng",
+    "introduction": "Phường Hòa Cường (mới) được sáp nhập từ các phường Bình Thuận, Hòa Thuận Tây, Hòa Cường Bắc và Hòa Cường Nam (cũ), là khu vực đô thị hiện đại, năng động nằm ở phía Nam trung tâm thành phố Đà Nẵng. Với lợi thế tiếp giáp sông Hàn và quy tụ nhiều công trình văn hóa, thể thao, giải trí quy mô lớn, phường giữ vai trò quan trọng trong phát triển dịch vụ chất lượng cao và không gian sống văn minh.",
+    "mergedFrom": [
+      "Bình Thuận",
+      "Hòa Thuận Tây",
+      "Hòa Cường Bắc",
+      "Hòa Cường Nam (cũ)"
+    ],
+    "areaKm2": 15.72,
+    "population": 119363,
+    "density": 7593,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "15,72 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "119.363 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường đô thị phát triển năng động phía Nam trung tâm, tập trung nhiều thiết chế văn hóa – thể thao lớn."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp sông Hàn và phường Ngũ Hành Sơn."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp phường An Khê và phường Cẩm Lệ."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp phường Hòa Xuân."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Hải Châu và phường Thanh Khê."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-hoa-cuong/1.webp",
+        "label": "Hình 2.1",
+        "caption": "Công viên Châu Á và Vòng quay Mặt trời rực rỡ bên bờ Tây sông Hàn",
+        "alt": "Công viên Châu Á và Vòng quay Mặt trời rực rỡ bên bờ Tây sông Hàn"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-hoa-cuong/2.webp",
+        "label": "Hình 2.2",
+        "caption": "Cung Thể thao Tiên Sơn – biểu tượng tổ chức các sự kiện văn hóa, thể thao lớn",
+        "alt": "Cung Thể thao Tiên Sơn – biểu tượng tổ chức các sự kiện văn hóa, thể thao lớn"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "mapId": 3,
+    "docNo": 3,
+    "slug": "phuong-thanh-khe",
+    "name": "Phường Thanh Khê",
+    "type": "Phường",
+    "title": "Phường Thanh Khê - Đà Nẵng",
+    "introduction": "Phường Thanh Khê (mới) được sáp nhập từ các phường Xuân Hà, Chính Gián, Thạc Gián, Thanh Khê Tây và Thanh Khê Đông (cũ), là đơn vị hành chính có quy mô dân số đông nhất thành phố Đà Nẵng. Nằm ở cửa ngõ giao thông huyết mạch phía Tây Bắc khu vực trung tâm, phường nổi bật với kinh tế biển ven vịnh Đà Nẵng, thương mại dịch vụ sầm uất và đời sống văn hóa cộng đồng gắn kết.",
+    "mergedFrom": [
+      "Xuân Hà",
+      "Chính Gián",
+      "Thạc Gián",
+      "Thanh Khê Tây",
+      "Thanh Khê Đông (cũ)"
+    ],
+    "areaKm2": 7.92,
+    "population": 201240,
+    "density": 25409,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "7,92 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "201.240 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường đô thị trung tâm có quy mô dân số và mật độ dân cư cao nhất thành phố."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Hải Châu."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp phường Liên Chiểu và phường Hòa Khánh."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp phường An Khê và phường Hòa Cường."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp Vịnh Đà Nẵng."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-thanh-khe/1.webp",
+        "label": "Hình 3.1",
+        "caption": "Công viên Biển Hà Khê và tuyến đường ven biển Nguyễn Tất Thành nhìn ra vịnh Đà Nẵng",
+        "alt": "Công viên Biển Hà Khê và tuyến đường ven biển Nguyễn Tất Thành nhìn ra vịnh Đà Nẵng"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-thanh-khe/2.webp",
+        "label": "Hình 3.2",
+        "caption": "Công viên 29 Tháng 3 – lá phổi xanh và không gian sinh hoạt cộng đồng trung tâm",
+        "alt": "Công viên 29 Tháng 3 – lá phổi xanh và không gian sinh hoạt cộng đồng trung tâm"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "mapId": 4,
+    "docNo": 4,
+    "slug": "phuong-an-khe",
+    "name": "Phường An Khê",
+    "type": "Phường",
+    "title": "Phường An Khê - Đà Nẵng",
+    "introduction": "Phường An Khê (mới) được sáp nhập từ các phường Hòa An, Hòa Phát và An Khê (cũ), là cửa ngõ kết nối giao thông đường bộ và đường sắt quan trọng ở phía Tây khu vực trung tâm thành phố. Phường có tốc độ đô thị hóa nhanh, phát triển mạnh thương mại dịch vụ dọc các trục giao thông lớn cùng các khu dân cư mới khang trang.",
+    "mergedFrom": [
+      "Hòa An",
+      "Hòa Phát",
+      "An Khê (cũ)"
+    ],
+    "areaKm2": 12.36,
+    "population": 93625,
+    "density": 7575,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "12,36 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "93.625 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường đầu mối giao thông trọng điểm kết nối trung tâm với khu vực phía Tây thành phố."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Hòa Cường."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp phường Hòa Khánh."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp phường Cẩm Lệ."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Thanh Khê."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-an-khe/1.webp",
+        "label": "Hình 4.1",
+        "caption": "Nút giao thông khác mức Ngã Ba Huế – biểu tượng hạ tầng giao thông cửa ngõ phía Tây",
+        "alt": "Nút giao thông khác mức Ngã Ba Huế – biểu tượng hạ tầng giao thông cửa ngõ phía Tây"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-an-khe/2.webp",
+        "label": "Hình 4.2",
+        "caption": "Bến xe Trung tâm Đà Nẵng – đầu mối vận tải hành khách liên tỉnh lớn nhất khu vực",
+        "alt": "Bến xe Trung tâm Đà Nẵng – đầu mối vận tải hành khách liên tỉnh lớn nhất khu vực"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "mapId": 5,
+    "docNo": 5,
+    "slug": "phuong-an-hai",
+    "name": "Phường An Hải",
+    "type": "Phường",
+    "title": "Phường An Hải - Đà Nẵng",
+    "introduction": "Phường An Hải (mới) được sáp nhập từ các phường Phước Mỹ, An Hải Bắc và An Hải Nam (cũ), tọa lạc tại vị trí đắc địa giữa bờ Đông sông Hàn và bãi biển Mỹ Khê quyến rũ. Đây là trung tâm dịch vụ du lịch biển, nghỉ dưỡng cao cấp, tài chính và ẩm thực sôi động bậc nhất của thành phố Đà Nẵng.",
+    "mergedFrom": [
+      "Phước Mỹ",
+      "An Hải Bắc",
+      "An Hải Nam (cũ)"
+    ],
+    "areaKm2": 7.37,
+    "population": 82635,
+    "density": 11212,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "7,37 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "82.635 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường trọng điểm phát triển kinh tế du lịch biển, dịch vụ thương mại và lưu trú cao cấp."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp Biển Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp sông Hàn và phường Hải Châu."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp phường Ngũ Hành Sơn."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Sơn Trà."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-an-hai/1.webp",
+        "label": "Hình 5.1",
+        "caption": "Cầu Rồng phun lửa, phun nước về đêm nối liền bờ Đông phường An Hải với trung tâm",
+        "alt": "Cầu Rồng phun lửa, phun nước về đêm nối liền bờ Đông phường An Hải với trung tâm"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-an-hai/2.webp",
+        "label": "Hình 5.2",
+        "caption": "Bãi biển Mỹ Khê và Công viên Biển Đông – điểm đến du lịch biển nổi tiếng quốc tế",
+        "alt": "Bãi biển Mỹ Khê và Công viên Biển Đông – điểm đến du lịch biển nổi tiếng quốc tế"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "mapId": 6,
+    "docNo": 6,
+    "slug": "phuong-son-tra",
+    "name": "Phường Sơn Trà",
+    "type": "Phường",
+    "title": "Phường Sơn Trà - Đà Nẵng",
+    "introduction": "Phường Sơn Trà (mới) được sáp nhập từ các phường Thọ Quang, Nại Hiên Đông và Mân Thái (cũ), gắn liền với bán đảo Sơn Trà hùng vĩ – lá phổi xanh của thành phố và cảng biển nước sâu Tiên Sa. Phường hội tụ đầy đủ tiềm năng phát triển kinh tế biển, cảng biển logistics, đánh bắt hải sản và du lịch sinh thái nghỉ dưỡng đẳng cấp.",
+    "mergedFrom": [
+      "Thọ Quang",
+      "Nại Hiên Đông",
+      "Mân Thái (cũ)"
+    ],
+    "areaKm2": 56.03,
+    "population": 86890,
+    "density": 1551,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "56,03 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "86.890 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường ven biển – bán đảo giữ vị trí chiến lược về kinh tế biển, du lịch sinh thái và quốc phòng an ninh."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp Biển Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp Vịnh Đà Nẵng và sông Hàn."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp phường An Hải."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp Biển Đông."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-son-tra/1.webp",
+        "label": "Hình 6.1",
+        "caption": "Chùa Linh Ứng Bãi Bụt và toàn cảnh bán đảo Sơn Trà hùng vĩ bên Biển Đông",
+        "alt": "Chùa Linh Ứng Bãi Bụt và toàn cảnh bán đảo Sơn Trà hùng vĩ bên Biển Đông"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-son-tra/2.webp",
+        "label": "Hình 6.2",
+        "caption": "Cảng cá Thọ Quang và khu neo đậu tàu thuyền nhộn nhịp mỗi buổi sớm mai",
+        "alt": "Cảng cá Thọ Quang và khu neo đậu tàu thuyền nhộn nhịp mỗi buổi sớm mai"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "mapId": 7,
+    "docNo": 7,
+    "slug": "phuong-ngu-hanh-son",
+    "name": "Phường Ngũ Hành Sơn",
+    "type": "Phường",
+    "title": "Phường Ngũ Hành Sơn - Đà Nẵng",
+    "introduction": "Phường Ngũ Hành Sơn (mới) được sáp nhập từ các phường Mỹ An, Khuê Mỹ, Hòa Hải và Hòa Quý (cũ), nổi tiếng với quần thể danh thắng quốc gia đặc biệt Ngũ Hành Sơn và làng nghề điêu khắc đá mỹ nghệ Non Nước truyền thống. Phường là trục phát triển du lịch nghỉ dưỡng ven biển kết nối Đà Nẵng với Hội An, đồng thời là trung tâm giáo dục đại học quy mô lớn.",
+    "mergedFrom": [
+      "Mỹ An",
+      "Khuê Mỹ",
+      "Hòa Hải",
+      "Hòa Quý (cũ)"
+    ],
+    "areaKm2": 40.19,
+    "population": 115944,
+    "density": 2885,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "40,19 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "115.944 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường di sản văn hóa – du lịch biển và trung tâm giáo dục, công nghệ cao phía Đông Nam."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp Biển Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp sông Cẩm Lệ và phường Hòa Xuân."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp phường Điện Bàn Đông."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường An Hải."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-ngu-hanh-son/1.webp",
+        "label": "Hình 7.1",
+        "caption": "Danh thắng quốc gia đặc biệt Ngũ Hành Sơn (Non Nước) hùng vĩ bên dải biển xanh",
+        "alt": "Danh thắng quốc gia đặc biệt Ngũ Hành Sơn (Non Nước) hùng vĩ bên dải biển xanh"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-ngu-hanh-son/2.webp",
+        "label": "Hình 7.2",
+        "caption": "Làng đá mỹ nghệ Non Nước với các tác phẩm điêu khắc tinh xảo mang đậm bản sắc",
+        "alt": "Làng đá mỹ nghệ Non Nước với các tác phẩm điêu khắc tinh xảo mang đậm bản sắc"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "mapId": 8,
+    "docNo": 8,
+    "slug": "phuong-hoa-khanh",
+    "name": "Phường Hòa Khánh",
+    "type": "Phường",
+    "title": "Phường Hòa Khánh - Đà Nẵng",
+    "introduction": "Phường Hòa Khánh (mới) được sáp nhập từ phường Hòa Khánh Nam, phường Hòa Minh và xã Hòa Sơn (cũ), giữ vai trò là trung tâm giáo dục đại học, y tế chuyên sâu và phát triển đô thị – công nghiệp mở rộng ở khu vực Tây Bắc thành phố. Phường có cơ cấu kinh tế công nghiệp – dịch vụ phát triển mạnh mẽ với cộng đồng sinh viên, chuyên gia và người lao động trẻ năng động.",
+    "mergedFrom": [
+      "Hòa Khánh Nam",
+      "Hòa Minh",
+      "Hòa Sơn (cũ)"
+    ],
+    "areaKm2": 40.93,
+    "population": 112518,
+    "density": 2749,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "40,93 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "112.518 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường trung tâm công nghiệp, giáo dục đào tạo và đô thị mới khu vực Tây Bắc."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Thanh Khê và phường An Khê."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Bà Nà."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Hòa Vang và phường Cẩm Lệ."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Liên Chiểu."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-hoa-khanh/1.webp",
+        "label": "Hình 8.1",
+        "caption": "Trường Đại học Sư phạm – Đại học Đà Nẵng, cơ sở đào tạo đại học lớn khu vực Tây Bắc",
+        "alt": "Trường Đại học Sư phạm – Đại học Đà Nẵng, cơ sở đào tạo đại học lớn khu vực Tây Bắc"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-hoa-khanh/2.webp",
+        "label": "Hình 8.2",
+        "caption": "Bệnh viện Ung bướu Đà Nẵng – cơ sở y tế chuyên sâu hiện đại khu vực miền Trung",
+        "alt": "Bệnh viện Ung bướu Đà Nẵng – cơ sở y tế chuyên sâu hiện đại khu vực miền Trung"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "mapId": 9,
+    "docNo": 9,
+    "slug": "phuong-hai-van",
+    "name": "Phường Hải Vân",
+    "type": "Phường",
+    "title": "Phường Hải Vân - Đà Nẵng",
+    "introduction": "Phường Hải Vân (mới) được sáp nhập từ phường Hòa Hiệp Bắc, phường Hòa Hiệp Nam, xã Hòa Bắc và một phần xã Hòa Liên (cũ), là phường có diện tích tự nhiên lớn nhất thành phố Đà Nẵng. Địa phương gắn liền với đèo Hải Vân – Thiên hạ đệ nhất hùng quan, rừng nguyên sinh Bạch Mã – Hải Vân, du lịch sinh thái cộng đồng Cơ Tu và siêu cảng nước sâu Liên Chiểu.",
+    "mergedFrom": [
+      "Hòa Hiệp Bắc",
+      "Hòa Hiệp Nam",
+      "Hòa Bắc",
+      "một phần Hòa Liên (cũ)"
+    ],
+    "areaKm2": 406.09,
+    "population": 48992,
+    "density": 121,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "406,09 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "48.992 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường có diện tích lớn nhất thành phố, kết hợp kinh tế cảng biển nước sâu với bảo tồn sinh thái rừng."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp Vịnh Đà Nẵng và Biển Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Sông Vàng và xã Bà Nà."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp phường Liên Chiểu."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp thành phố Huế."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-hai-van/1.webp",
+        "label": "Hình 9.1",
+        "caption": "Hải Vân Quan trên đỉnh đèo Hải Vân – di tích lịch sử quốc gia nhìn toàn cảnh vịnh Đà Nẵng",
+        "alt": "Hải Vân Quan trên đỉnh đèo Hải Vân – di tích lịch sử quốc gia nhìn toàn cảnh vịnh Đà Nẵng"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-hai-van/2.webp",
+        "label": "Hình 9.2",
+        "caption": "Thung lũng xanh Hòa Bắc và khu du lịch sinh thái cộng đồng người Cơ Tu tại Tà Lang – Giàn Bí",
+        "alt": "Thung lũng xanh Hòa Bắc và khu du lịch sinh thái cộng đồng người Cơ Tu tại Tà Lang – Giàn Bí"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "mapId": 10,
+    "docNo": 10,
+    "slug": "phuong-lien-chieu",
+    "name": "Phường Liên Chiểu",
+    "type": "Phường",
+    "title": "Phường Liên Chiểu - Đà Nẵng",
+    "introduction": "Phường Liên Chiểu (mới) được sáp nhập từ phường Hòa Khánh Bắc và phần còn lại của xã Hòa Liên (cũ), nằm dọc theo bờ vịnh Đà Nẵng và trục hành lang kinh tế Đông – Tây. Phường phát triển mạnh công nghiệp sạch, công nghệ cao, dịch vụ logistics và du lịch nghỉ dưỡng ven vịnh.",
+    "mergedFrom": [
+      "Hòa Khánh Bắc",
+      "phần còn lại của Hòa Liên (cũ)"
+    ],
+    "areaKm2": 41.19,
+    "population": 70628,
+    "density": 1715,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "41,19 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "70.628 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường đô thị công nghiệp công nghệ cao, dịch vụ logistics và du lịch ven vịnh."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp Vịnh Đà Nẵng."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Bà Nà."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp phường Hòa Khánh và phường Thanh Khê."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Hải Vân."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-lien-chieu/1.webp",
+        "label": "Hình 10.1",
+        "caption": "Khu Công nghệ cao Đà Nẵng – trung tâm nghiên cứu, đổi mới sáng tạo hiện đại",
+        "alt": "Khu Công nghệ cao Đà Nẵng – trung tâm nghiên cứu, đổi mới sáng tạo hiện đại"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-lien-chieu/2.webp",
+        "label": "Hình 10.2",
+        "caption": "Trường Đại học Bách khoa – Đại học Đà Nẵng, trung tâm đào tạo kỹ thuật hàng đầu miền Trung",
+        "alt": "Trường Đại học Bách khoa – Đại học Đà Nẵng, trung tâm đào tạo kỹ thuật hàng đầu miền Trung"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "mapId": 11,
+    "docNo": 11,
+    "slug": "phuong-cam-le",
+    "name": "Phường Cẩm Lệ",
+    "type": "Phường",
+    "title": "Phường Cẩm Lệ - Đà Nẵng",
+    "introduction": "Phường Cẩm Lệ (mới) được sáp nhập từ các phường Hòa Thọ Tây, Hòa Thọ Đông và Khuê Trung (cũ), tọa lạc bên bờ sông Cẩm Lệ hiền hòa ở cửa ngõ phía Nam khu vực trung tâm. Phường có thế mạnh về thương mại dịch vụ, công nghiệp nhẹ và truyền thống văn hóa làng xã đặc sắc như nghề làm bánh khô mè Cẩm Lệ.",
+    "mergedFrom": [
+      "Hòa Thọ Tây",
+      "Hòa Thọ Đông",
+      "Khuê Trung (cũ)"
+    ],
+    "areaKm2": 14.05,
+    "population": 78837,
+    "density": 5611,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "14,05 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "78.837 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường trung tâm giao thương, dịch vụ và công nghiệp nhẹ cửa ngõ phía Nam."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Hòa Cường và phường Hòa Xuân."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Hòa Vang."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Hòa Tiến."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường An Khê và phường Hòa Khánh."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-cam-le/1.webp",
+        "label": "Hình 11.1",
+        "caption": "Cầu Cẩm Lệ bắc qua dòng sông Cẩm Lệ kết nối giao thương khu vực phía Nam thành phố",
+        "alt": "Cầu Cẩm Lệ bắc qua dòng sông Cẩm Lệ kết nối giao thương khu vực phía Nam thành phố"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-cam-le/2.webp",
+        "label": "Hình 11.2",
+        "caption": "Làng nghề truyền thống bánh khô mè Cẩm Lệ – đặc sản ẩm thực nổi tiếng xứ Quảng",
+        "alt": "Làng nghề truyền thống bánh khô mè Cẩm Lệ – đặc sản ẩm thực nổi tiếng xứ Quảng"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "mapId": 12,
+    "docNo": 12,
+    "slug": "phuong-hoa-xuan",
+    "name": "Phường Hòa Xuân",
+    "type": "Phường",
+    "title": "Phường Hòa Xuân - Đà Nẵng",
+    "introduction": "Phường Hòa Xuân (mới) được sáp nhập từ phường Hòa Xuân và các xã Hòa Châu, Hòa Phước (cũ), là khu đô thị sinh thái ven sông hiện đại bậc nhất được bao bọc bởi các dòng sông Cẩm Lệ, Cổ Cò và Đô Tỏa. Phường kết hợp hài hòa giữa không gian đô thị xanh văn minh với nét đẹp làng quê truyền thống ven sông.",
+    "mergedFrom": [
+      "Hòa Xuân",
+      "Hòa Châu",
+      "Hòa Phước (cũ)"
+    ],
+    "areaKm2": 27.96,
+    "population": 85580,
+    "density": 3061,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "27,96 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "85.580 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường đô thị sinh thái ven sông hiện đại kết nối mở rộng không gian đô thị về phía Nam."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Ngũ Hành Sơn."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp phường Cẩm Lệ và xã Hòa Tiến."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp phường Điện Bàn Bắc."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Hòa Cường."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-hoa-xuan/1.webp",
+        "label": "Hình 12.1",
+        "caption": "Toàn cảnh khu đô thị sinh thái Hòa Xuân xanh mát giữa hợp lưu các dòng sông",
+        "alt": "Toàn cảnh khu đô thị sinh thái Hòa Xuân xanh mát giữa hợp lưu các dòng sông"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-hoa-xuan/2.webp",
+        "label": "Hình 12.2",
+        "caption": "Đình làng Phong Lệ và lễ hội Mục Đồng truyền thống đặc sắc tại Hòa Châu",
+        "alt": "Đình làng Phong Lệ và lễ hội Mục Đồng truyền thống đặc sắc tại Hòa Châu"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "mapId": 13,
+    "docNo": 13,
+    "slug": "phuong-tam-ky",
+    "name": "Phường Tam Kỳ",
+    "type": "Phường",
+    "title": "Phường Tam Kỳ - Đà Nẵng",
+    "introduction": "Phường Tam Kỳ (mới) được sáp nhập từ các phường An Mỹ, An Xuân và Trường Xuân (cũ), là trung tâm đô thị, hành chính, thương mại và dịch vụ sầm uất bậc nhất ở khu vực phía Nam thành phố Đà Nẵng. Với bề dày truyền thống lịch sử, giáo dục và hạ tầng đô thị đồng bộ, phường giữ vai trò hạt nhân thúc đẩy phát triển kinh tế – xã hội cho toàn vùng phía Nam.",
+    "mergedFrom": [
+      "An Mỹ",
+      "An Xuân",
+      "Trường Xuân (cũ)"
+    ],
+    "areaKm2": 8.36,
+    "population": 44503,
+    "density": 5323,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "8,36 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "44.503 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường trung tâm đô thị, hành chính – thương mại dịch vụ khu vực phía Nam thành phố."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Quảng Phú."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp phường Hương Trà."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Tam Xuân."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Bàn Thạch."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-tam-ky/1.webp",
+        "label": "Hình 13.1",
+        "caption": "Quảng trường 24/3 Tam Kỳ – không gian văn hóa, sự kiện trung tâm khu vực phía Nam",
+        "alt": "Quảng trường 24/3 Tam Kỳ – không gian văn hóa, sự kiện trung tâm khu vực phía Nam"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-tam-ky/2.webp",
+        "label": "Hình 13.2",
+        "caption": "Bảo tàng Quảng Nam (cơ sở Tam Kỳ) lưu giữ nhiều hiện vật lịch sử và văn hóa Chăm Pa",
+        "alt": "Bảo tàng Quảng Nam (cơ sở Tam Kỳ) lưu giữ nhiều hiện vật lịch sử và văn hóa Chăm Pa"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "mapId": 14,
+    "docNo": 14,
+    "slug": "phuong-quang-phu",
+    "name": "Phường Quảng Phú",
+    "type": "Phường",
+    "title": "Phường Quảng Phú - Đà Nẵng",
+    "introduction": "Phường Quảng Phú (mới) được sáp nhập từ phường An Phú và các xã Tam Thanh, Tam Phú (cũ), nằm ở phía Đông khu vực Tam Kỳ với bờ biển dài cùng hệ thống sông Bàn Thạch, sông Trường Giang tạo nên cảnh quan sông nước hài hòa. Địa phương có thế mạnh nổi bật về kinh tế biển, nuôi trồng thủy sản và du lịch cộng đồng ven biển.",
+    "mergedFrom": [
+      "An Phú",
+      "Tam Thanh",
+      "Tam Phú (cũ)"
+    ],
+    "areaKm2": 36.21,
+    "population": 28845,
+    "density": 797,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "36,21 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "28.845 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường đô thị ven biển gắn với du lịch văn hóa – lịch sử và kinh tế thủy sản."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp Biển Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp phường Tam Kỳ và phường Bàn Thạch."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Tam Xuân."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Thăng Trường."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-quang-phu/1.webp",
+        "label": "Hình 14.1",
+        "caption": "Tượng đài Mẹ Việt Nam Anh hùng trên núi Cấm – công trình văn hóa lịch sử kỳ vĩ",
+        "alt": "Tượng đài Mẹ Việt Nam Anh hùng trên núi Cấm – công trình văn hóa lịch sử kỳ vĩ"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-quang-phu/2.webp",
+        "label": "Hình 14.2",
+        "caption": "Làng bích họa Tam Thanh và bãi biển Tam Thanh rực rỡ sắc màu nghệ thuật cộng đồng",
+        "alt": "Làng bích họa Tam Thanh và bãi biển Tam Thanh rực rỡ sắc màu nghệ thuật cộng đồng"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "mapId": 15,
+    "docNo": 15,
+    "slug": "phuong-huong-tra",
+    "name": "Phường Hương Trà",
+    "type": "Phường",
+    "title": "Phường Hương Trà - Đà Nẵng",
+    "introduction": "Phường Hương Trà (mới) được sáp nhập từ phường An Sơn, phường Hòa Hương và xã Tam Ngọc (cũ), nằm dọc theo dòng sông Tam Kỳ thơ mộng với những hàng cây sưa cổ thụ nở hoa vàng rực mỗi độ xuân về. Phường định hướng phát triển đô thị sinh thái xanh, gắn kết hài hòa với bảo tồn cảnh quan thiên nhiên và du lịch văn hóa cộng đồng.",
+    "mergedFrom": [
+      "An Sơn",
+      "Hòa Hương",
+      "Tam Ngọc (cũ)"
+    ],
+    "areaKm2": 14.64,
+    "population": 33500,
+    "density": 2288,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "14,64 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "33.500 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường đô thị sinh thái ven sông gắn với bảo tồn di sản và du lịch cộng đồng."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Tam Kỳ."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Phú Ninh."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Tam Xuân và xã Phú Ninh."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Bàn Thạch và xã Chiên Đàn."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-huong-tra/1.webp",
+        "label": "Hình 15.1",
+        "caption": "Làng sinh thái Hương Trà rực rỡ sắc hoa sưa vàng bên bờ sông Tam Kỳ",
+        "alt": "Làng sinh thái Hương Trà rực rỡ sắc hoa sưa vàng bên bờ sông Tam Kỳ"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-huong-tra/2.webp",
+        "label": "Hình 15.2",
+        "caption": "Văn Thánh Khổng Miếu (Tam Kỳ) – di tích lịch sử tôn vinh truyền thống hiếu học",
+        "alt": "Văn Thánh Khổng Miếu (Tam Kỳ) – di tích lịch sử tôn vinh truyền thống hiếu học"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "mapId": 16,
+    "docNo": 16,
+    "slug": "phuong-ban-thach",
+    "name": "Phường Bàn Thạch",
+    "type": "Phường",
+    "title": "Phường Bàn Thạch - Đà Nẵng",
+    "introduction": "Phường Bàn Thạch (mới) được sáp nhập từ phường Tân Thạnh, phường Hòa Thuận và xã Tam Thăng (cũ), tọa lạc tại cửa ngõ phía Bắc khu vực đô thị Tam Kỳ trên trục Quốc lộ 1A và đường sắt Bắc – Nam. Phường tập trung phát triển công nghiệp sạch, tiểu thủ công nghiệp, thương mại dịch vụ và hạ tầng logistics kết nối khu vực phía Nam thành phố.",
+    "mergedFrom": [
+      "Tân Thạnh",
+      "Hòa Thuận",
+      "Tam Thăng (cũ)"
+    ],
+    "areaKm2": 34.77,
+    "population": 36800,
+    "density": 1058,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "34,77 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "36.800 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường phát triển công nghiệp, dịch vụ logistics và bảo tồn di tích lịch sử cách mạng."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Quảng Phú."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Chiên Đàn."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp phường Tam Kỳ và phường Hương Trà."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Thăng Trường và xã Chiên Đàn."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-ban-thach/1.webp",
+        "label": "Hình 16.1",
+        "caption": "Khu công nghiệp Tam Thăng – động lực phát triển công nghiệp hiện đại khu vực phía Nam",
+        "alt": "Khu công nghiệp Tam Thăng – động lực phát triển công nghiệp hiện đại khu vực phía Nam"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-ban-thach/2.webp",
+        "label": "Hình 16.2",
+        "caption": "Địa đạo Kỳ Anh – di tích lịch sử cách mạng độc đáo được ví như Củ Chi thứ hai ở miền Trung",
+        "alt": "Địa đạo Kỳ Anh – di tích lịch sử cách mạng độc đáo được ví như Củ Chi thứ hai ở miền Trung"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "mapId": 17,
+    "docNo": 17,
+    "slug": "phuong-dien-ban",
+    "name": "Phường Điện Bàn",
+    "type": "Phường",
+    "title": "Phường Điện Bàn - Đà Nẵng",
+    "introduction": "Phường Điện Bàn (mới) được sáp nhập từ các phường Điện Phương, Điện Minh và Vĩnh Điện (cũ), là trung tâm hành chính, văn hóa và dịch vụ sầm uất của vùng hạ lưu sông Thu Bồn. Vùng đất này giàu truyền thống yêu nước, hiếu học với nhiều làng nghề thủ công lâu đời và giữ vai trò cầu nối kinh tế quan trọng giữa trung tâm Đà Nẵng với Hội An.",
+    "mergedFrom": [
+      "Điện Phương",
+      "Điện Minh",
+      "Vĩnh Điện (cũ)"
+    ],
+    "areaKm2": 19.78,
+    "population": 41200,
+    "density": 2083,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "19,78 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "41.200 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường trung tâm hành chính, văn hóa và làng nghề truyền thống vùng hạ lưu sông Thu Bồn."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Điện Bàn Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Điện Bàn Tây."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Nam Phước và xã Duy Xuyên."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường An Thắng."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-dien-ban/1.webp",
+        "label": "Hình 17.1",
+        "caption": "Nhà lưu niệm Anh hùng liệt sĩ Nguyễn Văn Trỗi và Bảo tàng Điện Bàn",
+        "alt": "Nhà lưu niệm Anh hùng liệt sĩ Nguyễn Văn Trỗi và Bảo tàng Điện Bàn"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-dien-ban/2.webp",
+        "label": "Hình 17.2",
+        "caption": "Làng đúc đồng Phước Kiều – di sản văn hóa phi vật thể quốc gia nổi tiếng với nghề đúc chiêng",
+        "alt": "Làng đúc đồng Phước Kiều – di sản văn hóa phi vật thể quốc gia nổi tiếng với nghề đúc chiêng"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "mapId": 18,
+    "docNo": 18,
+    "slug": "phuong-dien-ban-dong",
+    "name": "Phường Điện Bàn Đông",
+    "type": "Phường",
+    "title": "Phường Điện Bàn Đông - Đà Nẵng",
+    "introduction": "Phường Điện Bàn Đông (mới) được sáp nhập từ các phường Điện Nam Đông, Điện Nam Trung, Điện Dương, Điện Ngọc và Điện Nam Bắc (cũ), tạo thành hành lang phát triển đô thị – công nghiệp – du lịch ven biển năng động kết nối trực tiếp Ngũ Hành Sơn với Hội An. Phường sở hữu bãi biển Hà My tuyệt đẹp cùng Khu công nghiệp Điện Nam – Điện Ngọc sầm uất.",
+    "mergedFrom": [
+      "Điện Nam Đông",
+      "Điện Nam Trung",
+      "Điện Dương",
+      "Điện Ngọc",
+      "Điện Nam Bắc (cũ)"
+    ],
+    "areaKm2": 61.02,
+    "population": 72100,
+    "density": 1182,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "61,02 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "72.100 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường đô thị công nghiệp – du lịch ven biển năng động trên hành lang Đà Nẵng – Hội An."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp Biển Đông và phường Hội An Tây."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp phường Điện Bàn và phường An Thắng."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp phường Hội An."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Ngũ Hành Sơn."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-dien-ban-dong/1.webp",
+        "label": "Hình 18.1",
+        "caption": "Bãi biển Hà My hoang sơ, thơ mộng được bình chọn trong top bãi biển đẹp châu Á",
+        "alt": "Bãi biển Hà My hoang sơ, thơ mộng được bình chọn trong top bãi biển đẹp châu Á"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-dien-ban-dong/2.webp",
+        "label": "Hình 18.2",
+        "caption": "Khu công nghiệp Điện Nam – Điện Ngọc – trung tâm sản xuất công nghiệp trọng điểm",
+        "alt": "Khu công nghiệp Điện Nam – Điện Ngọc – trung tâm sản xuất công nghiệp trọng điểm"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "mapId": 19,
+    "docNo": 19,
+    "slug": "phuong-an-thang",
+    "name": "Phường An Thắng",
+    "type": "Phường",
+    "title": "Phường An Thắng - Đà Nẵng",
+    "introduction": "Phường An Thắng (mới) được sáp nhập từ các phường Điện An, Điện Thắng Nam và Điện Thắng Trung (cũ), là đô thị giao thương sầm uất nằm dọc trên trục huyết mạch Quốc lộ 1A ở cửa ngõ phía Bắc vùng Điện Bàn. Địa phương có thế mạnh về thương mại dịch vụ, tiểu thủ công nghiệp và giàu truyền thống cách mạng.",
+    "mergedFrom": [
+      "Điện An",
+      "Điện Thắng Nam",
+      "Điện Thắng Trung (cũ)"
+    ],
+    "areaKm2": 19.64,
+    "population": 34900,
+    "density": 1777,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "19,64 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "34.900 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường đô thị cửa ngõ giao thương trên trục Quốc lộ 1A, giàu truyền thống lịch sử."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Điện Bàn Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Điện Bàn Tây."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp phường Điện Bàn."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Điện Bàn Bắc."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-an-thang/1.webp",
+        "label": "Hình 19.1",
+        "caption": "Nhà lưu niệm Mẹ Việt Nam Anh hùng Nguyễn Thị Thứ tại quê hương Thanh Quýt",
+        "alt": "Nhà lưu niệm Mẹ Việt Nam Anh hùng Nguyễn Thị Thứ tại quê hương Thanh Quýt"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-an-thang/2.webp",
+        "label": "Hình 19.2",
+        "caption": "Trục đô thị thương mại – dịch vụ sầm uất dọc tuyến Quốc lộ 1A qua phường An Thắng",
+        "alt": "Trục đô thị thương mại – dịch vụ sầm uất dọc tuyến Quốc lộ 1A qua phường An Thắng"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "mapId": 20,
+    "docNo": 20,
+    "slug": "phuong-dien-ban-bac",
+    "name": "Phường Điện Bàn Bắc",
+    "type": "Phường",
+    "title": "Phường Điện Bàn Bắc - Đà Nẵng",
+    "introduction": "Phường Điện Bàn Bắc (mới) được sáp nhập từ phường Điện Thắng Bắc cùng các xã Điện Hòa và Điện Tiến (cũ), giữ vai trò là không gian đô thị chuyển tiếp kết nối trực tiếp với khu vực Hòa Xuân, Hòa Tiến. Phường phát triển hài hòa giữa đô thị mới, nông nghiệp sạch và du lịch sinh thái vùng đồi Bồ Bồ.",
+    "mergedFrom": [
+      "Điện Thắng Bắc",
+      "Điện Hòa",
+      "Điện Tiến (cũ)"
+    ],
+    "areaKm2": 36.39,
+    "population": 30780,
+    "density": 846,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "36,39 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "30.780 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường đô thị vùng ven kết nối không gian phát triển phía Nam khu vực trung tâm thành phố."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Ngũ Hành Sơn và phường Điện Bàn Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Hòa Tiến."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp phường An Thắng và xã Điện Bàn Tây."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Hòa Xuân."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-dien-ban-bac/1.webp",
+        "label": "Hình 20.1",
+        "caption": "Di tích lịch sử Bồ Bồ – căn cứ cách mạng nổi tiếng gắn với chiến thắng Bồ Bồ lịch sử",
+        "alt": "Di tích lịch sử Bồ Bồ – căn cứ cách mạng nổi tiếng gắn với chiến thắng Bồ Bồ lịch sử"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-dien-ban-bac/2.webp",
+        "label": "Hình 20.2",
+        "caption": "Cảnh quan làng quê sinh thái và vùng chuyên canh nông nghiệp sạch tại Điện Tiến – Điện Hòa",
+        "alt": "Cảnh quan làng quê sinh thái và vùng chuyên canh nông nghiệp sạch tại Điện Tiến – Điện Hòa"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "mapId": 21,
+    "docNo": 21,
+    "slug": "phuong-hoi-an",
+    "name": "Phường Hội An",
+    "type": "Phường",
+    "title": "Phường Hội An - Đà Nẵng",
+    "introduction": "Phường Hội An (mới) được sáp nhập từ các phường Minh An, Cẩm Phô, Sơn Phong, Cẩm Nam và xã Cẩm Kim (cũ), là vùng lõi của Di sản Văn hóa Thế giới Đô thị cổ Hội An bên dòng sông Hoài thơ mộng. Phường nổi bật với quần thể kiến trúc cổ kính, văn hóa giao thoa đặc sắc và các làng nghề thủ công truyền thống như mộc Kim Bồng.",
+    "mergedFrom": [
+      "Minh An",
+      "Cẩm Phô",
+      "Sơn Phong",
+      "Cẩm Nam",
+      "Cẩm Kim (cũ)"
+    ],
+    "areaKm2": 10.81,
+    "population": 37222,
+    "density": 3443,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "10,81 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "37.222 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường trung tâm Di sản Văn hóa Thế giới, trọng điểm du lịch văn hóa quốc tế của thành phố."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Hội An Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp phường Hội An Tây và phường Điện Bàn Đông."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp sông Thu Bồn và xã Duy Nghĩa."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Điện Bàn Đông."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-hoi-an/1.webp",
+        "label": "Hình 21.1",
+        "caption": "Chùa Cầu (Lai Viễn Kiều) – biểu tượng kiến trúc và văn hóa trăm năm của Đô thị cổ Hội An",
+        "alt": "Chùa Cầu (Lai Viễn Kiều) – biểu tượng kiến trúc và văn hóa trăm năm của Đô thị cổ Hội An"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-hoi-an/2.webp",
+        "label": "Hình 21.2",
+        "caption": "Phố cổ Hội An lung linh ánh đèn lồng bên bờ sông Hoài về đêm",
+        "alt": "Phố cổ Hội An lung linh ánh đèn lồng bên bờ sông Hoài về đêm"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "mapId": 22,
+    "docNo": 22,
+    "slug": "phuong-hoi-an-dong",
+    "name": "Phường Hội An Đông",
+    "type": "Phường",
+    "title": "Phường Hội An Đông - Đà Nẵng",
+    "introduction": "Phường Hội An Đông (mới) được sáp nhập từ phường Cẩm Châu, phường Cửa Đại và xã Cẩm Thanh (cũ), nằm ở vùng hạ lưu sông Thu Bồn tiếp giáp Biển Đông. Địa phương nổi tiếng toàn cầu với khu du lịch sinh thái rừng dừa Bảy Mẫu độc đáo, bãi biển Cửa Đại và các mô hình du lịch cộng đồng xanh bền vững.",
+    "mergedFrom": [
+      "Cẩm Châu",
+      "Cửa Đại",
+      "Cẩm Thanh (cũ)"
+    ],
+    "areaKm2": 18.22,
+    "population": 31109,
+    "density": 1707,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "18,22 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "31.109 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường du lịch sinh thái sông nước – biển đảo và nghỉ dưỡng cao cấp."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp Biển Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp phường Hội An."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp cửa sông Thu Bồn và xã Duy Nghĩa."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Hội An Tây."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-hoi-an-dong/1.webp",
+        "label": "Hình 22.1",
+        "caption": "Rừng dừa Bảy Mẫu Cẩm Thanh – trải nghiệm du lịch sinh thái sông nước đặc trưng",
+        "alt": "Rừng dừa Bảy Mẫu Cẩm Thanh – trải nghiệm du lịch sinh thái sông nước đặc trưng"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-hoi-an-dong/2.webp",
+        "label": "Hình 22.2",
+        "caption": "Vùng cửa biển Cửa Đại nhìn ra cụm đảo Cù Lao Chàm",
+        "alt": "Vùng cửa biển Cửa Đại nhìn ra cụm đảo Cù Lao Chàm"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "mapId": 23,
+    "docNo": 23,
+    "slug": "phuong-hoi-an-tay",
+    "name": "Phường Hội An Tây",
+    "type": "Phường",
+    "title": "Phường Hội An Tây - Đà Nẵng",
+    "introduction": "Phường Hội An Tây (mới) được sáp nhập từ các phường Thanh Hà, Tân An, Cẩm An và xã Cẩm Hà (cũ), sở hữu bãi biển An Bàng quyến rũ cùng hệ thống các làng nghề truyền thống trứ danh như làng gốm Thanh Hà, làng rau hữu cơ Trà Quế và làng quất cảnh Cẩm Hà.",
+    "mergedFrom": [
+      "Thanh Hà",
+      "Tân An",
+      "Cẩm An",
+      "Cẩm Hà (cũ)"
+    ],
+    "areaKm2": 18.09,
+    "population": 42370,
+    "density": 2342,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "18,09 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "42.370 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Phường phát triển du lịch biển kết hợp bảo tồn làng nghề truyền thống và nông nghiệp xanh."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp Biển Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp phường Điện Bàn Đông."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp phường Hội An và phường Hội An Đông."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Điện Bàn Đông."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/phuong-hoi-an-tay/1.webp",
+        "label": "Hình 23.1",
+        "caption": "Làng gốm Thanh Hà hơn 500 năm tuổi với không gian kiến trúc đất nung bên sông Thu Bồn",
+        "alt": "Làng gốm Thanh Hà hơn 500 năm tuổi với không gian kiến trúc đất nung bên sông Thu Bồn"
+      },
+      {
+        "src": "/assets/images/xa-phuong/phuong-hoi-an-tay/2.webp",
+        "label": "Hình 23.2",
+        "caption": "Làng rau Trà Quế – làng du lịch tốt nhất thế giới nổi tiếng với nghề trồng rau hữu cơ",
+        "alt": "Làng rau Trà Quế – làng du lịch tốt nhất thế giới nổi tiếng với nghề trồng rau hữu cơ"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "mapId": 24,
+    "docNo": 24,
+    "slug": "xa-hoa-vang",
+    "name": "Xã Hòa Vang",
+    "type": "Xã",
+    "title": "Xã Hòa Vang - Đà Nẵng",
+    "introduction": "Xã Hòa Vang (mới) được sáp nhập từ xã Hòa Phong và xã Hòa Phú (cũ), nằm ở cửa ngõ phía Tây khu vực trung tâm thành phố Đà Nẵng, có địa hình chuyển tiếp hài hòa giữa đồng bằng và đồi núi. Xã nổi bật với các khu du lịch sinh thái suối khoáng nóng, thác nước tự nhiên và vùng chuyên canh nông nghiệp sạch.",
+    "mergedFrom": [
+      "Hòa Phong",
+      "Hòa Phú (cũ)"
+    ],
+    "areaKm2": 107.61,
+    "population": 26712,
+    "density": 248,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "107,61 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "26.712 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã trung tâm vùng bán sơn địa phía Tây, phát triển nông nghiệp công nghệ cao và du lịch sinh thái."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Cẩm Lệ và phường Hòa Xuân."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Bà Nà và xã Sông Vàng."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Hòa Tiến và phường Điện Bàn Bắc."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Hòa Khánh."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-hoa-vang/1.webp",
+        "label": "Hình 24.1",
+        "caption": "Khu du lịch sinh thái suối khoáng nóng Núi Thần Tài giữa thiên nhiên xanh mát",
+        "alt": "Khu du lịch sinh thái suối khoáng nóng Núi Thần Tài giữa thiên nhiên xanh mát"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-hoa-vang/2.webp",
+        "label": "Hình 24.2",
+        "caption": "Cổng chào và không gian trung tâm hành chính xã Hòa Vang khang trang, hiện đại",
+        "alt": "Cổng chào và không gian trung tâm hành chính xã Hòa Vang khang trang, hiện đại"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "mapId": 25,
+    "docNo": 25,
+    "slug": "xa-hoa-tien",
+    "name": "Xã Hòa Tiến",
+    "type": "Xã",
+    "title": "Xã Hòa Tiến - Đà Nẵng",
+    "introduction": "Xã Hòa Tiến (mới) được sáp nhập từ xã Hòa Khương và xã Hòa Tiến (cũ), là vùng đồng bằng trù phú nằm bên sông Yên và sông Cầu Đỏ ở phía Nam khu vực trung tâm thành phố. Địa phương đi đầu trong xây dựng nông thôn mới kiểu mẫu, chuyên canh lúa chất lượng cao, rau an toàn và bảo tồn văn hóa làng xã truyền thống.",
+    "mergedFrom": [
+      "Hòa Khương",
+      "Hòa Tiến (cũ)"
+    ],
+    "areaKm2": 65.9,
+    "population": 38823,
+    "density": 589,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "65,90 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "38.823 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã đồng bằng trù phú phía Nam, trọng điểm sản xuất lúa chất lượng cao và nông thôn mới kiểu mẫu."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Hòa Xuân và phường Điện Bàn Bắc."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Hòa Vang và xã Đại Lộc."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Điện Bàn Tây."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Cẩm Lệ."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-hoa-tien/1.webp",
+        "label": "Hình 25.1",
+        "caption": "Cánh đồng lúa xanh mướt và hệ thống thủy lợi trù phú tại vùng đồng bằng Hòa Tiến",
+        "alt": "Cánh đồng lúa xanh mướt và hệ thống thủy lợi trù phú tại vùng đồng bằng Hòa Tiến"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-hoa-tien/2.webp",
+        "label": "Hình 25.2",
+        "caption": "Đình làng Bồ Bản – di tích kiến trúc nghệ thuật cấp quốc gia tiêu biểu của vùng Hòa Tiến",
+        "alt": "Đình làng Bồ Bản – di tích kiến trúc nghệ thuật cấp quốc gia tiêu biểu của vùng Hòa Tiến"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "mapId": 26,
+    "docNo": 26,
+    "slug": "xa-ba-na",
+    "name": "Xã Bà Nà",
+    "type": "Xã",
+    "title": "Xã Bà Nà - Đà Nẵng",
+    "introduction": "Xã Bà Nà (mới) được sáp nhập từ xã Hòa Ninh và xã Hòa Nhơn (cũ), gắn liền với Khu du lịch quốc gia Bà Nà – Núi Chúa và công trình Cầu Vàng nổi tiếng thế giới. Với khí hậu ôn hòa bốn mùa trong một ngày và hệ sinh thái rừng nguyên sinh đa dạng, xã giữ vai trò trọng điểm về du lịch nghỉ dưỡng và bảo tồn thiên nhiên.",
+    "mergedFrom": [
+      "Hòa Ninh",
+      "Hòa Nhơn (cũ)"
+    ],
+    "areaKm2": 136.41,
+    "population": 25267,
+    "density": 185,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "136,41 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "25.267 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã du lịch sinh thái nghỉ dưỡng tầm cỡ quốc tế gắn liền với quần thể Bà Nà – Núi Chúa."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Liên Chiểu và phường Hòa Khánh."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Sông Vàng và xã Đông Giang."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Hòa Vang."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Hải Vân."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-ba-na/1.webp",
+        "label": "Hình 26.1",
+        "caption": "Cầu Vàng trên đỉnh Bà Nà – biểu tượng du lịch nổi tiếng của thành phố Đà Nẵng",
+        "alt": "Cầu Vàng trên đỉnh Bà Nà – biểu tượng du lịch nổi tiếng của thành phố Đà Nẵng"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-ba-na/2.webp",
+        "label": "Hình 26.2",
+        "caption": "Khu bảo tồn thiên nhiên Bà Nà – Núi Chúa với hệ động thực vật rừng phong phú",
+        "alt": "Khu bảo tồn thiên nhiên Bà Nà – Núi Chúa với hệ động thực vật rừng phong phú"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "mapId": 27,
+    "docNo": 27,
+    "slug": "xa-nui-thanh",
+    "name": "Xã Núi Thành",
+    "type": "Xã",
+    "title": "Xã Núi Thành - Đà Nẵng",
+    "introduction": "Xã Núi Thành (mới) được sáp nhập từ thị trấn Núi Thành và các xã Tam Quang, Tam Nghĩa, Tam Hiệp, Tam Giang (cũ), là trung tâm kinh tế, công nghiệp, cảng biển và hàng không sôi động bậc nhất ở cực Nam thành phố Đà Nẵng. Nằm trong vùng lõi Khu kinh tế mở Chu Lai với sân bay Chu Lai, cảng Kỳ Hà – Chu Lai và các tổ hợp công nghiệp ô tô, cơ khí quy mô lớn.",
+    "mergedFrom": [
+      "Núi Thành",
+      "Tam Quang",
+      "Tam Nghĩa",
+      "Tam Hiệp",
+      "Tam Giang (cũ)"
+    ],
+    "areaKm2": 124.78,
+    "population": 66215,
+    "density": 531,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "124,78 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "66.215 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã trung tâm công nghiệp, cảng biển và hàng không trọng điểm nằm trong Khu kinh tế mở Chu Lai."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp Biển Đông và xã Tam Hải."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Tam Mỹ."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp tỉnh Quảng Ngãi."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Tam Anh."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-nui-thanh/1.webp",
+        "label": "Hình 27.1",
+        "caption": "Khu phức hợp công nghiệp ô tô và cơ khí Chu Lai – động lực tăng trưởng phía Nam",
+        "alt": "Khu phức hợp công nghiệp ô tô và cơ khí Chu Lai – động lực tăng trưởng phía Nam"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-nui-thanh/2.webp",
+        "label": "Hình 27.2",
+        "caption": "Cảng biển Chu Lai – Kỳ Hà và đội tàu đánh bắt hải sản xa bờ xã Núi Thành",
+        "alt": "Cảng biển Chu Lai – Kỳ Hà và đội tàu đánh bắt hải sản xa bờ xã Núi Thành"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "mapId": 28,
+    "docNo": 28,
+    "slug": "xa-tam-my",
+    "name": "Xã Tam Mỹ",
+    "type": "Xã",
+    "title": "Xã Tam Mỹ - Đà Nẵng",
+    "introduction": "Xã Tam Mỹ (mới) được sáp nhập từ các xã Tam Mỹ Đông, Tam Mỹ Tây và Tam Trà (cũ), nằm ở vùng bán sơn địa phía Tây Nam khu vực Núi Thành, có địa hình đồi núi xen thung lũng màu mỡ. Xã phát triển mạnh kinh tế rừng trồng nguyên liệu, cây ăn quả đặc sản và bảo tồn hệ sinh thái tự nhiên vùng giáp ranh.",
+    "mergedFrom": [
+      "Tam Mỹ Đông",
+      "Tam Mỹ Tây",
+      "Tam Trà (cũ)"
+    ],
+    "areaKm2": 173.14,
+    "population": 18064,
+    "density": 104,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "173,14 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "18.064 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã bán sơn địa phía Tây Nam Núi Thành, phát triển lâm nghiệp bền vững và cây ăn quả đặc sản."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Núi Thành."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Đức Phú."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp tỉnh Quảng Ngãi."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Tam Anh."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-tam-my/1.webp",
+        "label": "Hình 28.1",
+        "caption": "Cảnh quan đồi rừng xanh mát và các trang trại cây ăn quả đặc sản tại xã Tam Mỹ",
+        "alt": "Cảnh quan đồi rừng xanh mát và các trang trại cây ăn quả đặc sản tại xã Tam Mỹ"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-tam-my/2.webp",
+        "label": "Hình 28.2",
+        "caption": "Hồ thủy lợi Thái Xuân phục vụ sản xuất nông nghiệp và điều hòa sinh thái vùng",
+        "alt": "Hồ thủy lợi Thái Xuân phục vụ sản xuất nông nghiệp và điều hòa sinh thái vùng"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "mapId": 29,
+    "docNo": 29,
+    "slug": "xa-tam-anh",
+    "name": "Xã Tam Anh",
+    "type": "Xã",
+    "title": "Xã Tam Anh - Đà Nẵng",
+    "introduction": "Xã Tam Anh (mới) được sáp nhập từ các xã Tam Hòa, Tam Anh Bắc và Tam Anh Nam (cũ), tọa lạc trên trục Quốc lộ 1A và đường cao tốc Đà Nẵng – Quảng Ngãi, trải dài từ vùng đồi phía Tây ra đến sông Trường Giang và Biển Đông. Xã là không gian mở rộng quan trọng của các khu công nghiệp phụ trợ và dịch vụ logistics.",
+    "mergedFrom": [
+      "Tam Hòa",
+      "Tam Anh Bắc",
+      "Tam Anh Nam (cũ)"
+    ],
+    "areaKm2": 84.32,
+    "population": 35420,
+    "density": 420,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "84,32 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "35.420 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã phát triển công nghiệp phụ trợ, khu công nghiệp công nghệ cao và kinh tế ven sông Trường Giang."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp Biển Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Đức Phú."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Núi Thành và xã Tam Mỹ."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Tam Xuân."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-tam-anh/1.webp",
+        "label": "Hình 29.1",
+        "caption": "Khu công nghiệp Tam Anh với hạ tầng hiện đại kết nối tuyến cao tốc Bắc – Nam",
+        "alt": "Khu công nghiệp Tam Anh với hạ tầng hiện đại kết nối tuyến cao tốc Bắc – Nam"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-tam-anh/2.webp",
+        "label": "Hình 29.2",
+        "caption": "Vùng sinh thái ven sông Trường Giang và cánh đồng nuôi trồng thủy sản Tam Hòa",
+        "alt": "Vùng sinh thái ven sông Trường Giang và cánh đồng nuôi trồng thủy sản Tam Hòa"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "mapId": 30,
+    "docNo": 30,
+    "slug": "xa-duc-phu",
+    "name": "Xã Đức Phú",
+    "type": "Xã",
+    "title": "Xã Đức Phú - Đà Nẵng",
+    "introduction": "Xã Đức Phú (mới) được sáp nhập từ xã Tam Sơn và xã Tam Thạnh (cũ), là xã miền núi thấp nằm ở phía Tây khu vực Núi Thành, nổi bật với cảnh quan núi rừng hùng vĩ và hồ chứa nước Phú Ninh mở rộng. Địa phương phát triển kinh tế lâm nghiệp bền vững, chăn nuôi trang trại và du lịch sinh thái hồ nước.",
+    "mergedFrom": [
+      "Tam Sơn",
+      "Tam Thạnh (cũ)"
+    ],
+    "areaKm2": 112.6,
+    "population": 14150,
+    "density": 126,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "112,60 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "14.150 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã miền núi thấp giàu tài nguyên rừng tự nhiên và hệ thống hồ thủy lợi lớn phục vụ sản xuất."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Tam Anh và xã Tam Mỹ."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Trà Liên."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp tỉnh Quảng Ngãi."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Phú Ninh và xã Tam Xuân."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-duc-phu/1.webp",
+        "label": "Hình 30.1",
+        "caption": "Hồ thủy lợi Phú Ninh phần mở rộng qua địa bàn xã Đức Phú với cảnh quan sơn thủy hữu tình",
+        "alt": "Hồ thủy lợi Phú Ninh phần mở rộng qua địa bàn xã Đức Phú với cảnh quan sơn thủy hữu tình"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-duc-phu/2.webp",
+        "label": "Hình 30.2",
+        "caption": "Vùng rừng trồng nguyên liệu và trang trại kinh tế đồi rừng tại xã Đức Phú",
+        "alt": "Vùng rừng trồng nguyên liệu và trang trại kinh tế đồi rừng tại xã Đức Phú"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "mapId": 31,
+    "docNo": 31,
+    "slug": "xa-tam-xuan",
+    "name": "Xã Tam Xuân",
+    "type": "Xã",
+    "title": "Xã Tam Xuân - Đà Nẵng",
+    "introduction": "Xã Tam Xuân (mới) được sáp nhập từ các xã Tam Xuân I, Tam Xuân II và Tam Tiến (cũ), nằm ở vị trí cầu nối trực tiếp giữa khu vực đô thị Tam Kỳ và trung tâm công nghiệp Núi Thành. Xã sở hữu bãi biển Tam Tiến sầm uất nghề cá truyền thống cùng vùng đồng bằng nông nghiệp trù phú.",
+    "mergedFrom": [
+      "Tam Xuân I",
+      "Tam Xuân II",
+      "Tam Tiến (cũ)"
+    ],
+    "areaKm2": 68.15,
+    "population": 41380,
+    "density": 607,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "68,15 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "41.380 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã đồng bằng ven biển nối liền Tam Kỳ với Núi Thành, phát triển nông – ngư – công nghiệp."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp Biển Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Phú Ninh và xã Đức Phú."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Tam Anh."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Quảng Phú, phường Tam Kỳ và phường Hương Trà."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-tam-xuan/1.webp",
+        "label": "Hình 31.1",
+        "caption": "Chợ cá sớm bãi ngang Tam Tiến nhộn nhịp thuyền thúng cập bến mỗi bình minh",
+        "alt": "Chợ cá sớm bãi ngang Tam Tiến nhộn nhịp thuyền thúng cập bến mỗi bình minh"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-tam-xuan/2.webp",
+        "label": "Hình 31.2",
+        "caption": "Cánh đồng nông nghiệp xanh tươi và tuyến giao thông kết nối Tam Kỳ – Núi Thành",
+        "alt": "Cánh đồng nông nghiệp xanh tươi và tuyến giao thông kết nối Tam Kỳ – Núi Thành"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "mapId": 32,
+    "docNo": 33,
+    "slug": "xa-tay-ho",
+    "name": "Xã Tây Hồ",
+    "type": "Xã",
+    "title": "Xã Tây Hồ - Đà Nẵng",
+    "introduction": "Xã Tây Hồ (mới) được sáp nhập từ các xã Tam An, Tam Thành, Tam Phước và Tam Lộc (cũ), nằm ở vùng chuyển tiếp hài hòa giữa đồng bằng ven biển và trung du phía Tây Tam Kỳ. Địa phương là nơi tọa lạc quần thể di tích quốc gia Tháp Chăm Chiên Đàn cổ kính, giàu truyền thống cách mạng kiên cường, phát triển mạnh kinh tế trang trại, trồng rừng, cây ăn quả và cụm công nghiệp địa phương.",
+    "mergedFrom": [
+      "Tam An",
+      "Tam Thành",
+      "Tam Phước",
+      "Tam Lộc (cũ)"
+    ],
+    "areaKm2": 72.4,
+    "population": 32110,
+    "density": 444,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "72,40 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "32.110 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng chuyển tiếp giữa đồng bằng và trung du, phát triển nông nghiệp chuyên canh và kinh tế trang trại."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Chiên Đàn và xã Thăng Điền."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Sơn Cẩm Hà và xã Thạnh Bình."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Phú Ninh."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Thăng Phú."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-tay-ho/1.webp",
+        "label": "Hình 33.1",
+        "caption": "Vùng kinh tế vườn đồi, trang trại tổng hợp xanh mát tại xã Tây Hồ",
+        "alt": "Vùng kinh tế vườn đồi, trang trại tổng hợp xanh mát tại xã Tây Hồ"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-tay-ho/2.webp",
+        "label": "Hình 33.2",
+        "caption": "Di tích lịch sử cách mạng và cảnh quan nông thôn mới khang trang vùng Tây Hồ",
+        "alt": "Di tích lịch sử cách mạng và cảnh quan nông thôn mới khang trang vùng Tây Hồ"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "mapId": 33,
+    "docNo": 34,
+    "slug": "xa-chien-dan",
+    "name": "Xã Chiên Đàn",
+    "type": "Xã",
+    "title": "Xã Chiên Đàn - Đà Nẵng",
+    "introduction": "Xã Chiên Đàn (mới) được sáp nhập từ thị trấn Phú Thịnh và các xã Tam Đàn, Tam Thái (cũ), là trung tâm hành chính, dịch vụ sầm uất nằm ngay cửa ngõ phía Bắc khu vực đô thị Tam Kỳ trên trục Quốc lộ 1A. Địa phương có truyền thống hiếu học lâu đời, nổi bật với trung tâm đô thị Phú Thịnh khang trang, chợ Chiên Đàn và hệ thống thương mại – dịch vụ phát triển năng động.",
+    "mergedFrom": [
+      "Phú Thịnh",
+      "Tam Đàn",
+      "Tam Thái (cũ)"
+    ],
+    "areaKm2": 64.85,
+    "population": 38920,
+    "density": 600,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "64,85 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "38.920 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã cửa ngõ giao thương phía Bắc khu vực Tam Kỳ, phát triển thương mại – dịch vụ gắn với đô thị Phú Thịnh và chợ Chiên Đàn."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Thăng Trường."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Tây Hồ."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp phường Bàn Thạch và phường Hương Trà."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Thăng Điền."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-chien-dan/1.webp",
+        "label": "Hình 34.1",
+        "caption": "Chợ Chiên Đàn – đầu mối giao thương, mua bán sầm uất của người dân địa phương",
+        "alt": "Chợ Chiên Đàn – đầu mối giao thương, mua bán sầm uất của người dân địa phương"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-chien-dan/2.webp",
+        "label": "Hình 34.2",
+        "caption": "Trung tâm đô thị Phú Thịnh sầm uất trên trục giao thông huyết mạch Quốc lộ 1A",
+        "alt": "Trung tâm đô thị Phú Thịnh sầm uất trên trục giao thông huyết mạch Quốc lộ 1A"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "mapId": 34,
+    "docNo": 35,
+    "slug": "xa-phu-ninh",
+    "name": "Xã Phú Ninh",
+    "type": "Xã",
+    "title": "Xã Phú Ninh - Đà Nẵng",
+    "introduction": "Xã Phú Ninh (mới) được sáp nhập từ các xã Tam Dân, Tam Đại và Tam Lãnh (cũ), gắn liền với Khu du lịch sinh thái hồ Phú Ninh – được ví như hòn ngọc xanh với hơn 30 đảo lớn nhỏ và nguồn nước khoáng nóng tự nhiên quý giá. Xã phát triển mạnh du lịch sinh thái nghỉ dưỡng, lâm nghiệp và nông nghiệp sạch.",
+    "mergedFrom": [
+      "Tam Dân",
+      "Tam Đại",
+      "Tam Lãnh (cũ)"
+    ],
+    "areaKm2": 114.2,
+    "population": 26450,
+    "density": 232,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "114,20 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "26.450 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã du lịch sinh thái gắn với danh thắng hồ Phú Ninh – công trình thủy lợi lớn bậc nhất miền Trung."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Hương Trà, phường Bàn Thạch và xã Tam Xuân."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Lãnh Ngọc."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Đức Phú."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Tây Hồ và xã Thạnh Bình."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-phu-ninh/1.webp",
+        "label": "Hình 35.1",
+        "caption": "Toàn cảnh hồ Phú Ninh rộng lớn với hàng chục đảo xanh giữa núi rừng hùng vĩ",
+        "alt": "Toàn cảnh hồ Phú Ninh rộng lớn với hàng chục đảo xanh giữa núi rừng hùng vĩ"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-phu-ninh/2.webp",
+        "label": "Hình 35.2",
+        "caption": "Khu du lịch sinh thái suối khoáng nóng và nghỉ dưỡng ven hồ Phú Ninh",
+        "alt": "Khu du lịch sinh thái suối khoáng nóng và nghỉ dưỡng ven hồ Phú Ninh"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "mapId": 35,
+    "docNo": 36,
+    "slug": "xa-lanh-ngoc",
+    "name": "Xã Lãnh Ngọc",
+    "type": "Xã",
+    "title": "Xã Lãnh Ngọc - Đà Nẵng",
+    "introduction": "Xã Lãnh Ngọc (mới) được sáp nhập từ các xã Tiên Lãnh, Tiên Ngọc và Tiên Hiệp (cũ), nằm ở vùng trung du miền núi dọc lưu vực sông Tiên, sở hữu cảnh quan thiên nhiên hoang sơ với nhiều thác nước đẹp và rừng phòng hộ đầu nguồn. Người dân địa phương phát triển mạnh kinh tế vườn rừng, trồng lòn bon, tiêu, quế và chăn nuôi dưới tán rừng.",
+    "mergedFrom": [
+      "Tiên Lãnh",
+      "Tiên Ngọc",
+      "Tiên Hiệp (cũ)"
+    ],
+    "areaKm2": 126.5,
+    "population": 16730,
+    "density": 132,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "126,50 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "16.730 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã trung du miền núi dọc thượng nguồn sông Tiên, phát triển kinh tế vườn rừng cây ăn quả đặc sản."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Phú Ninh."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Tiên Phước."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Trà Liên."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Thạnh Bình."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-lanh-ngoc/1.webp",
+        "label": "Hình 36.1",
+        "caption": "Cảnh quan thượng nguồn sông Tiên và rừng phòng hộ xanh ngát tại xã Lãnh Ngọc",
+        "alt": "Cảnh quan thượng nguồn sông Tiên và rừng phòng hộ xanh ngát tại xã Lãnh Ngọc"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-lanh-ngoc/2.webp",
+        "label": "Hình 36.2",
+        "caption": "Vườn cây ăn quả đặc sản lòn bon, tiêu và kinh tế đồi rừng của người dân địa phương",
+        "alt": "Vườn cây ăn quả đặc sản lòn bon, tiêu và kinh tế đồi rừng của người dân địa phương"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "mapId": 36,
+    "docNo": 37,
+    "slug": "xa-tien-phuoc",
+    "name": "Xã Tiên Phước",
+    "type": "Xã",
+    "title": "Xã Tiên Phước - Đà Nẵng",
+    "introduction": "Xã Tiên Phước (mới) được sáp nhập từ thị trấn Tiên Kỳ và các xã Tiên Mỹ, Tiên Phong, Tiên Thọ (cũ), là trung tâm kinh tế, văn hóa và dịch vụ của vùng trung du xứ Tiên giàu truyền thống yêu nước, hiếu học. Địa phương nổi tiếng với các đặc sản vườn rừng trứ danh như lòn bon, tiêu Tiên Phước, trầm hương cùng không gian đô thị trung tâm Tiên Kỳ ngày càng khang trang.",
+    "mergedFrom": [
+      "Tiên Kỳ",
+      "Tiên Mỹ",
+      "Tiên Phong",
+      "Tiên Thọ (cũ)"
+    ],
+    "areaKm2": 98.74,
+    "population": 31540,
+    "density": 319,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "98,74 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "31.540 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã trung tâm vùng trung du xứ Tiên, nổi tiếng với đặc sản lòn bon, tiêu Tiên Phước và trầm hương."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Lãnh Ngọc."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Phước Trà và xã Hiệp Đức."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Trà My và xã Trà Liên."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Sơn Cẩm Hà."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-tien-phuoc/1.webp",
+        "label": "Hình 37.1",
+        "caption": "Lòn bon Tiên Phước – đặc sản trái cây nổi tiếng của vùng trung du xứ Tiên",
+        "alt": "Lòn bon Tiên Phước – đặc sản trái cây nổi tiếng của vùng trung du xứ Tiên"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-tien-phuoc/2.webp",
+        "label": "Hình 37.2",
+        "caption": "Nhà lưu niệm cụ Huỳnh Thúc Kháng – di tích lịch sử văn hóa tiêu biểu của vùng đất Tiên Phước",
+        "alt": "Nhà lưu niệm cụ Huỳnh Thúc Kháng – di tích lịch sử văn hóa tiêu biểu của vùng đất Tiên Phước"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "mapId": 37,
+    "docNo": 38,
+    "slug": "xa-thanh-binh",
+    "name": "Xã Thạnh Bình",
+    "type": "Xã",
+    "title": "Xã Thạnh Bình - Đà Nẵng",
+    "introduction": "Xã Thạnh Bình (mới) được sáp nhập từ các xã Tiên Lập, Tiên Lộc, Tiên An và Tiên Cảnh (cũ), nằm ở vùng bán sơn địa trù phú phía Bắc khu vực Tiên Phước. Địa phương nổi tiếng với Di tích quốc gia làng cổ Lộc Yên, Nhà lưu niệm cụ Huỳnh Thúc Kháng cùng mô hình kinh tế vườn – rừng – trang trại đặc trưng xứ Quảng với tiêu Tiên Phước, lòn bon, măng cụt và trầm hương.",
+    "mergedFrom": [
+      "Tiên Lập",
+      "Tiên Lộc",
+      "Tiên An",
+      "Tiên Cảnh (cũ)"
+    ],
+    "areaKm2": 118.3,
+    "population": 19280,
+    "density": 163,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "118,30 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "19.280 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã bán sơn địa phía Bắc Tiên Phước, nổi tiếng với làng cổ Lộc Yên, Nhà lưu niệm cụ Huỳnh Thúc Kháng và đặc sản vườn rừng."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Tây Hồ và xã Phú Ninh."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Sơn Cẩm Hà."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Lãnh Ngọc."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Thăng Phú."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-thanh-binh/1.webp",
+        "label": "Hình 38.1",
+        "caption": "Mô hình kinh tế vườn đồi sinh thái xanh mát đặc trưng của vùng trung du Thạnh Bình",
+        "alt": "Mô hình kinh tế vườn đồi sinh thái xanh mát đặc trưng của vùng trung du Thạnh Bình"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-thanh-binh/2.webp",
+        "label": "Hình 38.2",
+        "caption": "Cảnh quan thung lũng nông nghiệp và rừng trồng keo nguyên liệu tại xã Thạnh Bình",
+        "alt": "Cảnh quan thung lũng nông nghiệp và rừng trồng keo nguyên liệu tại xã Thạnh Bình"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "mapId": 38,
+    "docNo": 39,
+    "slug": "xa-son-cam-ha",
+    "name": "Xã Sơn Cẩm Hà",
+    "type": "Xã",
+    "title": "Xã Sơn Cẩm Hà - Đà Nẵng",
+    "introduction": "Xã Sơn Cẩm Hà (mới) được sáp nhập từ các xã Tiên Sơn, Tiên Hà và Tiên Châu (cũ), tọa lạc tại vùng giao thoa địa lý giữa các khu vực Tiên Phước, Thăng Bình và Hiệp Đức. Xã có thế mạnh về phát triển lâm nghiệp bền vững, kinh tế trang trại tổng hợp và bảo tồn không gian văn hóa làng quê trung du.",
+    "mergedFrom": [
+      "Tiên Sơn",
+      "Tiên Hà",
+      "Tiên Châu (cũ)"
+    ],
+    "areaKm2": 109.85,
+    "population": 17640,
+    "density": 161,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "109,85 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "17.640 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng giáp ranh giữa Tiên Phước, Thăng Bình và Hiệp Đức, phát triển kinh tế trang trại tổng hợp."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Tây Hồ và xã Thạnh Bình."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Hiệp Đức và xã Việt An."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Tiên Phước."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Thăng Phú và xã Quế Sơn Trung."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-son-cam-ha/1.webp",
+        "label": "Hình 39.1",
+        "caption": "Cảnh quan đồi núi trung du và các trang trại nông – lâm kết hợp tại Sơn Cẩm Hà",
+        "alt": "Cảnh quan đồi núi trung du và các trang trại nông – lâm kết hợp tại Sơn Cẩm Hà"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-son-cam-ha/2.webp",
+        "label": "Hình 39.2",
+        "caption": "Hệ thống suối đá tự nhiên và những cánh đồng thung lũng xanh tươi của xã",
+        "alt": "Hệ thống suối đá tự nhiên và những cánh đồng thung lũng xanh tươi của xã"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "mapId": 39,
+    "docNo": 40,
+    "slug": "xa-tra-lien",
+    "name": "Xã Trà Liên",
+    "type": "Xã",
+    "title": "Xã Trà Liên - Đà Nẵng",
+    "introduction": "Xã Trà Liên (mới) được sáp nhập từ các xã Trà Đông, Trà Nú và Trà Kót (cũ), nằm ở cửa ngõ phía Đông Bắc vùng núi cao Trà My, là nơi sinh sống đoàn kết của đồng bào các dân tộc Ca Dong, Cor và Kinh. Địa phương giàu bản sắc văn hóa lễ hội truyền thống và phát triển mạnh cây quế Trà My, keo nguyên liệu.",
+    "mergedFrom": [
+      "Trà Đông",
+      "Trà Nú",
+      "Trà Kót (cũ)"
+    ],
+    "areaKm2": 195.4,
+    "population": 9420,
+    "density": 48,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "195,40 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "9.420 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã miền núi cao phía Đông Bắc vùng Trà My, cư trú lâu đời của đồng bào dân tộc Ca Dong, Cor."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Đức Phú."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Trà My."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Trà Giáp."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Tiên Phước và xã Lãnh Ngọc."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-lien/1.webp",
+        "label": "Hình 40.1",
+        "caption": "Bản làng đồng bào dân tộc Ca Dong, Cor bình yên giữa đại ngàn núi rừng Trà Liên",
+        "alt": "Bản làng đồng bào dân tộc Ca Dong, Cor bình yên giữa đại ngàn núi rừng Trà Liên"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-lien/2.webp",
+        "label": "Hình 40.2",
+        "caption": "Vùng chuyên canh cây quế Trà My truyền thống mang lại giá trị kinh tế cao cho người dân",
+        "alt": "Vùng chuyên canh cây quế Trà My truyền thống mang lại giá trị kinh tế cao cho người dân"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "mapId": 40,
+    "docNo": 41,
+    "slug": "xa-tra-giap",
+    "name": "Xã Trà Giáp",
+    "type": "Xã",
+    "title": "Xã Trà Giáp - Đà Nẵng",
+    "introduction": "Xã Trà Giáp (mới) được sáp nhập từ xã Trà Ka và xã Trà Giáp (cũ), là xã vùng cao có địa hình núi non hiểm trở, giữ vai trò quan trọng trong bảo vệ rừng phòng hộ đầu nguồn phía Đông Nam thành phố. Người dân địa phương gắn bó với nghề trồng quế bản địa, thảo quả và gìn giữ văn hóa cồng chiêng đặc sắc.",
+    "mergedFrom": [
+      "Trà Ka",
+      "Trà Giáp (cũ)"
+    ],
+    "areaKm2": 210.15,
+    "population": 7850,
+    "density": 37,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "210,15 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "7.850 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng núi cao giàu tài nguyên rừng tự nhiên, phát triển trồng quế Trà My và bảo vệ rừng đầu nguồn."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Đức Phú."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Trà Tân và xã Trà Đốc."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp tỉnh Quảng Ngãi."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Trà Liên."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-giap/1.webp",
+        "label": "Hình 41.1",
+        "caption": "Rừng nguyên sinh đầu nguồn và những dãy núi hùng vĩ tại xã Trà Giáp",
+        "alt": "Rừng nguyên sinh đầu nguồn và những dãy núi hùng vĩ tại xã Trà Giáp"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-giap/2.webp",
+        "label": "Hình 41.2",
+        "caption": "Lễ hội cồng chiêng và văn hóa truyền thống đặc sắc của đồng bào vùng cao Trà Giáp",
+        "alt": "Lễ hội cồng chiêng và văn hóa truyền thống đặc sắc của đồng bào vùng cao Trà Giáp"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "mapId": 41,
+    "docNo": 42,
+    "slug": "xa-tra-tan",
+    "name": "Xã Trà Tân",
+    "type": "Xã",
+    "title": "Xã Trà Tân - Đà Nẵng",
+    "introduction": "Xã Trà Tân (mới) được sáp nhập từ xã Trà Giác và xã Trà Tân (cũ), có địa hình đồi núi xen thung lũng dọc theo lưu vực sông Tranh, nơi tọa lạc Khu di tích lịch sử Nước Oa (căn cứ địa Khu ủy Khu V). Xã phát triển hài hòa giữa công nghiệp thủy điện sạch với trồng rừng, phát triển cây quế Trà My và các loại dược liệu quý dưới tán rừng.",
+    "mergedFrom": [
+      "Trà Giác",
+      "Trà Tân (cũ)"
+    ],
+    "areaKm2": 234.6,
+    "population": 8910,
+    "density": 38,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "234,60 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "8.910 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã miền núi dọc lưu vực sông Tranh, phát triển thủy điện và vùng chuyên canh cây dược liệu."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Trà Giáp."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Trà Đốc."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Trà Tập."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Trà My."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-tan/1.webp",
+        "label": "Hình 42.1",
+        "caption": "Lưu vực sông Tranh xanh trong uốn lượn qua những dãy núi trùng điệp tại xã Trà Tân",
+        "alt": "Lưu vực sông Tranh xanh trong uốn lượn qua những dãy núi trùng điệp tại xã Trà Tân"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-tan/2.webp",
+        "label": "Hình 42.2",
+        "caption": "Khu dân cư nông thôn miền núi khang trang dọc tuyến đường giao thông vùng Trà My",
+        "alt": "Khu dân cư nông thôn miền núi khang trang dọc tuyến đường giao thông vùng Trà My"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "mapId": 42,
+    "docNo": 43,
+    "slug": "xa-tra-doc",
+    "name": "Xã Trà Đốc",
+    "type": "Xã",
+    "title": "Xã Trà Đốc - Đà Nẵng",
+    "introduction": "Xã Trà Đốc (mới) được sáp nhập từ xã Trà Bui và xã Trà Đốc (cũ), nằm bên lòng hồ thủy điện Sông Tranh 2 rộng lớn với cảnh quan sông nước giữa đại ngàn hùng vĩ. Địa phương có thế mạnh về phát triển lâm nghiệp, nuôi trồng thủy sản lồng bè trên lòng hồ và bảo tồn văn hóa đồng bào Ca Dong.",
+    "mergedFrom": [
+      "Trà Bui",
+      "Trà Đốc (cũ)"
+    ],
+    "areaKm2": 248.9,
+    "population": 9630,
+    "density": 39,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "248,90 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "9.630 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã miền núi gắn liền với hồ thủy điện Sông Tranh 2, phát triển lâm nghiệp và thủy sản lòng hồ."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Trà Tân và xã Trà Giáp."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Phước Trà và xã Phước Hiệp."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Trà Tập và xã Trà Leng."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Trà My."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-doc/1.webp",
+        "label": "Hình 43.1",
+        "caption": "Lòng hồ thủy điện Sông Tranh 2 rộng lớn giữa núi rừng trùng điệp xã Trà Đốc",
+        "alt": "Lòng hồ thủy điện Sông Tranh 2 rộng lớn giữa núi rừng trùng điệp xã Trà Đốc"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-doc/2.webp",
+        "label": "Hình 43.2",
+        "caption": "Mô hình nuôi cá lồng bè trên lòng hồ và phát triển kinh tế rừng của người dân địa phương",
+        "alt": "Mô hình nuôi cá lồng bè trên lòng hồ và phát triển kinh tế rừng của người dân địa phương"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "mapId": 43,
+    "docNo": 44,
+    "slug": "xa-tra-my",
+    "name": "Xã Trà My",
+    "type": "Xã",
+    "title": "Xã Trà My - Đà Nẵng",
+    "introduction": "Xã Trà My (mới) được sáp nhập từ thị trấn Trà My và các xã Trà Sơn, Trà Giang, Trà Dương (cũ), là trung tâm hành chính, kinh tế, thương mại và văn hóa của toàn vùng núi cao Trà My trên tuyến Quốc lộ 40B. Vùng đất này nổi tiếng khắp cả nước với đặc sản quế Trà My (Cao sơn ngọc quế) và nhiều di tích lịch sử cách mạng quan trọng.",
+    "mergedFrom": [
+      "Trà My",
+      "Trà Sơn",
+      "Trà Giang",
+      "Trà Dương (cũ)"
+    ],
+    "areaKm2": 186.25,
+    "population": 16480,
+    "density": 88,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "186,25 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "16.480 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã trung tâm kinh tế – văn hóa vùng cao Trà My, thủ phủ của cây quế Trà My nổi tiếng."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Trà Liên."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Phước Trà."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Trà Tân và xã Trà Đốc."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Tiên Phước."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-my/1.webp",
+        "label": "Hình 44.1",
+        "caption": "Làng văn hóa du lịch cộng đồng Cao Sơn đậm đà bản sắc giữa núi rừng Trà My",
+        "alt": "Làng văn hóa du lịch cộng đồng Cao Sơn đậm đà bản sắc giữa núi rừng Trà My"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-my/2.webp",
+        "label": "Hình 44.2",
+        "caption": "Trung tâm đô thị miền núi Trà My và vùng sản xuất, chế biến tinh dầu quế Trà My",
+        "alt": "Trung tâm đô thị miền núi Trà My và vùng sản xuất, chế biến tinh dầu quế Trà My"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "mapId": 44,
+    "docNo": 45,
+    "slug": "xa-nam-tra-my",
+    "name": "Xã Nam Trà My",
+    "type": "Xã",
+    "title": "Xã Nam Trà My - Đà Nẵng",
+    "introduction": "Xã Nam Trà My (mới) được sáp nhập từ xã Trà Mai và xã Trà Don (cũ), là trung tâm hành chính, kinh tế và giao thương dược liệu sầm uất nhất vùng núi cao Ngọc Linh. Địa phương nổi tiếng toàn quốc với phiên chợ sâm Ngọc Linh được tổ chức định kỳ hàng tháng, thu hút đông đảo du khách và nhà đầu tư.",
+    "mergedFrom": [
+      "Trà Mai",
+      "Trà Don (cũ)"
+    ],
+    "areaKm2": 225.8,
+    "population": 11240,
+    "density": 50,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "225,80 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "11.240 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã trung tâm giao thương dược liệu vùng núi cao Ngọc Linh, nổi tiếng với phiên chợ sâm Ngọc Linh."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp tỉnh Quảng Ngãi."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Trà Linh."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp tỉnh Quảng Ngãi."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Trà Tập và xã Trà Vân."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-nam-tra-my/1.webp",
+        "label": "Hình 45.1",
+        "caption": "Phiên chợ sâm Ngọc Linh – nét văn hóa giao thương dược liệu độc đáo tại Nam Trà My",
+        "alt": "Phiên chợ sâm Ngọc Linh – nét văn hóa giao thương dược liệu độc đáo tại Nam Trà My"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-nam-tra-my/2.webp",
+        "label": "Hình 45.2",
+        "caption": "Trung tâm hành chính vùng cao Nam Trà My giữa thung lũng núi rừng xanh ngát",
+        "alt": "Trung tâm hành chính vùng cao Nam Trà My giữa thung lũng núi rừng xanh ngát"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "mapId": 45,
+    "docNo": 46,
+    "slug": "xa-tra-tap",
+    "name": "Xã Trà Tập",
+    "type": "Xã",
+    "title": "Xã Trà Tập - Đà Nẵng",
+    "introduction": "Xã Trà Tập (mới) được sáp nhập từ xã Trà Cang và xã Trà Tập (cũ), nằm trên sườn dãy núi Ngọc Linh ở độ cao lớn, có khí hậu mát mẻ quanh năm và độ che phủ rừng tự nhiên cao. Đây là một trong những vùng trọng điểm phát triển cây sâm Ngọc Linh, đẳng sâm, sa nhân tím và quế Trà My dưới tán rừng già.",
+    "mergedFrom": [
+      "Trà Cang",
+      "Trà Tập (cũ)"
+    ],
+    "areaKm2": 198.45,
+    "population": 8760,
+    "density": 44,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "198,45 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "8.760 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng núi cao khí hậu mát mẻ quanh năm, trọng điểm trồng sâm Ngọc Linh và quế bản địa."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Trà Tân."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Trà Leng."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Nam Trà My và xã Trà Vân."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Trà Đốc."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-tap/1.webp",
+        "label": "Hình 46.1",
+        "caption": "Vùng trồng sâm Ngọc Linh và dược liệu quý dưới tán rừng nguyên sinh tại xã Trà Tập",
+        "alt": "Vùng trồng sâm Ngọc Linh và dược liệu quý dưới tán rừng nguyên sinh tại xã Trà Tập"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-tap/2.webp",
+        "label": "Hình 46.2",
+        "caption": "Cảnh quan núi non hùng vĩ và bản làng đồng bào Ca Dong, Xơ Đăng tại Trà Tập",
+        "alt": "Cảnh quan núi non hùng vĩ và bản làng đồng bào Ca Dong, Xơ Đăng tại Trà Tập"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "mapId": 46,
+    "docNo": 47,
+    "slug": "xa-tra-van",
+    "name": "Xã Trà Vân",
+    "type": "Xã",
+    "title": "Xã Trà Vân - Đà Nẵng",
+    "introduction": "Xã Trà Vân (mới) được sáp nhập từ xã Trà Vinh và xã Trà Vân (cũ), nằm ở phía Đông Nam vùng núi cao Ngọc Linh, là nơi lưu giữ nguyên vẹn nhiều giá trị văn hóa truyền thống của đồng bào Ca Dong và Xơ Đăng như lễ hội mừng lúa mới, nghệ thuật diễn tấu cồng chiêng và nghề trồng quế, thảo quả.",
+    "mergedFrom": [
+      "Trà Vinh",
+      "Trà Vân (cũ)"
+    ],
+    "areaKm2": 85.58,
+    "population": 5342,
+    "density": 62,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "85,58 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "5.342 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng cao giàu bản sắc văn hóa dân tộc Ca Dong, Xơ Đăng, thế mạnh trồng quế và thảo quả."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp tỉnh Quảng Ngãi."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Nam Trà My."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp tỉnh Quảng Ngãi."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Trà Tập."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-van/1.webp",
+        "label": "Hình 47.1",
+        "caption": "Bản làng đồng bào Ca Dong bình yên giữa thung lũng núi rừng Trà Vân – Trà Vinh",
+        "alt": "Bản làng đồng bào Ca Dong bình yên giữa thung lũng núi rừng Trà Vân – Trà Vinh"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-van/2.webp",
+        "label": "Hình 47.2",
+        "caption": "Không gian văn hóa lễ hội truyền thống của đồng bào Ca Dong, Xơ Đăng tại Trà Vân",
+        "alt": "Không gian văn hóa lễ hội truyền thống của đồng bào Ca Dong, Xơ Đăng tại Trà Vân"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "mapId": 47,
+    "docNo": 48,
+    "slug": "xa-tra-linh",
+    "name": "Xã Trà Linh",
+    "type": "Xã",
+    "title": "Xã Trà Linh - Đà Nẵng",
+    "introduction": "Xã Trà Linh (mới) được sáp nhập từ xã Trà Nam và xã Trà Linh (cũ), tọa lạc ngay dưới chân đỉnh núi Ngọc Linh hùng vĩ (cao hơn 2.500 m), được mệnh danh là thủ phủ của cây sâm Ngọc Linh – loài dược liệu quý hiếm bậc nhất thế giới. Xã phát triển mạnh kinh tế dược liệu gắn với bảo tồn rừng nguyên sinh và du lịch khám phá.",
+    "mergedFrom": [
+      "Trà Nam",
+      "Trà Linh (cũ)"
+    ],
+    "areaKm2": 152.7,
+    "population": 6820,
+    "density": 45,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "152,70 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "6.820 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng lõi dãy núi Ngọc Linh, thủ phủ của cây sâm Ngọc Linh – Quốc bảo dược liệu Việt Nam."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Nam Trà My."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp tỉnh Quảng Ngãi."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp tỉnh Quảng Ngãi."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Trà Leng."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-linh/1.webp",
+        "label": "Hình 48.1",
+        "caption": "Vườn sâm Ngọc Linh – Quốc bảo dược liệu Việt Nam phát triển dưới tán rừng già Trà Linh",
+        "alt": "Vườn sâm Ngọc Linh – Quốc bảo dược liệu Việt Nam phát triển dưới tán rừng già Trà Linh"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-linh/2.webp",
+        "label": "Hình 48.2",
+        "caption": "Đỉnh núi Ngọc Linh hùng vĩ quanh năm mây phủ nhìn từ xã Trà Linh",
+        "alt": "Đỉnh núi Ngọc Linh hùng vĩ quanh năm mây phủ nhìn từ xã Trà Linh"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "mapId": 48,
+    "docNo": 49,
+    "slug": "xa-tra-leng",
+    "name": "Xã Trà Leng",
+    "type": "Xã",
+    "title": "Xã Trà Leng - Đà Nẵng",
+    "introduction": "Xã Trà Leng (mới) được sáp nhập từ xã Trà Dơn và xã Trà Leng (cũ), nằm ở vùng đầu nguồn lưu vực sông Tranh, sở hữu tài nguyên rừng tự nhiên phong phú và nhiều thác nước hoang sơ. Người dân địa phương chú trọng phát triển kinh tế rừng, trồng quế, sâm dây và xây dựng các khu dân cư miền núi an toàn, bền vững.",
+    "mergedFrom": [
+      "Trà Dơn",
+      "Trà Leng (cũ)"
+    ],
+    "areaKm2": 189.1,
+    "population": 7950,
+    "density": 42,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "189,10 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "7.950 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã miền núi cao đầu nguồn lưu vực sông Tranh, bảo tồn văn hóa đồng bào Ca Dong, Mơ Nông."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Trà Tập."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Phước Thành và xã Phước Chánh."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Trà Linh."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Trà Đốc."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-leng/1.webp",
+        "label": "Hình 49.1",
+        "caption": "Khu dân cư miền núi khang trang, an toàn và cảnh quan núi rừng xanh tươi tại Trà Leng",
+        "alt": "Khu dân cư miền núi khang trang, an toàn và cảnh quan núi rừng xanh tươi tại Trà Leng"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-tra-leng/2.webp",
+        "label": "Hình 49.2",
+        "caption": "Vùng đầu nguồn sông Tranh và hệ sinh thái rừng tự nhiên đa dạng tại xã Trà Leng",
+        "alt": "Vùng đầu nguồn sông Tranh và hệ sinh thái rừng tự nhiên đa dạng tại xã Trà Leng"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "mapId": 49,
+    "docNo": 50,
+    "slug": "xa-thang-binh",
+    "name": "Xã Thăng Bình",
+    "type": "Xã",
+    "title": "Xã Thăng Bình - Đà Nẵng",
+    "introduction": "Xã Thăng Bình (mới) được sáp nhập từ thị trấn Hà Lam và các xã Bình Nguyên, Bình Quý, Bình Phục (cũ), là trung tâm hành chính, kinh tế, thương mại và dịch vụ sôi động nhất vùng đồng bằng Thăng Bình, nằm tại giao điểm của Quốc lộ 1A, Quốc lộ 14E và đường sắt Bắc – Nam. Xã phát triển mạnh thương mại dịch vụ, công nghiệp tiểu thủ công nghiệp và nông nghiệp hiện đại.",
+    "mergedFrom": [
+      "Hà Lam",
+      "Bình Nguyên",
+      "Bình Quý",
+      "Bình Phục (cũ)"
+    ],
+    "areaKm2": 88.42,
+    "population": 54680,
+    "density": 618,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "88,42 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "54.680 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã trung tâm kinh tế, thương mại và dịch vụ sầm uất vùng đồng bằng ven biển Thăng Bình."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Thăng An và xã Thăng Trường."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Thăng Phú."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Thăng Điền."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Xuân Phú và xã Duy Nghĩa."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-thang-binh/1.webp",
+        "label": "Hình 50.1",
+        "caption": "Trung tâm đô thị Hà Lam sầm uất – đầu mối giao thương của vùng đồng bằng Thăng Bình",
+        "alt": "Trung tâm đô thị Hà Lam sầm uất – đầu mối giao thương của vùng đồng bằng Thăng Bình"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-thang-binh/2.webp",
+        "label": "Hình 50.2",
+        "caption": "Làng nghề truyền thống và cụm công nghiệp Hà Lam – Chợ Được phát triển năng động",
+        "alt": "Làng nghề truyền thống và cụm công nghiệp Hà Lam – Chợ Được phát triển năng động"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "mapId": 50,
+    "docNo": 51,
+    "slug": "xa-thang-an",
+    "name": "Xã Thăng An",
+    "type": "Xã",
+    "title": "Xã Thăng An - Đà Nẵng",
+    "introduction": "Xã Thăng An (mới) được sáp nhập từ các xã Bình Triều, Bình Giang, Bình Đào, Bình Minh và Bình Dương (cũ), nằm trải dài dọc theo bờ Biển Đông và sông Trường Giang hiền hòa. Địa phương sở hữu bãi biển Bình Minh nguyên sơ tuyệt đẹp, nghề khai thác hải sản xa bờ truyền thống và các tổ hợp du lịch nghỉ dưỡng, vui chơi giải trí quy mô lớn.",
+    "mergedFrom": [
+      "Bình Triều",
+      "Bình Giang",
+      "Bình Đào",
+      "Bình Minh",
+      "Bình Dương (cũ)"
+    ],
+    "areaKm2": 76.9,
+    "population": 46120,
+    "density": 600,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "76,90 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "46.120 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã ven biển sở hữu bãi biển nguyên sơ và sông Trường Giang, phát triển du lịch nghỉ dưỡng và thủy sản."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp Biển Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Thăng Bình."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Thăng Trường."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Duy Nghĩa."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-thang-an/1.webp",
+        "label": "Hình 51.1",
+        "caption": "Bãi biển Bình Minh và không gian du lịch nghỉ dưỡng ven biển hiện đại tại xã Thăng An",
+        "alt": "Bãi biển Bình Minh và không gian du lịch nghỉ dưỡng ven biển hiện đại tại xã Thăng An"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-thang-an/2.webp",
+        "label": "Hình 51.2",
+        "caption": "Lễ hội rước cộ Bà Chợ Được – di sản văn hóa phi vật thể quốc gia độc đáo vùng Thăng An",
+        "alt": "Lễ hội rước cộ Bà Chợ Được – di sản văn hóa phi vật thể quốc gia độc đáo vùng Thăng An"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "mapId": 51,
+    "docNo": 52,
+    "slug": "xa-thang-truong",
+    "name": "Xã Thăng Trường",
+    "type": "Xã",
+    "title": "Xã Thăng Trường - Đà Nẵng",
+    "introduction": "Xã Thăng Trường (mới) được sáp nhập từ các xã Bình Nam, Bình Hải và Bình Sa (cũ), có vị trí địa lý thuận lợi nằm giữa sông Trường Giang và bờ Biển Đông, kết nối trực tiếp với trục đường ven biển Võ Chí Công. Xã phát triển mạnh kinh tế biển, nuôi trồng thủy sản ứng dụng công nghệ cao và du lịch sinh thái ven sông.",
+    "mergedFrom": [
+      "Bình Nam",
+      "Bình Hải",
+      "Bình Sa (cũ)"
+    ],
+    "areaKm2": 65.34,
+    "population": 34890,
+    "density": 534,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "65,34 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "34.890 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã đồng bằng ven biển và sông Trường Giang, nổi bật với nghề nuôi trồng thủy sản công nghệ cao."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp Biển Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Thăng Điền."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp phường Quảng Phú và xã Chiên Đàn."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Thăng An và xã Thăng Bình."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-thang-truong/1.webp",
+        "label": "Hình 52.1",
+        "caption": "Tuyến đường ven biển Võ Chí Công hiện đại đi qua địa bàn xã Thăng Trường",
+        "alt": "Tuyến đường ven biển Võ Chí Công hiện đại đi qua địa bàn xã Thăng Trường"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-thang-truong/2.webp",
+        "label": "Hình 52.2",
+        "caption": "Vùng nuôi trồng thủy sản công nghệ cao ven sông Trường Giang và bờ biển Thăng Trường",
+        "alt": "Vùng nuôi trồng thủy sản công nghệ cao ven sông Trường Giang và bờ biển Thăng Trường"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "mapId": 52,
+    "docNo": 53,
+    "slug": "xa-thang-dien",
+    "name": "Xã Thăng Điền",
+    "type": "Xã",
+    "title": "Xã Thăng Điền - Đà Nẵng",
+    "introduction": "Xã Thăng Điền (mới) được sáp nhập từ các xã Bình An, Bình Trung và Bình Tú (cũ), nằm dọc theo trục Quốc lộ 1A và đường sắt Bắc – Nam ở phía Nam vùng Thăng Bình. Xã sở hữu những cánh đồng lúa rộng lớn, hệ thống thủy lợi hoàn chỉnh và đang thu hút nhiều dự án công nghiệp sạch, chế biến nông sản.",
+    "mergedFrom": [
+      "Bình An",
+      "Bình Trung",
+      "Bình Tú (cũ)"
+    ],
+    "areaKm2": 82.15,
+    "population": 42350,
+    "density": 516,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "82,15 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "42.350 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng đồng bằng nông nghiệp trọng điểm sản xuất lúa gạo và phát triển các cụm công nghiệp."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Thăng Trường."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Thăng Phú và xã Tây Hồ."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Chiên Đàn."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Thăng Bình."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-thang-dien/1.webp",
+        "label": "Hình 53.1",
+        "caption": "Cánh đồng lúa mẫu lớn trù phú và hệ thống kênh mương thủy lợi tại xã Thăng Điền",
+        "alt": "Cánh đồng lúa mẫu lớn trù phú và hệ thống kênh mương thủy lợi tại xã Thăng Điền"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-thang-dien/2.webp",
+        "label": "Hình 53.2",
+        "caption": "Cụm công nghiệp và khu dân cư nông thôn mới kiểu mẫu dọc trục Quốc lộ 1A",
+        "alt": "Cụm công nghiệp và khu dân cư nông thôn mới kiểu mẫu dọc trục Quốc lộ 1A"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "mapId": 53,
+    "docNo": 54,
+    "slug": "xa-thang-phu",
+    "name": "Xã Thăng Phú",
+    "type": "Xã",
+    "title": "Xã Thăng Phú - Đà Nẵng",
+    "introduction": "Xã Thăng Phú (mới) được sáp nhập từ xã Bình Phú và xã Bình Quế (cũ), nằm ở vùng chuyển tiếp giữa đồng bằng Thăng Bình và vùng đồi trung du phía Tây, có nút giao kết nối thuận tiện với đường cao tốc Đà Nẵng – Quảng Ngãi. Địa phương phát triển hài hòa giữa nông nghiệp chuyên canh, chăn nuôi trang trại và lâm nghiệp.",
+    "mergedFrom": [
+      "Bình Phú",
+      "Bình Quế (cũ)"
+    ],
+    "areaKm2": 94.6,
+    "population": 28740,
+    "density": 304,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "94,60 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "28.740 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng chuyển tiếp đồng bằng – trung du kết nối trực tiếp với tuyến cao tốc Đà Nẵng – Quảng Ngãi."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Thăng Bình và xã Thăng Điền."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Quế Sơn Trung và xã Sơn Cẩm Hà."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Tây Hồ và xã Thạnh Bình."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Xuân Phú."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-thang-phu/1.webp",
+        "label": "Hình 54.1",
+        "caption": "Tuyến cao tốc Đà Nẵng – Quảng Ngãi hiện đại đi qua vùng bán sơn địa xã Thăng Phú",
+        "alt": "Tuyến cao tốc Đà Nẵng – Quảng Ngãi hiện đại đi qua vùng bán sơn địa xã Thăng Phú"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-thang-phu/2.webp",
+        "label": "Hình 54.2",
+        "caption": "Hồ thủy lợi Cao Ngạn và vùng kinh tế vườn đồi trù phú tại xã Thăng Phú",
+        "alt": "Hồ thủy lợi Cao Ngạn và vùng kinh tế vườn đồi trù phú tại xã Thăng Phú"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "mapId": 54,
+    "docNo": 55,
+    "slug": "xa-dong-duong",
+    "name": "Xã Đồng Dương",
+    "type": "Xã",
+    "title": "Xã Đồng Dương - Đà Nẵng",
+    "introduction": "Xã Đồng Dương (mới) được sáp nhập từ các xã Bình Lãnh, Bình Trị và Bình Định (cũ), nằm ở vùng trung du phía Tây Bắc khu vực Thăng Bình, tự hào là nơi lưu giữ Di tích quốc gia đặc biệt Phật viện Đồng Dương – trung tâm Phật giáo lớn nhất của vương quốc Chăm Pa cổ xưa. Xã phát triển mạnh kinh tế đồi rừng và du lịch văn hóa lịch sử.",
+    "mergedFrom": [
+      "Bình Lãnh",
+      "Bình Trị",
+      "Bình Định (cũ)"
+    ],
+    "areaKm2": 102.35,
+    "population": 25910,
+    "density": 253,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "102,35 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "25.910 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã giàu di sản văn hóa lịch sử, nơi tọa lạc Di tích quốc gia đặc biệt Phật viện Đồng Dương cổ kính."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Thăng Bình."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Quế Sơn."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Quế Sơn Trung."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Xuân Phú."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-dong-duong/1.webp",
+        "label": "Hình 55.1",
+        "caption": "Di tích quốc gia đặc biệt Phật viện Đồng Dương (Tháp Sáng) cổ kính giữa vùng trung du",
+        "alt": "Di tích quốc gia đặc biệt Phật viện Đồng Dương (Tháp Sáng) cổ kính giữa vùng trung du"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-dong-duong/2.webp",
+        "label": "Hình 55.2",
+        "caption": "Hồ thủy lợi Đông Tiễn và cảnh quan vùng bán sơn địa xanh mát tại xã Đồng Dương",
+        "alt": "Hồ thủy lợi Đông Tiễn và cảnh quan vùng bán sơn địa xanh mát tại xã Đồng Dương"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "mapId": 55,
+    "docNo": 56,
+    "slug": "xa-que-son-trung",
+    "name": "Xã Quế Sơn Trung",
+    "type": "Xã",
+    "title": "Xã Quế Sơn Trung - Đà Nẵng",
+    "introduction": "Xã Quế Sơn Trung (mới) được sáp nhập từ các xã Quế Mỹ, Quế Hiệp, Quế Thuận và Quế Châu (cũ), nằm ở vùng trung du trù phú phía Nam khu vực Quế Sơn, có địa hình đồi núi thấp xen kẽ thung lũng màu mỡ. Địa phương giàu truyền thống lịch sử cách mạng, phát triển mạnh kinh tế vườn đồi, trồng rừng nguyên liệu và các cụm công nghiệp tiểu thủ công nghiệp.",
+    "mergedFrom": [
+      "Quế Mỹ",
+      "Quế Hiệp",
+      "Quế Thuận",
+      "Quế Châu (cũ)"
+    ],
+    "areaKm2": 115.8,
+    "population": 27430,
+    "density": 237,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "115,80 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "27.430 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng trung du giàu truyền thống cách mạng, phát triển nông – lâm nghiệp và cụm công nghiệp."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Thăng Phú."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Hiệp Đức."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Sơn Cẩm Hà."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Đồng Dương và xã Quế Sơn."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-que-son-trung/1.webp",
+        "label": "Hình 56.1",
+        "caption": "Cánh đồng thung lũng xanh tươi bao quanh bởi núi đồi trung du tại Quế Sơn Trung",
+        "alt": "Cánh đồng thung lũng xanh tươi bao quanh bởi núi đồi trung du tại Quế Sơn Trung"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-que-son-trung/2.webp",
+        "label": "Hình 56.2",
+        "caption": "Cụm công nghiệp Đông Quế Sơn – động lực chuyển dịch cơ cấu kinh tế của địa phương",
+        "alt": "Cụm công nghiệp Đông Quế Sơn – động lực chuyển dịch cơ cấu kinh tế của địa phương"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "mapId": 56,
+    "docNo": 57,
+    "slug": "xa-que-son",
+    "name": "Xã Quế Sơn",
+    "type": "Xã",
+    "title": "Xã Quế Sơn - Đà Nẵng",
+    "introduction": "Xã Quế Sơn (mới) được sáp nhập từ thị trấn Đông Phú và các xã Quế Minh, Quế An, Quế Long, Quế Phong (cũ), là trung tâm hành chính, kinh tế, văn hóa và dịch vụ của toàn vùng trung du Quế Sơn. Nơi đây nổi tiếng với danh thắng sinh thái Suối Tiên hùng vĩ, thắng cảnh Đèo Le thơ mộng và các sản phẩm nông sản đặc trưng xứ Quảng.",
+    "mergedFrom": [
+      "Đông Phú",
+      "Quế Minh",
+      "Quế An",
+      "Quế Long",
+      "Quế Phong (cũ)"
+    ],
+    "areaKm2": 124.65,
+    "population": 36850,
+    "density": 296,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "124,65 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "36.850 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã trung tâm hành chính, kinh tế và dịch vụ vùng trung du Quế Sơn, nổi tiếng với suối Tiên, đèo Le."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Đồng Dương."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Nông Sơn và xã Quế Phước."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Quế Sơn Trung."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Xuân Phú và xã Duy Xuyên."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-que-son/1.webp",
+        "label": "Hình 57.1",
+        "caption": "Khu du lịch sinh thái Suối Tiên với 14 thác nước tuyệt đẹp giữa núi rừng Quế Sơn",
+        "alt": "Khu du lịch sinh thái Suối Tiên với 14 thác nước tuyệt đẹp giữa núi rừng Quế Sơn"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-que-son/2.webp",
+        "label": "Hình 57.2",
+        "caption": "Trung tâm đô thị Đông Phú sầm uất – hạt nhân phát triển của vùng trung du Quế Sơn",
+        "alt": "Trung tâm đô thị Đông Phú sầm uất – hạt nhân phát triển của vùng trung du Quế Sơn"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "mapId": 57,
+    "docNo": 58,
+    "slug": "xa-xuan-phu",
+    "name": "Xã Xuân Phú",
+    "type": "Xã",
+    "title": "Xã Xuân Phú - Đà Nẵng",
+    "introduction": "Xã Xuân Phú (mới) được sáp nhập từ thị trấn Hương An và các xã Quế Xuân 1, Quế Xuân 2, Quế Phú (cũ), tọa lạc ở cửa ngõ phía Bắc vùng Quế Sơn, nằm dọc trên trục Quốc lộ 1A, đường sắt Bắc – Nam và đường cao tốc Đà Nẵng – Quảng Ngãi. Xã có thế mạnh về phát triển công nghiệp, thương mại dịch vụ và các đặc sản ẩm thực truyền thống.",
+    "mergedFrom": [
+      "Hương An",
+      "Quế Xuân 1",
+      "Quế Xuân 2",
+      "Quế Phú (cũ)"
+    ],
+    "areaKm2": 78.9,
+    "population": 29140,
+    "density": 369,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "78,90 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "29.140 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã cửa ngõ giao thương trên Quốc lộ 1A, phát triển công nghiệp – dịch vụ gắn với đô thị Hương An và nông thôn mới."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Thăng Bình."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Quế Sơn."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Đồng Dương."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Duy Xuyên và xã Nam Phước."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-xuan-phu/1.webp",
+        "label": "Hình 58.1",
+        "caption": "Cầu và dòng sông Bà Rén trên Quốc lộ 1A – cửa ngõ giao thông phía Bắc xã Xuân Phú",
+        "alt": "Cầu và dòng sông Bà Rén trên Quốc lộ 1A – cửa ngõ giao thông phía Bắc xã Xuân Phú"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-xuan-phu/2.webp",
+        "label": "Hình 58.2",
+        "caption": "Cảnh quan cánh đồng nông thôn mới Quế Phú – Quế Xuân",
+        "alt": "Cảnh quan cánh đồng nông thôn mới Quế Phú – Quế Xuân"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "mapId": 58,
+    "docNo": 59,
+    "slug": "xa-nong-son",
+    "name": "Xã Nông Sơn",
+    "type": "Xã",
+    "title": "Xã Nông Sơn - Đà Nẵng",
+    "introduction": "Xã Nông Sơn (mới) được sáp nhập từ thị trấn Trung Phước và xã Quế Lộc (cũ), nằm dọc theo dòng sông Thu Bồn uốn lượn qua những dãy núi hùng vĩ, nổi tiếng với thắng cảnh Hòn Kẽm Đá Dừng đi vào thi ca và làng trái cây Đại Bình bốn mùa trĩu quả mang hương vị đặc trưng của miệt vườn Nam Bộ giữa lòng miền Trung.",
+    "mergedFrom": [
+      "Trung Phước",
+      "Quế Lộc (cũ)"
+    ],
+    "areaKm2": 112.53,
+    "population": 21018,
+    "density": 187,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "112,53 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "21.018 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã trung du miền núi nằm dọc trung lưu sông Thu Bồn thơ mộng, nổi tiếng làng trái cây Đại Bình."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Quế Sơn."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Thạnh Mỹ và xã Phú Thuận."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Quế Phước."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Thu Bồn."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-nong-son/1.webp",
+        "label": "Hình 59.1",
+        "caption": "Làng trái cây Đại Bình trù phú bốn mùa bên bờ sông Thu Bồn hiền hòa",
+        "alt": "Làng trái cây Đại Bình trù phú bốn mùa bên bờ sông Thu Bồn hiền hòa"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-nong-son/2.webp",
+        "label": "Hình 59.2",
+        "caption": "Thắng cảnh Hòn Kẽm Đá Dừng hùng vĩ trên dòng sông Thu Bồn qua xã Nông Sơn",
+        "alt": "Thắng cảnh Hòn Kẽm Đá Dừng hùng vĩ trên dòng sông Thu Bồn qua xã Nông Sơn"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "mapId": 59,
+    "docNo": 60,
+    "slug": "xa-que-phuoc",
+    "name": "Xã Quế Phước",
+    "type": "Xã",
+    "title": "Xã Quế Phước - Đà Nẵng",
+    "introduction": "Xã Quế Phước (mới) được sáp nhập từ các xã Quế Lâm, Phước Ninh và Ninh Phước (cũ), nằm ở vùng thượng nguồn sông Thu Bồn, sở hữu hệ sinh thái rừng tự nhiên rộng lớn gắn liền với Khu bảo tồn loài và sinh cảnh voi Nông Sơn. Địa phương phát triển kinh tế lâm nghiệp bền vững, trồng dược liệu và bảo tồn thiên nhiên.",
+    "mergedFrom": [
+      "Quế Lâm",
+      "Phước Ninh",
+      "Ninh Phước (cũ)"
+    ],
+    "areaKm2": 359.11,
+    "population": 14162,
+    "density": 39,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "359,11 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "14.162 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã miền núi giàu đa dạng sinh học, gắn liền với Khu bảo tồn loài và sinh cảnh voi Nông Sơn."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Quế Sơn."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Thạnh Mỹ."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Hiệp Đức và xã Việt An."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Nông Sơn."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-que-phuoc/1.webp",
+        "label": "Hình 60.1",
+        "caption": "Khu bảo tồn loài và sinh cảnh voi Nông Sơn với hệ sinh thái rừng tự nhiên quý giá",
+        "alt": "Khu bảo tồn loài và sinh cảnh voi Nông Sơn với hệ sinh thái rừng tự nhiên quý giá"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-que-phuoc/2.webp",
+        "label": "Hình 60.2",
+        "caption": "Dòng sông Thu Bồn đoạn qua vùng núi Quế Phước với cảnh quan sơn thủy hữu tình",
+        "alt": "Dòng sông Thu Bồn đoạn qua vùng núi Quế Phước với cảnh quan sơn thủy hữu tình"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "mapId": 60,
+    "docNo": 61,
+    "slug": "xa-duy-nghia",
+    "name": "Xã Duy Nghĩa",
+    "type": "Xã",
+    "title": "Xã Duy Nghĩa - Đà Nẵng",
+    "introduction": "Xã Duy Nghĩa (mới) được sáp nhập từ các xã Duy Thành, Duy Hải và Duy Nghĩa (cũ), nằm ở bờ Nam cửa sông Thu Bồn tiếp giáp trực tiếp với Biển Đông và đối diện đô thị cổ Hội An. Địa phương có tốc độ phát triển vượt bậc với các khu nghỉ dưỡng ven biển đẳng cấp quốc tế, đô thị sinh thái và kinh tế thủy sản.",
+    "mergedFrom": [
+      "Duy Thành",
+      "Duy Hải",
+      "Duy Nghĩa (cũ)"
+    ],
+    "areaKm2": 48.75,
+    "population": 35460,
+    "density": 727,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "48,75 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "35.460 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng cửa sông Thu Bồn tiếp giáp Biển Đông, phát triển đô thị sinh thái và du lịch nghỉ dưỡng."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp Biển Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Nam Phước."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Thăng An."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp sông Thu Bồn, phường Hội An và phường Hội An Đông."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-duy-nghia/1.webp",
+        "label": "Hình 61.1",
+        "caption": "Khu phức hợp du lịch nghỉ dưỡng ven biển đẳng cấp quốc tế tại xã Duy Nghĩa",
+        "alt": "Khu phức hợp du lịch nghỉ dưỡng ven biển đẳng cấp quốc tế tại xã Duy Nghĩa"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-duy-nghia/2.webp",
+        "label": "Hình 61.2",
+        "caption": "Cửa sông Thu Bồn – Cửa Đại nhộn nhịp tàu thuyền đánh bắt hải sản của ngư dân",
+        "alt": "Cửa sông Thu Bồn – Cửa Đại nhộn nhịp tàu thuyền đánh bắt hải sản của ngư dân"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "mapId": 61,
+    "docNo": 62,
+    "slug": "xa-nam-phuoc",
+    "name": "Xã Nam Phước",
+    "type": "Xã",
+    "title": "Xã Nam Phước - Đà Nẵng",
+    "introduction": "Xã Nam Phước (mới) được sáp nhập từ thị trấn Nam Phước và các xã Duy Phước, Duy Vinh (cũ), là trung tâm hành chính, thương mại và dịch vụ sầm uất của vùng hạ lưu sông Thu Bồn, nằm ngay bên cầu Câu Lâu trên trục Quốc lộ 1A. Xã nổi tiếng với làng nghề dệt lụa truyền thống Mã Châu, nghề dệt chiếu Bàn Thạch và các làng quê sinh thái ven sông.",
+    "mergedFrom": [
+      "Nam Phước",
+      "Duy Phước",
+      "Duy Vinh (cũ)"
+    ],
+    "areaKm2": 38.85,
+    "population": 53498,
+    "density": 1377,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "38,85 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "53.498 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã trung tâm thương mại và dịch vụ năng động vùng hạ lưu sông Thu Bồn trên trục Quốc lộ 1A."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Duy Nghĩa."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Duy Xuyên."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Xuân Phú."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Điện Bàn."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-nam-phuoc/1.webp",
+        "label": "Hình 62.1",
+        "caption": "Cầu Câu Lâu bắc qua sông Thu Bồn kết nối giao thương sôi động tại xã Nam Phước",
+        "alt": "Cầu Câu Lâu bắc qua sông Thu Bồn kết nối giao thương sôi động tại xã Nam Phước"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-nam-phuoc/2.webp",
+        "label": "Hình 62.2",
+        "caption": "Làng nghề dệt chiếu truyền thống Bàn Thạch đặc sắc bên dòng sông Thu Bồn",
+        "alt": "Làng nghề dệt chiếu truyền thống Bàn Thạch đặc sắc bên dòng sông Thu Bồn"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "mapId": 62,
+    "docNo": 63,
+    "slug": "xa-duy-xuyen",
+    "name": "Xã Duy Xuyên",
+    "type": "Xã",
+    "title": "Xã Duy Xuyên - Đà Nẵng",
+    "introduction": "Xã Duy Xuyên (mới) được sáp nhập từ các xã Duy Trung, Duy Sơn và Duy Trinh (cũ), nằm ở vùng đồng bằng trù phú bên bờ Nam sông Thu Bồn, là vùng đất giàu truyền thống lịch sử, văn hóa với khu di tích khảo cổ Kinh thành Trà Kiệu, Trung tâm Thánh Mẫu Trà Kiệu, làng nghề chổi đót truyền thống Chiêm Sơn và các công trình thủy lợi cổ kính.",
+    "mergedFrom": [
+      "Duy Trung",
+      "Duy Sơn",
+      "Duy Trinh (cũ)"
+    ],
+    "areaKm2": 125.78,
+    "population": 32243,
+    "density": 256,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "125,78 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "32.243 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã giàu di sản văn hóa Chăm Pa gắn với di tích Trà Kiệu và làng nghề chổi đót truyền thống Chiêm Sơn."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Nam Phước."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Thu Bồn."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Quế Sơn và xã Xuân Phú."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Gò Nổi."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-duy-xuyen/1.webp",
+        "label": "Hình 63.1",
+        "caption": "Trung tâm Thánh Mẫu Trà Kiệu và vùng di tích Kinh thành Trà Kiệu cổ kính",
+        "alt": "Trung tâm Thánh Mẫu Trà Kiệu và vùng di tích Kinh thành Trà Kiệu cổ kính"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-duy-xuyen/2.webp",
+        "label": "Hình 63.2",
+        "caption": "Làng nghề chổi đót truyền thống Chiêm Sơn",
+        "alt": "Làng nghề chổi đót truyền thống Chiêm Sơn"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "mapId": 63,
+    "docNo": 64,
+    "slug": "xa-thu-bon",
+    "name": "Xã Thu Bồn",
+    "type": "Xã",
+    "title": "Xã Thu Bồn - Đà Nẵng",
+    "introduction": "Xã Thu Bồn (mới) được sáp nhập từ các xã Duy Châu, Duy Hòa, Duy Phú và Duy Tân (cũ), nằm dọc theo bờ Nam sông Thu Bồn, tự hào là nơi tọa lạc của Di sản Văn hóa Thế giới Khu đền tháp Mỹ Sơn – quần thể kiến trúc đền tháp Chăm Pa độc đáo bậc nhất Đông Nam Á. Xã phát triển mạnh du lịch di sản kết hợp nông nghiệp xanh.",
+    "mergedFrom": [
+      "Duy Châu",
+      "Duy Hòa",
+      "Duy Phú",
+      "Duy Tân (cũ)"
+    ],
+    "areaKm2": 118.92,
+    "population": 31670,
+    "density": 266,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "118,92 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "31.670 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã di sản văn hóa thế giới, nơi tọa lạc Khu đền tháp Mỹ Sơn cổ kính bên dòng sông Thu Bồn."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Duy Xuyên."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Phú Thuận."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Nông Sơn."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Đại Lộc và xã Gò Nổi."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-thu-bon/1.webp",
+        "label": "Hình 64.1",
+        "caption": "Khu đền tháp Mỹ Sơn – Di sản Văn hóa Thế giới giữa thung lũng núi rừng xã Thu Bồn",
+        "alt": "Khu đền tháp Mỹ Sơn – Di sản Văn hóa Thế giới giữa thung lũng núi rừng xã Thu Bồn"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-thu-bon/2.webp",
+        "label": "Hình 64.2",
+        "caption": "Dòng sông Thu Bồn hiền hòa và những bãi bồi màu mỡ dọc xã Thu Bồn",
+        "alt": "Dòng sông Thu Bồn hiền hòa và những bãi bồi màu mỡ dọc xã Thu Bồn"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "mapId": 64,
+    "docNo": 65,
+    "slug": "xa-dien-ban-tay",
+    "name": "Xã Điện Bàn Tây",
+    "type": "Xã",
+    "title": "Xã Điện Bàn Tây - Đà Nẵng",
+    "introduction": "Xã Điện Bàn Tây (mới) được sáp nhập từ các xã Điện Hồng, Điện Thọ và Điện Phước (cũ), nằm ở vùng đồng bằng màu mỡ phía Tây khu vực Điện Bàn, có tuyến đường cao tốc Đà Nẵng – Quảng Ngãi đi qua. Địa phương nổi bật với mô hình cánh đồng mẫu lớn, sản xuất nông nghiệp công nghệ cao và các cụm công nghiệp sạch.",
+    "mergedFrom": [
+      "Điện Hồng",
+      "Điện Thọ",
+      "Điện Phước (cũ)"
+    ],
+    "areaKm2": 49.65,
+    "population": 48320,
+    "density": 973,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "49,65 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "48.320 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng đồng bằng phía Tây Điện Bàn, phát triển nông nghiệp công nghệ cao và cụm công nghiệp."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Điện Bàn và phường An Thắng."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Đại Lộc."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Gò Nổi."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Hòa Tiến và phường Điện Bàn Bắc."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-dien-ban-tay/1.webp",
+        "label": "Hình 65.1",
+        "caption": "Cánh đồng mẫu lớn xanh mướt ứng dụng cơ giới hóa hiện đại tại Điện Bàn Tây",
+        "alt": "Cánh đồng mẫu lớn xanh mướt ứng dụng cơ giới hóa hiện đại tại Điện Bàn Tây"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-dien-ban-tay/2.webp",
+        "label": "Hình 65.2",
+        "caption": "Tuyến giao thông kết nối vùng đồng bằng Điện Bàn Tây với khu vực Đại Lộc, Hòa Tiến",
+        "alt": "Tuyến giao thông kết nối vùng đồng bằng Điện Bàn Tây với khu vực Đại Lộc, Hòa Tiến"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "mapId": 65,
+    "docNo": 66,
+    "slug": "xa-go-noi",
+    "name": "Xã Gò Nổi",
+    "type": "Xã",
+    "title": "Xã Gò Nổi - Đà Nẵng",
+    "introduction": "Xã Gò Nổi (mới) được sáp nhập từ các xã Điện Phong, Điện Trung và Điện Quang (cũ), là vùng đất bãi bồi được bao bọc bởi hai nhánh sông Thu Bồn, nổi tiếng khắp cả nước với truyền thống yêu nước, hiếu học và khoa bảng (quê hương của nhiều danh nhân lịch sử). Xã phát triển mạnh nông nghiệp hữu cơ, trồng dâu nuôi tằm và du lịch sinh thái làng quê.",
+    "mergedFrom": [
+      "Điện Phong",
+      "Điện Trung",
+      "Điện Quang (cũ)"
+    ],
+    "areaKm2": 38.4,
+    "population": 33780,
+    "density": 880,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "38,40 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "33.780 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng bãi bồi trù phú giữa hai nhánh sông Thu Bồn, nổi tiếng truyền thống hiếu học, khoa bảng."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp phường Điện Bàn."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Đại Lộc."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Duy Xuyên và xã Thu Bồn."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Điện Bàn Tây."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-go-noi/1.webp",
+        "label": "Hình 66.1",
+        "caption": "Vùng đất bãi bồi Gò Nổi xanh tươi trù phú được bao bọc bởi dòng sông Thu Bồn",
+        "alt": "Vùng đất bãi bồi Gò Nổi xanh tươi trù phú được bao bọc bởi dòng sông Thu Bồn"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-go-noi/2.webp",
+        "label": "Hình 66.2",
+        "caption": "Nhà lưu niệm danh nhân Hoàng Diệu và không gian văn hóa truyền thống vùng Gò Nổi",
+        "alt": "Nhà lưu niệm danh nhân Hoàng Diệu và không gian văn hóa truyền thống vùng Gò Nổi"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "mapId": 66,
+    "docNo": 67,
+    "slug": "xa-dai-loc",
+    "name": "Xã Đại Lộc",
+    "type": "Xã",
+    "title": "Xã Đại Lộc - Đà Nẵng",
+    "introduction": "Xã Đại Lộc (mới) được sáp nhập từ thị trấn Ái Nghĩa và các xã Đại Hiệp, Đại Hòa, Đại An, Đại Nghĩa (cũ), là trung tâm hành chính, kinh tế, thương mại và dịch vụ sôi động nhất vùng Đại Lộc, tọa lạc tại nơi hợp lưu của hai con sông lớn Vu Gia và Thu Bồn. Với vị trí cửa ngõ trên Quốc lộ 14B, xã phát triển mạnh công nghiệp, thương mại dịch vụ và nông nghiệp hàng hóa.",
+    "mergedFrom": [
+      "Ái Nghĩa",
+      "Đại Hiệp",
+      "Đại Hòa",
+      "Đại An",
+      "Đại Nghĩa (cũ)"
+    ],
+    "areaKm2": 92.15,
+    "population": 58940,
+    "density": 640,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "92,15 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "58.940 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã trung tâm kinh tế, dịch vụ sầm uất tại vùng hợp lưu của hai con sông lớn Vu Gia và Thu Bồn."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Điện Bàn Tây và xã Gò Nổi."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Hà Nha và xã Vu Gia."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Thu Bồn."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Hòa Tiến."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-dai-loc/1.webp",
+        "label": "Hình 67.1",
+        "caption": "Cầu Ái Nghĩa và trung tâm đô thị Đại Lộc sầm uất bên dòng sông Vu Gia",
+        "alt": "Cầu Ái Nghĩa và trung tâm đô thị Đại Lộc sầm uất bên dòng sông Vu Gia"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-dai-loc/2.webp",
+        "label": "Hình 67.2",
+        "caption": "Cụm công nghiệp Đại Nghĩa – Đại Hiệp thu hút nhiều doanh nghiệp sản xuất, chế biến",
+        "alt": "Cụm công nghiệp Đại Nghĩa – Đại Hiệp thu hút nhiều doanh nghiệp sản xuất, chế biến"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "mapId": 67,
+    "docNo": 68,
+    "slug": "xa-ha-nha",
+    "name": "Xã Hà Nha",
+    "type": "Xã",
+    "title": "Xã Hà Nha - Đà Nẵng",
+    "introduction": "Xã Hà Nha (mới) được sáp nhập từ các xã Đại Đồng, Đại Hồng và Đại Quang (cũ), nằm dọc theo lưu vực sông Vu Gia ở phía Tây khu vực Đại Lộc, kết hợp hài hòa giữa vùng đồng bằng ven sông màu mỡ và vùng đồi bán sơn địa. Địa phương nổi tiếng với các khu du lịch sinh thái suối tự nhiên và vùng chuyên canh cây ăn quả chất lượng cao.",
+    "mergedFrom": [
+      "Đại Đồng",
+      "Đại Hồng",
+      "Đại Quang (cũ)"
+    ],
+    "areaKm2": 86.7,
+    "population": 34210,
+    "density": 395,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "86,70 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "34.210 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã đồng bằng – bán sơn địa nằm dọc lưu vực sông Vu Gia, thế mạnh nông nghiệp hàng hóa và cây ăn quả."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Đại Lộc."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Thượng Đức."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Vu Gia."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Sông Kôn và xã Hòa Vang."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-ha-nha/1.webp",
+        "label": "Hình 68.1",
+        "caption": "Khu du lịch sinh thái Khe Lim – Suối Mơ xanh mát giữa núi rừng xã Hà Nha",
+        "alt": "Khu du lịch sinh thái Khe Lim – Suối Mơ xanh mát giữa núi rừng xã Hà Nha"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-ha-nha/2.webp",
+        "label": "Hình 68.2",
+        "caption": "Vùng bãi bồi ven sông Vu Gia trù phú chuyên canh hoa màu và cây ăn quả",
+        "alt": "Vùng bãi bồi ven sông Vu Gia trù phú chuyên canh hoa màu và cây ăn quả"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "mapId": 68,
+    "docNo": 69,
+    "slug": "xa-thuong-duc",
+    "name": "Xã Thượng Đức",
+    "type": "Xã",
+    "title": "Xã Thượng Đức - Đà Nẵng",
+    "introduction": "Xã Thượng Đức (mới) được sáp nhập từ các xã Đại Lãnh, Đại Hưng và Đại Sơn (cũ), nằm ở vùng bán sơn địa phía Tây Bắc khu vực Đại Lộc, gắn liền với di tích lịch sử Chiến thắng Thượng Đức hào hùng năm 1974. Xã có thế mạnh về kinh tế đồi rừng, trồng cây ăn quả đặc sản và du lịch về nguồn kết hợp sinh thái đồi rừng.",
+    "mergedFrom": [
+      "Đại Lãnh",
+      "Đại Hưng",
+      "Đại Sơn (cũ)"
+    ],
+    "areaKm2": 194.85,
+    "population": 24560,
+    "density": 126,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "194,85 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "24.560 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã bán sơn địa giàu truyền thống lịch sử cách mạng, gắn liền với chiến thắng Thượng Đức lịch sử."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Hà Nha."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Bến Hiên và xã Đông Giang."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Phú Thuận."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Sông Kôn."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-thuong-duc/1.webp",
+        "label": "Hình 69.1",
+        "caption": "Tượng đài Chiến thắng Thượng Đức – biểu tượng anh hùng của quân và dân vùng đất Đại Lộc",
+        "alt": "Tượng đài Chiến thắng Thượng Đức – biểu tượng anh hùng của quân và dân vùng đất Đại Lộc"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-thuong-duc/2.webp",
+        "label": "Hình 69.2",
+        "caption": "Di tích lịch sử Đồi 1062 – dấu ấn hào hùng của chiến trường Thượng Đức",
+        "alt": "Di tích lịch sử Đồi 1062 – dấu ấn hào hùng của chiến trường Thượng Đức"
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "mapId": 69,
+    "docNo": 70,
+    "slug": "xa-vu-gia",
+    "name": "Xã Vu Gia",
+    "type": "Xã",
+    "title": "Xã Vu Gia - Đà Nẵng",
+    "introduction": "Xã Vu Gia (mới) được sáp nhập từ các xã Đại Phong, Đại Minh và Đại Cường (cũ), nằm giữa vùng bãi bồi phù sa màu mỡ được bồi đắp bởi sông Vu Gia và sông Thu Bồn. Địa phương nổi tiếng là vùng chuyên canh rau màu, dưa hấu, đậu phụng và bắp lai trọng điểm, cung cấp nông sản sạch cho toàn thành phố.",
+    "mergedFrom": [
+      "Đại Phong",
+      "Đại Minh",
+      "Đại Cường (cũ)"
+    ],
+    "areaKm2": 25.12,
+    "population": 27649,
+    "density": 1101,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "25,12 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "27.649 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng bãi bồi ven sông Vu Gia chuyên canh hoa màu, dưa hấu, đậu phụng cho hiệu quả kinh tế cao."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Đại Lộc."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Phú Thuận."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Thu Bồn."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Hà Nha."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-vu-gia/1.webp",
+        "label": "Hình 70.1",
+        "caption": "Cánh đồng bãi bồi ven sông Vu Gia xanh mướt chuyên canh hoa màu chất lượng cao",
+        "alt": "Cánh đồng bãi bồi ven sông Vu Gia xanh mướt chuyên canh hoa màu chất lượng cao"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-vu-gia/2.webp",
+        "label": "Hình 70.2",
+        "caption": "Dòng sông Vu Gia hiền hòa mang phù sa bồi đắp cho những làng quê trù phú",
+        "alt": "Dòng sông Vu Gia hiền hòa mang phù sa bồi đắp cho những làng quê trù phú"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "mapId": 70,
+    "docNo": 71,
+    "slug": "xa-phu-thuan",
+    "name": "Xã Phú Thuận",
+    "type": "Xã",
+    "title": "Xã Phú Thuận - Đà Nẵng",
+    "introduction": "Xã Phú Thuận (mới) được sáp nhập từ các xã Đại Tân, Đại Thắng, Đại Chánh và Đại Thạnh (cũ), nằm ở phía Tây Nam khu vực Đại Lộc dọc theo trục Quốc lộ 14B kết nối đồng bằng với miền núi. Xã phát triển kinh tế vườn rừng, trồng cây ăn quả, chăn nuôi trang trại và bảo tồn hệ sinh thái tự nhiên ven sông Côn.",
+    "mergedFrom": [
+      "Đại Tân",
+      "Đại Thắng",
+      "Đại Chánh",
+      "Đại Thạnh (cũ)"
+    ],
+    "areaKm2": 132.6,
+    "population": 28430,
+    "density": 214,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "132,60 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "28.430 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã chuyển tiếp đồng bằng – miền núi trên Quốc lộ 14B, phát triển nông – lâm nghiệp kết hợp."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Vu Gia và xã Thu Bồn."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Thạnh Mỹ."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Nông Sơn."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Thượng Đức."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-phu-thuan/1.webp",
+        "label": "Hình 71.1",
+        "caption": "Cảnh quan dọc tuyến Quốc lộ 14B qua xã Phú Thuận",
+        "alt": "Cảnh quan dọc tuyến Quốc lộ 14B qua xã Phú Thuận"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-phu-thuan/2.webp",
+        "label": "Hình 71.2",
+        "caption": "Hồ thủy lợi Khe Tân rộng lớn phục vụ tưới tiêu và du lịch sinh thái địa phương",
+        "alt": "Hồ thủy lợi Khe Tân rộng lớn phục vụ tưới tiêu và du lịch sinh thái địa phương"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "mapId": 71,
+    "docNo": 72,
+    "slug": "xa-thanh-my",
+    "name": "Xã Thạnh Mỹ",
+    "type": "Xã",
+    "title": "Xã Thạnh Mỹ - Đà Nẵng",
+    "introduction": "Xã Thạnh Mỹ (mới) được thành lập trên cơ sở sắp xếp, chuyển đổi toàn bộ diện tích tự nhiên và quy mô dân số của thị trấn Thạnh Mỹ (cũ), giữ vai trò là trung tâm kinh tế, thương mại, dịch vụ và đầu mối giao thông trọng điểm của vùng núi phía Tây thành phố, nằm ngay tại điểm giao cắt giữa đường Hồ Chí Minh và Quốc lộ 14B nối ra Cửa khẩu quốc tế Nam Giang.",
+    "mergedFrom": [],
+    "areaKm2": 215.4,
+    "population": 14280,
+    "density": 66,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "215,40 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "14.280 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã trung tâm giao thương miền núi phía Tây tại điểm giao đường Hồ Chí Minh và Quốc lộ 14B."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Phú Thuận và xã Nông Sơn."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Nam Giang."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Bến Giằng."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Bến Hiên."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-thanh-my/1.webp",
+        "label": "Hình 72.1",
+        "caption": "Trung tâm đô thị miền núi Thạnh Mỹ sầm uất",
+        "alt": "Trung tâm đô thị miền núi Thạnh Mỹ sầm uất"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-thanh-my/2.webp",
+        "label": "Hình 72.2",
+        "caption": "Cầu Thạnh Mỹ bắc qua dòng sông Cái hùng vĩ giữa núi rừng",
+        "alt": "Cầu Thạnh Mỹ bắc qua dòng sông Cái hùng vĩ giữa núi rừng"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "mapId": 72,
+    "docNo": 73,
+    "slug": "xa-ben-giang",
+    "name": "Xã Bến Giằng",
+    "type": "Xã",
+    "title": "Xã Bến Giằng - Đà Nẵng",
+    "introduction": "Xã Bến Giằng (mới) được sáp nhập từ các xã Cà Dy, Tà Bhing và Tà Pơơ (cũ), là đơn vị hành chính cấp xã có diện tích tự nhiên lớn nhất thành phố Đà Nẵng, nằm dọc theo tuyến đường Hồ Chí Minh huyền thoại ở vùng trung tâm Nam Giang. Đây là nơi sinh sống đoàn kết của đồng bào Cơ Tu, Giẻ Triêng và Kinh, nổi tiếng với nghề dệt thổ cẩm truyền thống Zara và các khu du lịch sinh thái cộng đồng.",
+    "mergedFrom": [
+      "Cà Dy",
+      "Tà Bhing",
+      "Tà Pơơ (cũ)"
+    ],
+    "areaKm2": 535.96,
+    "population": 8277,
+    "density": 15,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "535,96 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "8.277 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã miền núi có diện tích tự nhiên lớn nhất thành phố Đà Nẵng, nằm dọc đường Hồ Chí Minh, cư trú lâu đời của đồng bào Cơ Tu và Giẻ Triêng."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Nông Sơn và xã Quế Phước."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Đắc Pring."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Khâm Đức và xã Phước Hiệp."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Thạnh Mỹ và xã Nam Giang."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-ben-giang/1.webp",
+        "label": "Hình 73.1",
+        "caption": "Làng dệt thổ cẩm truyền thống Zara của đồng bào Cơ Tu tại xã Bến Giằng",
+        "alt": "Làng dệt thổ cẩm truyền thống Zara của đồng bào Cơ Tu tại xã Bến Giằng"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-ben-giang/2.webp",
+        "label": "Hình 73.2",
+        "caption": "Thác Grăng và cảnh quan rừng tự nhiên hùng vĩ dọc tuyến đường Hồ Chí Minh",
+        "alt": "Thác Grăng và cảnh quan rừng tự nhiên hùng vĩ dọc tuyến đường Hồ Chí Minh"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "mapId": 73,
+    "docNo": 74,
+    "slug": "xa-nam-giang",
+    "name": "Xã Nam Giang",
+    "type": "Xã",
+    "title": "Xã Nam Giang - Đà Nẵng",
+    "introduction": "Xã Nam Giang (mới) được sáp nhập từ xã Zuôih và xã Chà Vàl (cũ), nằm ở vùng núi cao biên giới phía Tây thành phố Đà Nẵng giáp nước bạn Lào. Địa phương sở hữu tài nguyên rừng nguyên sinh rộng lớn, văn hóa nhà Gươl truyền thống và phát triển kinh tế dược liệu.",
+    "mergedFrom": [
+      "Zuôih",
+      "Chà Vàl (cũ)"
+    ],
+    "areaKm2": 262.94,
+    "population": 4979,
+    "density": 19,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "262,94 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "4.979 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã miền núi biên giới giáp nước bạn Lào, giàu tài nguyên rừng tự nhiên và bản sắc văn hóa Cơ Tu."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Bến Giằng và xã Thạnh Mỹ."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp nước Cộng hòa Dân chủ Nhân dân Lào."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Đắc Pring và xã La Dêê."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Tây Giang và xã Hùng Sơn."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-nam-giang/1.webp",
+        "label": "Hình 74.1",
+        "caption": "Nhà Gươl truyền thống của đồng bào Cơ Tu – biểu tượng văn hóa cộng đồng vùng Nam Giang",
+        "alt": "Nhà Gươl truyền thống của đồng bào Cơ Tu – biểu tượng văn hóa cộng đồng vùng Nam Giang"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-nam-giang/2.webp",
+        "label": "Hình 74.2",
+        "caption": "Cảnh quan đại ngàn Trường Sơn hùng vĩ trên địa bàn xã biên giới Nam Giang",
+        "alt": "Cảnh quan đại ngàn Trường Sơn hùng vĩ trên địa bàn xã biên giới Nam Giang"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "mapId": 74,
+    "docNo": 75,
+    "slug": "xa-dac-pring",
+    "name": "Xã Đắc Pring",
+    "type": "Xã",
+    "title": "Xã Đắc Pring - Đà Nẵng",
+    "introduction": "Xã Đắc Pring (mới) được sáp nhập từ xã Đắc Pre và xã Đắc Pring (cũ), nằm ở vùng biên giới phía Tây Nam khu vực Nam Giang, gắn liền với Vườn quốc gia Sông Thanh – khu rừng đặc dụng có tính đa dạng sinh học bậc nhất miền Trung. Người dân địa phương gắn bó với công tác quản lý bảo vệ rừng và phát triển cây dược liệu.",
+    "mergedFrom": [
+      "Đắc Pre",
+      "Đắc Pring (cũ)"
+    ],
+    "areaKm2": 412.49,
+    "population": 3060,
+    "density": 7,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "412,49 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "3.060 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã biên giới vùng cao gắn liền với Vườn quốc gia Sông Thanh có tính đa dạng sinh học bậc nhất."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Bến Giằng."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã La Dêê."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Phước Năng."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Nam Giang."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-dac-pring/1.webp",
+        "label": "Hình 75.1",
+        "caption": "Vườn quốc gia Sông Thanh với hệ sinh thái rừng nguyên sinh và thác nước kỳ vĩ",
+        "alt": "Vườn quốc gia Sông Thanh với hệ sinh thái rừng nguyên sinh và thác nước kỳ vĩ"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-dac-pring/2.webp",
+        "label": "Hình 75.2",
+        "caption": "Bản làng vùng cao Đắc Pring bình yên giữa đại ngàn biên giới Việt – Lào",
+        "alt": "Bản làng vùng cao Đắc Pring bình yên giữa đại ngàn biên giới Việt – Lào"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "mapId": 75,
+    "docNo": 76,
+    "slug": "xa-la-dee",
+    "name": "Xã La Dêê",
+    "type": "Xã",
+    "title": "Xã La Dêê - Đà Nẵng",
+    "introduction": "Xã La Dêê (mới) được sáp nhập từ xã Đắc Tôi và xã La Dêê (cũ), tọa lạc tại vùng biên giới cực Tây của thành phố Đà Nẵng, là nơi đặt Cửa khẩu quốc tế Nam Giang – cửa ngõ giao thương đường bộ quan trọng kết nối hành lang kinh tế Đông – Tây với tỉnh Sê Kông (Lào) và vùng Đông Bắc Thái Lan.",
+    "mergedFrom": [
+      "Đắc Tôi",
+      "La Dêê (cũ)"
+    ],
+    "areaKm2": 184.81,
+    "population": 2930,
+    "density": 16,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "184,81 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "2.930 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã biên giới cực Tây nơi tọa lạc Cửa khẩu quốc tế Nam Giang kết nối giao thương với nước bạn Lào."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Đắc Pring."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp nước Cộng hòa Dân chủ Nhân dân Lào."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã La Êê."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp nước Cộng hòa Dân chủ Nhân dân Lào."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-la-dee/1.webp",
+        "label": "Hình 76.1",
+        "caption": "Cửa khẩu quốc tế Nam Giang – điểm kết nối giao thương quốc tế Việt Nam – Lào",
+        "alt": "Cửa khẩu quốc tế Nam Giang – điểm kết nối giao thương quốc tế Việt Nam – Lào"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-la-dee/2.webp",
+        "label": "Hình 76.2",
+        "caption": "Cột mốc biên giới quốc gia Việt Nam – Lào hùng vĩ giữa núi rừng xã La Dêê",
+        "alt": "Cột mốc biên giới quốc gia Việt Nam – Lào hùng vĩ giữa núi rừng xã La Dêê"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "mapId": 76,
+    "docNo": 77,
+    "slug": "xa-la-ee",
+    "name": "Xã La Êê",
+    "type": "Xã",
+    "title": "Xã La Êê - Đà Nẵng",
+    "introduction": "Xã La Êê (mới) được sáp nhập từ xã Chơ Chun và xã La Êê (cũ), là xã vùng cao biên giới giáp Lào nằm ở phía Tây Nam khu vực Nam Giang. Địa phương nổi tiếng với nghệ thuật dệt thổ cẩm truyền thống đính hạt cườm độc đáo của đồng bào Cơ Tu, cùng các mô hình trồng sâm dây, ba kích dưới tán rừng.",
+    "mergedFrom": [
+      "Chơ Chun",
+      "La Êê (cũ)"
+    ],
+    "areaKm2": 286.9,
+    "population": 4350,
+    "density": 15,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "286,90 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "4.350 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã biên giới Việt – Lào nổi tiếng với nghề dệt thổ cẩm truyền thống tinh xảo của phụ nữ Cơ Tu."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Đắc Pring."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp nước Cộng hòa Dân chủ Nhân dân Lào."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Phước Năng."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã La Dêê."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-la-ee/1.webp",
+        "label": "Hình 77.1",
+        "caption": "Nghệ nhân đồng bào Cơ Tu bên khung cửi dệt thổ cẩm truyền thống tại xã La Êê",
+        "alt": "Nghệ nhân đồng bào Cơ Tu bên khung cửi dệt thổ cẩm truyền thống tại xã La Êê"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-la-ee/2.webp",
+        "label": "Hình 77.2",
+        "caption": "Núi rừng biên giới hùng vĩ và bản làng xanh sạch đẹp tại xã La Êê",
+        "alt": "Núi rừng biên giới hùng vĩ và bản làng xanh sạch đẹp tại xã La Êê"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "mapId": 77,
+    "docNo": 78,
+    "slug": "xa-song-vang",
+    "name": "Xã Sông Vàng",
+    "type": "Xã",
+    "title": "Xã Sông Vàng - Đà Nẵng",
+    "introduction": "Xã Sông Vàng (mới) được sáp nhập từ xã Tư và xã Ba (cũ), nằm ở cửa ngõ phía Đông vùng núi Đông Giang trên trục Quốc lộ 14G, có hệ thống sông suối trong lành và những đồi chè xanh mướt. Địa phương phát triển mạnh du lịch sinh thái cộng đồng gắn với văn hóa Cơ Tu và kinh tế vườn rừng.",
+    "mergedFrom": [
+      "Tư",
+      "Ba (cũ)"
+    ],
+    "areaKm2": 245.3,
+    "population": 8760,
+    "density": 36,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "245,30 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "8.760 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã miền núi cửa ngõ phía Đông Đông Giang, giàu tiềm năng du lịch sinh thái cộng đồng và trồng chè."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Bà Nà và xã Hòa Vang."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Đông Giang."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Sông Kôn."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp phường Hải Vân và thành phố Huế."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-song-vang/1.webp",
+        "label": "Hình 78.1",
+        "caption": "Đồi chè xanh mướt và không gian du lịch sinh thái cộng đồng tại xã Sông Vàng",
+        "alt": "Đồi chè xanh mướt và không gian du lịch sinh thái cộng đồng tại xã Sông Vàng"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-song-vang/2.webp",
+        "label": "Hình 78.2",
+        "caption": "Suối nước nóng và cảnh quan rừng tự nhiên trong lành dọc trục Quốc lộ 14G",
+        "alt": "Suối nước nóng và cảnh quan rừng tự nhiên trong lành dọc trục Quốc lộ 14G"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "mapId": 78,
+    "docNo": 79,
+    "slug": "xa-song-kon",
+    "name": "Xã Sông Kôn",
+    "type": "Xã",
+    "title": "Xã Sông Kôn - Đà Nẵng",
+    "introduction": "Xã Sông Kôn (mới) được sáp nhập từ các xã A Ting, Jơ Ngây và Sông Kôn (cũ), nằm dọc theo lưu vực sông Kôn thơ mộng, là vùng đất giàu truyền thống văn hóa Cơ Tu với những ngôi làng cổ bảo tồn kiến trúc nhà Gươl đặc trưng. Xã nổi tiếng với đặc sản chè dây Ra Zéh, rượu cần và các sản phẩm mây tre đan thủ công.",
+    "mergedFrom": [
+      "A Ting",
+      "Jơ Ngây",
+      "Sông Kôn (cũ)"
+    ],
+    "areaKm2": 218.75,
+    "population": 7920,
+    "density": 36,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "218,75 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "7.920 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã miền núi nổi tiếng với vùng nguyên liệu chè dây Ra Zéh đặc sản và không gian văn hóa nhà Gươl."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Hòa Vang và xã Hà Nha."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Đông Giang."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Thượng Đức."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Sông Vàng."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-song-kon/1.webp",
+        "label": "Hình 79.1",
+        "caption": "Làng văn hóa truyền thống Cơ Tu Bhơ Hôồng với kiến trúc nhà Gươl độc đáo tại Sông Kôn",
+        "alt": "Làng văn hóa truyền thống Cơ Tu Bhơ Hôồng với kiến trúc nhà Gươl độc đáo tại Sông Kôn"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-song-kon/2.webp",
+        "label": "Hình 79.2",
+        "caption": "Vùng nguyên liệu và đặc sản Chè dây Ra Zéh",
+        "alt": "Vùng nguyên liệu và đặc sản Chè dây Ra Zéh"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "mapId": 79,
+    "docNo": 80,
+    "slug": "xa-dong-giang",
+    "name": "Xã Đông Giang",
+    "type": "Xã",
+    "title": "Xã Đông Giang - Đà Nẵng",
+    "introduction": "Xã Đông Giang (mới) được sáp nhập từ thị trấn Prao và các xã Tà Lu, A Rooi, Zà Hung (cũ), là trung tâm hành chính, kinh tế và văn hóa của toàn vùng núi Đông Giang trên tuyến đường Hồ Chí Minh. Địa phương là hạt nhân kết nối giao thương vùng cao, nổi bật với trung tâm đô thị miền núi Prao và làng du lịch cộng đồng Cơ Tu Đhrôồng đậm đà bản sắc văn hóa bản địa.",
+    "mergedFrom": [
+      "Prao",
+      "Tà Lu",
+      "A Rooi",
+      "Zà Hung (cũ)"
+    ],
+    "areaKm2": 264.5,
+    "population": 11480,
+    "density": 43,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "264,50 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "11.480 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã trung tâm hành chính, kinh tế và văn hóa vùng núi Đông Giang với đô thị Prao và làng du lịch cộng đồng Đhrôồng."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Sông Vàng và xã Sông Kôn."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Avương và xã Tây Giang."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Bến Hiên."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp thành phố Huế."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-dong-giang/1.webp",
+        "label": "Hình 80.1",
+        "caption": "Làng du lịch cộng đồng Cơ Tu Đhrôồng đậm đà bản sắc văn hóa truyền thống",
+        "alt": "Làng du lịch cộng đồng Cơ Tu Đhrôồng đậm đà bản sắc văn hóa truyền thống"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-dong-giang/2.webp",
+        "label": "Hình 80.2",
+        "caption": "Trung tâm đô thị miền núi Prao – hạt nhân phát triển kinh tế – văn hóa vùng Đông Giang",
+        "alt": "Trung tâm đô thị miền núi Prao – hạt nhân phát triển kinh tế – văn hóa vùng Đông Giang"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "mapId": 80,
+    "docNo": 81,
+    "slug": "xa-ben-hien",
+    "name": "Xã Bến Hiên",
+    "type": "Xã",
+    "title": "Xã Bến Hiên - Đà Nẵng",
+    "introduction": "Xã Bến Hiên (mới) được sáp nhập từ xã Kà Dăng và xã Mà Cooih (cũ), nằm ở phía Tây Nam vùng Đông Giang dọc theo lưu vực sông Côn, có địa hình đồi núi trùng điệp và khí hậu ôn hòa. Địa phương là nơi tọa lạc Khu du lịch sinh thái Cổng Trời Đông Giang kỳ vĩ, phát triển mạnh mô hình trồng ba kích tím, sa nhân, quế và bảo tồn các điệu múa Tung tung – Ya yá.",
+    "mergedFrom": [
+      "Kà Dăng",
+      "Mà Cooih (cũ)"
+    ],
+    "areaKm2": 192.4,
+    "population": 6840,
+    "density": 36,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "192,40 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "6.840 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã miền núi phát triển kinh tế vườn rừng, trồng quế, ba kích tím và giữ gìn lễ hội truyền thống."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Thượng Đức."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Tây Giang."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Thạnh Mỹ."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Đông Giang."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-ben-hien/1.webp",
+        "label": "Hình 81.1",
+        "caption": "Vùng trồng dược liệu ba kích tím và kinh tế vườn rừng bền vững tại xã Bến Hiên",
+        "alt": "Vùng trồng dược liệu ba kích tím và kinh tế vườn rừng bền vững tại xã Bến Hiên"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-ben-hien/2.webp",
+        "label": "Hình 81.2",
+        "caption": "Điệu múa Tung tung – Ya yá truyền thống đặc sắc của đồng bào Cơ Tu tại Bến Hiên",
+        "alt": "Điệu múa Tung tung – Ya yá truyền thống đặc sắc của đồng bào Cơ Tu tại Bến Hiên"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "mapId": 81,
+    "docNo": 82,
+    "slug": "xa-avuong",
+    "name": "Xã Avương",
+    "type": "Xã",
+    "title": "Xã Avương - Đà Nẵng",
+    "introduction": "Xã Avương (mới) được sáp nhập từ xã Bhalêê và xã Avương (cũ), tọa lạc ở vùng núi cao biên giới phía Bắc khu vực Tây Giang, giáp ranh với thành phố Huế và nước bạn Lào. Xã nổi tiếng với những cánh rừng nguyên sinh bạt ngàn, suối thác trong lành và những bản làng Cơ Tu bình yên, mến khách.",
+    "mergedFrom": [
+      "Bhalêê",
+      "Avương (cũ)"
+    ],
+    "areaKm2": 238.6,
+    "population": 5670,
+    "density": 24,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "238,60 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "5.670 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng cao biên giới giàu truyền thống cách mạng, bảo tồn nguyên vẹn nhiều ngôi làng cổ Cơ Tu."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Đông Giang."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp nước Cộng hòa Dân chủ Nhân dân Lào."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Tây Giang."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp thành phố Huế."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-avuong/1.webp",
+        "label": "Hình 82.1",
+        "caption": "Bản làng truyền thống Cơ Tu bình yên giữa thung lũng núi rừng xanh ngát xã Avương",
+        "alt": "Bản làng truyền thống Cơ Tu bình yên giữa thung lũng núi rừng xanh ngát xã Avương"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-avuong/2.webp",
+        "label": "Hình 82.2",
+        "caption": "Cảnh quan rừng nguyên sinh và dòng suối Avương trong vắt giữa đại ngàn",
+        "alt": "Cảnh quan rừng nguyên sinh và dòng suối Avương trong vắt giữa đại ngàn"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "mapId": 82,
+    "docNo": 83,
+    "slug": "xa-tay-giang",
+    "name": "Xã Tây Giang",
+    "type": "Xã",
+    "title": "Xã Tây Giang - Đà Nẵng",
+    "introduction": "Xã Tây Giang (mới) được sáp nhập từ các xã Atiêng, Dang, Anông và Lăng (cũ), là trung tâm hành chính, kinh tế và văn hóa của toàn vùng cao biên giới Tây Giang. Nơi đây là điểm đến sinh thái – văn hóa độc đáo với làng truyền thống Cơ Tu tại trung tâm Atiêng, làng du lịch cộng đồng Pơr’ning và quần thể rừng lim xanh cổ thụ quý hiếm.",
+    "mergedFrom": [
+      "Atiêng",
+      "Dang",
+      "Anông",
+      "Lăng (cũ)"
+    ],
+    "areaKm2": 400.45,
+    "population": 8629,
+    "density": 22,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "400,45 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "8.629 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã trung tâm vùng cao Tây Giang, nổi tiếng với quần thể nhà Gươl Atiêng, làng Pơr’ning và rừng lim xanh cổ thụ."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Đông Giang và xã Bến Hiên."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Hùng Sơn và nước bạn Lào."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Nam Giang."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Avương."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-tay-giang/1.webp",
+        "label": "Hình 83.1",
+        "caption": "Quần thể nhà Gươl và làng truyền thống Cơ Tu tại trung tâm xã Tây Giang",
+        "alt": "Quần thể nhà Gươl và làng truyền thống Cơ Tu tại trung tâm xã Tây Giang"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-tay-giang/2.webp",
+        "label": "Hình 83.2",
+        "caption": "Quần thể rừng lim xanh cổ thụ quý hiếm giữa đại ngàn Tây Giang",
+        "alt": "Quần thể rừng lim xanh cổ thụ quý hiếm giữa đại ngàn Tây Giang"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "mapId": 83,
+    "docNo": 84,
+    "slug": "xa-hung-son",
+    "name": "Xã Hùng Sơn",
+    "type": "Xã",
+    "title": "Xã Hùng Sơn - Đà Nẵng",
+    "introduction": "Xã Hùng Sơn (mới) được sáp nhập từ các xã Ch’ơm, Gari, Tr’hy và Axan (cũ), nằm ở vùng biên giới núi cao cực Tây Bắc thành phố Đà Nẵng ở độ cao trung bình trên 1.000 m so với mực nước biển. Với khí hậu mát mẻ quanh năm như Đà Lạt, xã nổi tiếng với quần thể rừng di sản pơ mu cổ thụ hơn 1.000 năm tuổi, đỉnh Quế săn mây, đồng thời là thủ phủ trồng cây đẳng sâm, ba kích tím và phát triển du lịch khám phá vùng biên.",
+    "mergedFrom": [
+      "Ch’ơm",
+      "Gari",
+      "Tr’hy",
+      "Axan (cũ)"
+    ],
+    "areaKm2": 318.9,
+    "population": 8120,
+    "density": 25,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "318,90 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "8.120 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã biên giới núi cao giáp Lào, độ cao trung bình trên 1.000 m, khí hậu ôn hòa, chuyên canh đẳng sâm."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Tây Giang."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp nước Cộng hòa Dân chủ Nhân dân Lào."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Nam Giang."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp nước Cộng hòa Dân chủ Nhân dân Lào."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-hung-son/1.webp",
+        "label": "Hình 84.1",
+        "caption": "Ruộng bậc thang Chuôr và cảnh quan mây vờn đỉnh núi vùng cao biên giới Hùng Sơn",
+        "alt": "Ruộng bậc thang Chuôr và cảnh quan mây vờn đỉnh núi vùng cao biên giới Hùng Sơn"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-hung-son/2.webp",
+        "label": "Hình 84.2",
+        "caption": "Vùng chuyên canh cây dược liệu đẳng sâm đặc sản mang lại thu nhập cao cho đồng bào",
+        "alt": "Vùng chuyên canh cây dược liệu đẳng sâm đặc sản mang lại thu nhập cao cho đồng bào"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "mapId": 84,
+    "docNo": 85,
+    "slug": "xa-hiep-duc",
+    "name": "Xã Hiệp Đức",
+    "type": "Xã",
+    "title": "Xã Hiệp Đức - Đà Nẵng",
+    "introduction": "Xã Hiệp Đức (mới) được sáp nhập từ thị trấn Tân Bình, xã Quế Tân và xã Quế Lưu (cũ), là trung tâm hành chính, kinh tế và dịch vụ của vùng trung du miền núi Hiệp Đức, nằm dọc theo Quốc lộ 14E nối đồng bằng với đường Hồ Chí Minh. Địa phương có thế mạnh về công nghiệp chế biến lâm sản, trồng rừng nguyên liệu và kinh tế vườn đồi.",
+    "mergedFrom": [
+      "Tân Bình",
+      "Quế Tân",
+      "Quế Lưu (cũ)"
+    ],
+    "areaKm2": 168.45,
+    "population": 21340,
+    "density": 127,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "168,45 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "21.340 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã trung tâm hành chính, kinh tế vùng trung du Hiệp Đức trên trục Quốc lộ 14E kết nối đường Hồ Chí Minh."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Quế Sơn Trung và xã Sơn Cẩm Hà."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Phước Hiệp."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Việt An và xã Phước Trà."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Quế Phước."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-hiep-duc/1.webp",
+        "label": "Hình 85.1",
+        "caption": "Trung tâm đô thị Tân Bình – hạt nhân phát triển kinh tế – dịch vụ vùng Hiệp Đức",
+        "alt": "Trung tâm đô thị Tân Bình – hạt nhân phát triển kinh tế – dịch vụ vùng Hiệp Đức"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-hiep-duc/2.webp",
+        "label": "Hình 85.2",
+        "caption": "Cảnh quan vùng trung du xanh mát và các cơ sở chế biến lâm sản tại xã Hiệp Đức",
+        "alt": "Cảnh quan vùng trung du xanh mát và các cơ sở chế biến lâm sản tại xã Hiệp Đức"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "mapId": 85,
+    "docNo": 86,
+    "slug": "xa-viet-an",
+    "name": "Xã Việt An",
+    "type": "Xã",
+    "title": "Xã Việt An - Đà Nẵng",
+    "introduction": "Xã Việt An (mới) được sáp nhập từ các xã Thăng Phước, Bình Sơn, Quế Thọ và Bình Lâm (cũ), nằm ở vùng bán sơn địa phía Đông khu vực Hiệp Đức, tiếp giáp trực tiếp với Tiên Phước và Thăng Bình. Xã nổi bật với mô hình kinh tế vườn đồi cây ăn quả, trồng rừng gỗ lớn và bảo tồn các di tích lịch sử cách mạng địa phương.",
+    "mergedFrom": [
+      "Thăng Phước",
+      "Bình Sơn",
+      "Quế Thọ",
+      "Bình Lâm (cũ)"
+    ],
+    "areaKm2": 154.2,
+    "population": 16890,
+    "density": 110,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "154,20 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "16.890 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng bán sơn địa cửa ngõ kết nối Tiên Phước với Hiệp Đức, phát triển kinh tế vườn đồi."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Sơn Cẩm Hà."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Phước Trà."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Tiên Phước."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Hiệp Đức."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-viet-an/1.webp",
+        "label": "Hình 86.1",
+        "caption": "Mô hình kinh tế vườn đồi cây ăn quả và rừng trồng gỗ lớn tại xã Việt An",
+        "alt": "Mô hình kinh tế vườn đồi cây ăn quả và rừng trồng gỗ lớn tại xã Việt An"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-viet-an/2.webp",
+        "label": "Hình 86.2",
+        "caption": "Hồ thủy lợi Việt An phục vụ sản xuất nông nghiệp và điều hòa sinh thái vùng",
+        "alt": "Hồ thủy lợi Việt An phục vụ sản xuất nông nghiệp và điều hòa sinh thái vùng"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "mapId": 86,
+    "docNo": 87,
+    "slug": "xa-phuoc-tra",
+    "name": "Xã Phước Trà",
+    "type": "Xã",
+    "title": "Xã Phước Trà - Đà Nẵng",
+    "introduction": "Xã Phước Trà (mới) được sáp nhập từ các xã Sông Trà, Phước Gia và Phước Trà (cũ), nằm ở vùng núi phía Nam khu vực Hiệp Đức, là vùng đất lịch sử anh hùng gắn với Khu di tích căn cứ địa Khu ủy Khu V. Nơi đây là địa bàn cư trú lâu đời của đồng bào Ca Dong, Mơ Nông với những lễ hội truyền thống đậm đà bản sắc.",
+    "mergedFrom": [
+      "Sông Trà",
+      "Phước Gia",
+      "Phước Trà (cũ)"
+    ],
+    "areaKm2": 172.85,
+    "population": 9540,
+    "density": 55,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "172,85 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "9.540 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng cao giàu truyền thống cách mạng từng là căn cứ địa Khu ủy Khu V, giàu bản sắc Ca Dong."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Việt An và xã Tiên Phước."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Phước Hiệp."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Trà My và xã Trà Đốc."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Hiệp Đức."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-phuoc-tra/1.webp",
+        "label": "Hình 87.1",
+        "caption": "Di tích lịch sử căn cứ địa Khu ủy Khu V – niềm tự hào cách mạng của vùng Phước Trà",
+        "alt": "Di tích lịch sử căn cứ địa Khu ủy Khu V – niềm tự hào cách mạng của vùng Phước Trà"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-phuoc-tra/2.webp",
+        "label": "Hình 87.2",
+        "caption": "Cảnh quan núi rừng xanh tươi và bản làng đồng bào Ca Dong tại xã Phước Trà",
+        "alt": "Cảnh quan núi rừng xanh tươi và bản làng đồng bào Ca Dong tại xã Phước Trà"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "mapId": 87,
+    "docNo": 88,
+    "slug": "xa-kham-duc",
+    "name": "Xã Khâm Đức",
+    "type": "Xã",
+    "title": "Xã Khâm Đức - Đà Nẵng",
+    "introduction": "Xã Khâm Đức (mới) được sáp nhập từ thị trấn Khâm Đức và xã Phước Xuân (cũ), là trung tâm hành chính, kinh tế, thương mại và dịch vụ của toàn vùng cao Phước Sơn, tọa lạc trên tuyến đường Hồ Chí Minh huyền thoại. Địa phương gắn liền với Di tích lịch sử Chiến thắng Khâm Đức và giàu tiềm năng phát triển lâm nghiệp, dược liệu.",
+    "mergedFrom": [
+      "Khâm Đức",
+      "Phước Xuân (cũ)"
+    ],
+    "areaKm2": 248.6,
+    "population": 12680,
+    "density": 51,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "248,60 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "12.680 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã trung tâm vùng cao Phước Sơn trên đường Hồ Chí Minh, gắn liền với chiến thắng Khâm Đức lịch sử."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Phước Hiệp."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Phước Năng."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Phước Chánh."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Bến Giằng."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-kham-duc/1.webp",
+        "label": "Hình 88.1",
+        "caption": "Tượng đài Chiến thắng Khâm Đức – dấu ấn lịch sử hào hùng trên tuyến đường Hồ Chí Minh",
+        "alt": "Tượng đài Chiến thắng Khâm Đức – dấu ấn lịch sử hào hùng trên tuyến đường Hồ Chí Minh"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-kham-duc/2.webp",
+        "label": "Hình 88.2",
+        "caption": "Trung tâm đô thị miền núi Khâm Đức sầm uất giữa núi rừng vùng cao Phước Sơn",
+        "alt": "Trung tâm đô thị miền núi Khâm Đức sầm uất giữa núi rừng vùng cao Phước Sơn"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "mapId": 88,
+    "docNo": 89,
+    "slug": "xa-phuoc-nang",
+    "name": "Xã Phước Năng",
+    "type": "Xã",
+    "title": "Xã Phước Năng - Đà Nẵng",
+    "introduction": "Xã Phước Năng (mới) được sáp nhập từ các xã Phước Đức, Phước Mỹ và Phước Năng (cũ), nằm ở cửa ngõ phía Tây Nam của thành phố Đà Nẵng trên tuyến đường Hồ Chí Minh và đèo Lò Xo hùng vĩ giáp tỉnh Quảng Ngãi. Địa phương có độ che phủ rừng tự nhiên cao, là nơi lưu giữ văn hóa nhà dài, cồng chiêng đặc sắc của đồng bào Giẻ Triêng.",
+    "mergedFrom": [
+      "Phước Đức",
+      "Phước Mỹ",
+      "Phước Năng (cũ)"
+    ],
+    "areaKm2": 265.4,
+    "population": 6450,
+    "density": 24,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "265,40 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "6.450 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã cửa ngõ phía Tây Nam trên tuyến đường Hồ Chí Minh và đèo Lò Xo, cư trú của đồng bào Giẻ Triêng."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Khâm Đức và xã Phước Chánh."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã La Êê."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp tỉnh Quảng Ngãi."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Đắc Pring."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-phuoc-nang/1.webp",
+        "label": "Hình 89.1",
+        "caption": "Cung đường Hồ Chí Minh qua đèo Lò Xo hùng vĩ giữa đại ngàn xã Phước Năng",
+        "alt": "Cung đường Hồ Chí Minh qua đèo Lò Xo hùng vĩ giữa đại ngàn xã Phước Năng"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-phuoc-nang/2.webp",
+        "label": "Hình 89.2",
+        "caption": "Nhà dài truyền thống và nét văn hóa đặc sắc của đồng bào dân tộc Giẻ Triêng",
+        "alt": "Nhà dài truyền thống và nét văn hóa đặc sắc của đồng bào dân tộc Giẻ Triêng"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "mapId": 89,
+    "docNo": 90,
+    "slug": "xa-phuoc-chanh",
+    "name": "Xã Phước Chánh",
+    "type": "Xã",
+    "title": "Xã Phước Chánh - Đà Nẵng",
+    "introduction": "Xã Phước Chánh (mới) được sáp nhập từ xã Phước Công và xã Phước Chánh (cũ), tọa lạc ở vùng núi cao phía Nam khu vực Phước Sơn, có địa hình núi non trùng điệp và hệ thống suối thác tự nhiên trong lành. Người dân địa phương phát triển kinh tế trồng rừng, cây dược liệu bản địa và bảo tồn văn hóa truyền thống Giẻ Triêng.",
+    "mergedFrom": [
+      "Phước Công",
+      "Phước Chánh (cũ)"
+    ],
+    "areaKm2": 107.56,
+    "population": 4466,
+    "density": 42,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "107,56 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "4.466 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng cao giàu tài nguyên rừng tự nhiên, phát triển lâm nghiệp, dược liệu và văn hóa Giẻ Triêng."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Phước Thành."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Phước Năng."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp tỉnh Quảng Ngãi."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Khâm Đức."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-phuoc-chanh/1.webp",
+        "label": "Hình 90.1",
+        "caption": "Cảnh quan núi rừng nguyên sinh và thác nước tự nhiên tại vùng cao Phước Chánh",
+        "alt": "Cảnh quan núi rừng nguyên sinh và thác nước tự nhiên tại vùng cao Phước Chánh"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-phuoc-chanh/2.webp",
+        "label": "Hình 90.2",
+        "caption": "Vùng trồng cây dược liệu và kinh tế lâm nghiệp bền vững của người dân địa phương",
+        "alt": "Vùng trồng cây dược liệu và kinh tế lâm nghiệp bền vững của người dân địa phương"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "mapId": 90,
+    "docNo": 91,
+    "slug": "xa-phuoc-thanh",
+    "name": "Xã Phước Thành",
+    "type": "Xã",
+    "title": "Xã Phước Thành - Đà Nẵng",
+    "introduction": "Xã Phước Thành (mới) được sáp nhập từ các xã Phước Lộc, Phước Kim và Phước Thành (cũ), nằm ở vùng núi cao phía Đông Nam khu vực Phước Sơn, tiếp giáp với vùng cao Trà My. Xã sở hữu tài nguyên rừng tự nhiên phong phú, phát triển mạnh mô hình trồng quế, sa nhân tím, sâm dây và chăn nuôi gia súc bản địa dưới tán rừng.",
+    "mergedFrom": [
+      "Phước Lộc",
+      "Phước Kim",
+      "Phước Thành (cũ)"
+    ],
+    "areaKm2": 228.3,
+    "population": 5790,
+    "density": 25,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "228,30 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "5.790 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã vùng cao có thế mạnh trồng quế, sa nhân tím và chăn nuôi dưới tán rừng tự nhiên."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Trà Leng."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Phước Chánh."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp tỉnh Quảng Ngãi."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Phước Hiệp."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-phuoc-thanh/1.webp",
+        "label": "Hình 91.1",
+        "caption": "Bản làng vùng cao Phước Thành bình yên giữa những dãy núi trùng điệp mây phủ",
+        "alt": "Bản làng vùng cao Phước Thành bình yên giữa những dãy núi trùng điệp mây phủ"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-phuoc-thanh/2.webp",
+        "label": "Hình 91.2",
+        "caption": "Mô hình phát triển cây dược liệu dưới tán rừng tự nhiên tại xã Phước Thành",
+        "alt": "Mô hình phát triển cây dược liệu dưới tán rừng tự nhiên tại xã Phước Thành"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "mapId": 91,
+    "docNo": 92,
+    "slug": "xa-phuoc-hiep",
+    "name": "Xã Phước Hiệp",
+    "type": "Xã",
+    "title": "Xã Phước Hiệp - Đà Nẵng",
+    "introduction": "Xã Phước Hiệp (mới) được sáp nhập từ xã Phước Hòa và xã Phước Hiệp (cũ), nằm ở cửa ngõ phía Đông vùng cao Phước Sơn dọc theo tuyến Quốc lộ 14E và lưu vực sông Tranh. Địa phương phát triển hài hòa giữa kinh tế lâm nghiệp, trồng cây ăn quả, thủy điện sạch và giữ gìn bản sắc văn hóa đồng bào Giẻ Triêng.",
+    "mergedFrom": [
+      "Phước Hòa",
+      "Phước Hiệp (cũ)"
+    ],
+    "areaKm2": 340.05,
+    "population": 4529,
+    "density": 13,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "340,05 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "4.529 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã miền núi gắn với lưu vực sông Tranh và Quốc lộ 14E, phát triển nông – lâm nghiệp kết hợp."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp xã Hiệp Đức và xã Phước Trà."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp xã Khâm Đức."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp xã Phước Thành và xã Trà Đốc."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp xã Bến Giằng."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-phuoc-hiep/1.webp",
+        "label": "Hình 92.1",
+        "caption": "Tuyến Quốc lộ 14E uốn lượn qua những dãy núi xanh mát tại xã Phước Hiệp",
+        "alt": "Tuyến Quốc lộ 14E uốn lượn qua những dãy núi xanh mát tại xã Phước Hiệp"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-phuoc-hiep/2.webp",
+        "label": "Hình 92.2",
+        "caption": "Lưu vực sông Tranh và vùng sản xuất nông – lâm nghiệp kết hợp tại Phước Hiệp",
+        "alt": "Lưu vực sông Tranh và vùng sản xuất nông – lâm nghiệp kết hợp tại Phước Hiệp"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "mapId": 92,
+    "docNo": 94,
+    "slug": "dac-khu-hoang-sa",
+    "name": "Đặc khu Hoàng Sa",
+    "type": "Đặc khu",
+    "title": "Đặc khu Hoàng Sa - Đà Nẵng",
+    "introduction": "Đặc khu Hoàng Sa (mới) được thành lập trên cơ sở sắp xếp, chuyển đổi huyện Hoàng Sa thành đặc khu trực thuộc thành phố Đà Nẵng, là đơn vị hành chính hải đảo đặc thù bao gồm quần đảo Hoàng Sa nằm ở vùng Bắc Biển Đông (gồm các nhóm đảo An Vĩnh và Lưỡi Liềm). Quần đảo có vị trí chiến lược đặc biệt quan trọng về quốc phòng, an ninh, kinh tế biển và khẳng định chủ quyền thiêng liêng không thể tách rời của Việt Nam.",
+    "mergedFrom": [],
+    "areaKm2": 305.0,
+    "population": null,
+    "density": null,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "305,00 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "Đặc thù"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Đơn vị hành chính hải đảo đặc thù ở Biển Đông, khẳng định chủ quyền biển đảo thiêng liêng của Tổ quốc."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "nằm ở vùng Bắc Biển Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "cách đất liền thành phố Đà Nẵng khoảng 170 hải lý về phía Đông."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "nằm ở vùng Bắc Biển Đông."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "nằm ở vùng Bắc Biển Đông."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/dac-khu-hoang-sa/1.webp",
+        "label": "Hình 94.1",
+        "caption": "Nhà trưng bày Hoàng Sa – biểu tượng khẳng định chủ quyền biển đảo thiêng liêng của Việt Nam",
+        "alt": "Nhà trưng bày Hoàng Sa – biểu tượng khẳng định chủ quyền biển đảo thiêng liêng của Việt Nam"
+      },
+      {
+        "src": "/assets/images/xa-phuong/dac-khu-hoang-sa/2.webp",
+        "label": "Hình 94.2",
+        "caption": "Quần đảo Hoàng Sa – phần lãnh thổ hải đảo thiêng liêng của Tổ quốc giữa Biển Đông",
+        "alt": "Quần đảo Hoàng Sa – phần lãnh thổ hải đảo thiêng liêng của Tổ quốc giữa Biển Đông"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "mapId": 93,
+    "docNo": 32,
+    "slug": "xa-tam-hai",
+    "name": "Xã Tam Hải",
+    "type": "Xã",
+    "title": "Xã Tam Hải - Đà Nẵng",
+    "introduction": "Xã Tam Hải (giữ nguyên, không thực hiện sắp xếp) là xã đảo nằm hoàn toàn tách biệt ở cửa biển Kỳ Hà, được bao bọc bởi Biển Đông và sông Trường Giang. Nơi đây nổi tiếng với thắng cảnh ghềnh đá đen Bàn Than kỳ thú có niên đại hàng trăm triệu năm và nét văn hóa ngư dân miền biển mộc mạc.",
+    "mergedFrom": [],
+    "areaKm2": 15.67,
+    "population": 9840,
+    "density": 628,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "15,67 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "9.840 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã đảo độc đáo ở cửa biển Kỳ Hà, nổi tiếng với thắng cảnh ghềnh đá Bàn Than và làng bích họa."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp Biển Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp sông Trường Giang và xã Núi Thành."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp cửa biển Kỳ Hà và xã Núi Thành."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp Biển Đông."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-tam-hai/1.webp",
+        "label": "Hình 32.1",
+        "caption": "Ghềnh đá Bàn Than với các khối đá đen xếp tầng kỳ vĩ bên bờ biển xã đảo Tam Hải",
+        "alt": "Ghềnh đá Bàn Than với các khối đá đen xếp tầng kỳ vĩ bên bờ biển xã đảo Tam Hải"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-tam-hai/2.webp",
+        "label": "Hình 32.2",
+        "caption": "Toàn cảnh xã đảo Tam Hải xanh mát giữa cửa biển Kỳ Hà và sông Trường Giang",
+        "alt": "Toàn cảnh xã đảo Tam Hải xanh mát giữa cửa biển Kỳ Hà và sông Trường Giang"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "mapId": 94,
+    "docNo": 93,
+    "slug": "xa-tan-hiep",
+    "name": "Xã Tân Hiệp",
+    "type": "Xã",
+    "title": "Xã Tân Hiệp - Đà Nẵng",
+    "introduction": "Xã Tân Hiệp (giữ nguyên, không thực hiện sắp xếp – Cù Lao Chàm) là xã đảo duy nhất nằm ở cụm đảo Cù Lao Chàm ngoài khơi Biển Đông, được UNESCO công nhận là Khu dự trữ sinh quyển thế giới. Nơi đây nổi tiếng với hệ sinh thái biển đa dạng, rạn san hô tuyệt đẹp, mô hình du lịch xanh nói không với túi ni-lông và các di tích lịch sử lâu đời.",
+    "mergedFrom": [],
+    "areaKm2": 15.49,
+    "population": 2615,
+    "density": 169,
+    "facts": [
+      {
+        "label": "Diện tích tự nhiên:",
+        "value": "15,49 km²"
+      },
+      {
+        "label": "Quy mô dân số:",
+        "value": "2.615 người"
+      },
+      {
+        "label": "Đặc điểm hành chính:",
+        "value": "Xã đảo duy nhất nằm ở cụm đảo Cù Lao Chàm – Khu dự trữ sinh quyển thế giới được UNESCO công nhận."
+      }
+    ],
+    "geography": [
+      {
+        "label": "Phía Đông:",
+        "value": "giáp Biển Đông."
+      },
+      {
+        "label": "Phía Tây:",
+        "value": "giáp Biển Đông (cách đất liền phường Hội An Đông khoảng 15 km)."
+      },
+      {
+        "label": "Phía Nam:",
+        "value": "giáp Biển Đông."
+      },
+      {
+        "label": "Phía Bắc:",
+        "value": "giáp Biển Đông."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/images/xa-phuong/xa-tan-hiep/1.webp",
+        "label": "Hình 93.1",
+        "caption": "Toàn cảnh cụm đảo Cù Lao Chàm xanh ngọc bích giữa Biển Đông – Khu dự trữ sinh quyển thế giới",
+        "alt": "Toàn cảnh cụm đảo Cù Lao Chàm xanh ngọc bích giữa Biển Đông – Khu dự trữ sinh quyển thế giới"
+      },
+      {
+        "src": "/assets/images/xa-phuong/xa-tan-hiep/2.webp",
+        "label": "Hình 93.2",
+        "caption": "Bãi Ông – Bãi Làng Cù Lao Chàm và khu bảo tồn biển đa dạng sinh học tại xã Tân Hiệp",
+        "alt": "Bãi Ông – Bãi Làng Cù Lao Chàm và khu bảo tồn biển đa dạng sinh học tại xã Tân Hiệp"
+      }
+    ]
+  }
+]

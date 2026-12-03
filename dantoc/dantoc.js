@@ -16,10 +16,6 @@ const modalTitle = document.getElementById("modalTitle");
 const modalBody = document.getElementById("modalBody");
 const closeModalButton = document.getElementById("closeModalButton");
 
-const menuToggle = document.getElementById("menuToggle");
-const mainNavigation = document.getElementById("mainNavigation");
-const menuIcon = document.getElementById("menuIcon");
-
 let previousFocusedElement = null;
 
 // ================= UTILITIES =================
@@ -159,7 +155,7 @@ function renderEthnicGroups(keyword = "") {
 
         const otherNames = createElement(
             "p",
-            "mt-1 text-xs high-1 leading-5 text-slate-500 sm:text-sm",
+            "mt-1 text-xs leading-5 text-slate-500 sm:text-sm",
             group.other || ""
         );
 
@@ -633,34 +629,6 @@ document.addEventListener("keydown", event => {
         }
     }
 });
-
-// ================= MOBILE NAVIGATION =================
-
-if (menuToggle && mainNavigation && menuIcon) {
-    menuToggle.addEventListener("click", () => {
-        const isExpanded =
-            menuToggle.getAttribute("aria-expanded") === "true";
-
-        menuToggle.setAttribute("aria-expanded", String(!isExpanded));
-        mainNavigation.classList.toggle("hidden", isExpanded);
-
-        menuIcon.classList.toggle("fa-bars", isExpanded);
-        menuIcon.classList.toggle("fa-xmark", !isExpanded);
-    });
-
-    // Đóng menu khi chọn liên kết trên điện thoại.
-    mainNavigation.querySelectorAll("a").forEach(link => {
-        link.addEventListener("click", () => {
-            if (window.innerWidth < 1024) {
-                mainNavigation.classList.add("hidden");
-                menuToggle.setAttribute("aria-expanded", "false");
-
-                menuIcon.classList.remove("fa-xmark");
-                menuIcon.classList.add("fa-bars");
-            }
-        });
-    });
-}
 
 // ================= INITIALIZE =================
 

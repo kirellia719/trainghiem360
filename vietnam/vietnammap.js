@@ -52,10 +52,6 @@
     const provinceInfo = document.getElementById("provinceInfo");
     const closePanel = document.getElementById("closePanel");
 
-    const zoomInButton = document.getElementById("zoomIn");
-    const zoomOutButton = document.getElementById("zoomOut");
-    const resetButton = document.getElementById("resetZoom");
-
     if (!mapObject || !wrapper) {
         console.error(
             "[MapZoom] Không tìm thấy #map hoặc #mapWrapper."
@@ -342,7 +338,6 @@
             createTransformGroup();
             addProvinceLabels();
             setupProvinceInteractions();
-            setupMapControls();
             setupSearch();
             setupPanel();
             setupPanAndZoom();
@@ -849,26 +844,6 @@
         applyTransform();
     }
 
-    function zoomIn() {
-        const rect = getWrapperRect();
-
-        zoomAt(
-            rect.left + rect.width / 2,
-            rect.top + rect.height / 2,
-            scale * CONFIG.zoomStep
-        );
-    }
-
-    function zoomOut() {
-        const rect = getWrapperRect();
-
-        zoomAt(
-            rect.left + rect.width / 2,
-            rect.top + rect.height / 2,
-            scale / CONFIG.zoomStep
-        );
-    }
-
     function zoomTo(options = {}) {
         const nextScale = clamp(
             Number(options.scale ?? CONFIG.provinceScale.desktop),
@@ -980,16 +955,6 @@
 
         applyTransform();
         showProvinceLabel(null);
-    }
-
-    // =====================================================
-    // 11. NÚT ĐIỀU KHIỂN
-    // =====================================================
-
-    function setupMapControls() {
-        zoomInButton?.addEventListener("click", zoomIn);
-        zoomOutButton?.addEventListener("click", zoomOut);
-        resetButton?.addEventListener("click", resetMap);
     }
 
     // =====================================================

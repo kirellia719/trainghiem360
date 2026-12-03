@@ -1,0 +1,1001 @@
+{
+  "1": {
+    "id": "eN7gKhyI4npGzk7hJN6LWg",
+    "lat": 16.07102,
+    "lng": 108.217798,
+    "address": "57 Lê Duẩn",
+    "date": [
+      2026,
+      6
+    ],
+    "landmark": "Bảo tàng Mỹ thuật Đà Nẵng",
+    "distanceKm": 0.03
+  },
+  "2": {
+    "id": "0_Vgy2ZMRF01rnxxdfKGGg",
+    "lat": 16.038089,
+    "lng": 108.225379,
+    "address": "2 Phan Đăng Lưu",
+    "date": [
+      2026,
+      6
+    ],
+    "landmark": "Công viên Châu Á",
+    "distanceKm": 0.01
+  },
+  "3": {
+    "id": "NsPQtAfWcCAbx9gE_Bonkg",
+    "lat": 16.072618,
+    "lng": 108.191832,
+    "address": "Nguyễn Tất Thành",
+    "date": [
+      2026,
+      2
+    ],
+    "landmark": "Công viên Biển Hà Khê",
+    "distanceKm": 0.02
+  },
+  "4": {
+    "id": "Uc65XtqpfqR1ut38A1QICQ",
+    "lat": 16.058992,
+    "lng": 108.176673,
+    "address": "59 Hòa An 1",
+    "date": [
+      2021,
+      3
+    ],
+    "landmark": "Chợ Hòa An",
+    "distanceKm": 0.04
+  },
+  "5": {
+    "id": "pKnvakpv0M5ogXeUjl-26Q",
+    "lat": 16.061112,
+    "lng": 108.22771,
+    "address": "Cầu Rồng",
+    "date": [
+      2026,
+      3
+    ],
+    "landmark": "Cầu Rồng",
+    "distanceKm": 0.0
+  },
+  "6": {
+    "id": "qcoC73Qu-5_-buLBnBp1xA",
+    "lat": 16.099564,
+    "lng": 108.278625,
+    "address": "Đà Nẵng",
+    "date": [
+      2022,
+      6
+    ],
+    "landmark": "Chùa Linh Ứng Bãi Bụt",
+    "distanceKm": 0.07
+  },
+  "7": {
+    "id": "VTvLqgVvtDjSXFlbcmx5pw",
+    "lat": 16.002837,
+    "lng": 108.263613,
+    "address": "Hòn Thủy Sơn",
+    "date": [
+      2021,
+      3
+    ],
+    "landmark": "Danh thắng Ngũ Hành Sơn",
+    "distanceKm": 0.11
+  },
+  "8": {
+    "id": "bq-PUaxQ-jZVb14szjBfEw",
+    "lat": 16.056707,
+    "lng": 108.172502,
+    "address": "Cao Sơn Pháo",
+    "date": [
+      2020,
+      2
+    ],
+    "landmark": "Bến xe Trung tâm Đà Nẵng",
+    "distanceKm": 0.02
+  },
+  "9": {
+    "id": "k_bsETrPihrGGdjDQLtqyg",
+    "lat": 16.118,
+    "lng": 108.129908,
+    "address": "Đà Nẵng",
+    "date": [
+      2021,
+      7
+    ],
+    "landmark": "Bãi biển Nam Ô",
+    "distanceKm": 0.12
+  },
+  "10": {
+    "id": "XozB8-k0uB9Mp_fgg7cguQ",
+    "lat": 16.093631,
+    "lng": 108.08572,
+    "address": "Đường Trung Tâm",
+    "date": [
+      2026,
+      3
+    ],
+    "landmark": "Khu Công nghệ cao Đà Nẵng",
+    "distanceKm": 0.01
+  },
+  "11": {
+    "id": "Jasd81f3UIPkCI4TKU6UtA",
+    "lat": 16.008936,
+    "lng": 108.206909,
+    "address": "Cầu Cẩm Lệ",
+    "date": [
+      2026,
+      2
+    ],
+    "landmark": "Cầu Cẩm Lệ",
+    "distanceKm": 0.01
+  },
+  "12": {
+    "id": "EXmQDtAOMBGsL2ArEYifpg",
+    "lat": 16.018899,
+    "lng": 108.229966,
+    "address": "Đà Nẵng",
+    "date": [
+      2026,
+      2
+    ],
+    "landmark": "Khu đô thị Hòa Xuân",
+    "distanceKm": 0.01
+  },
+  "13": {
+    "id": "rA8EtsdWFsoCDPt1Efbtug",
+    "lat": 15.566777,
+    "lng": 108.494937,
+    "address": "50 Trần Cao Vân",
+    "date": [
+      2022,
+      6
+    ],
+    "landmark": "Chợ Tam Kỳ",
+    "distanceKm": 0.02
+  },
+  "14": {
+    "id": "cQc0TqfVpA2a6GbdxEjozw",
+    "lat": 15.58398,
+    "lng": 108.510538,
+    "address": "Đà Nẵng",
+    "date": [
+      2019,
+      7
+    ],
+    "landmark": "Tượng đài Mẹ Việt Nam Anh hùng",
+    "distanceKm": 0.03
+  },
+  "15": {
+    "id": "HExTHn21Y2AYS5BSX7Gm0w",
+    "lat": 15.554911,
+    "lng": 108.512141,
+    "address": "Vươn Cừa",
+    "date": [
+      2020,
+      11
+    ],
+    "landmark": "Làng sinh thái Hương Trà",
+    "distanceKm": 0.02
+  },
+  "16": {
+    "id": "F69a4_Xw2pm_g40L0EpMxw",
+    "lat": 15.619914,
+    "lng": 108.468452,
+    "address": "Đà Nẵng",
+    "date": [
+      2022,
+      6
+    ],
+    "landmark": "Khu công nghiệp Tam Thăng",
+    "distanceKm": 0.0
+  },
+  "17": {
+    "id": "okTuEd4DnVFtINYdnS3hFQ",
+    "lat": 15.88844,
+    "lng": 108.25456,
+    "address": "13 Hoàng Diệu",
+    "date": [
+      2026,
+      3
+    ],
+    "landmark": "Bảo tàng Điện Bàn",
+    "distanceKm": 0.01
+  },
+  "18": {
+    "id": "VfAntrq_ODZuchX0fq-zWA",
+    "lat": 15.926983,
+    "lng": 108.322052,
+    "address": "Đà Nẵng",
+    "date": [
+      2020,
+      2
+    ],
+    "landmark": "Bãi biển Hà My",
+    "distanceKm": 0.05
+  },
+  "19": {
+    "id": "eX-3PPS8VplND9x5UspjFA",
+    "lat": 15.929344,
+    "lng": 108.225027,
+    "address": "Đà Nẵng",
+    "date": [
+      2020,
+      2
+    ],
+    "landmark": "Làng Thanh Quýt",
+    "distanceKm": 0.03
+  },
+  "20": {
+    "id": "cCLr9egArsOj72Qtbxhe9g",
+    "lat": 15.921854,
+    "lng": 108.165573,
+    "address": "ĐT605",
+    "date": [
+      2026,
+      3
+    ],
+    "landmark": "Di tích Bồ Bồ",
+    "distanceKm": 0.04
+  },
+  "21": {
+    "id": "kQwWYQrt-Rw2bURaWJdDiQ",
+    "lat": 15.877127,
+    "lng": 108.326148,
+    "address": "180 Trần Phú",
+    "date": [
+      2021,
+      12
+    ],
+    "landmark": "Chùa Cầu",
+    "distanceKm": 0.01
+  },
+  "22": {
+    "id": "8MbJIJYUBsQOCnxd1h6N7g",
+    "lat": 15.878278,
+    "lng": 108.372518,
+    "address": "Đà Nẵng",
+    "date": [
+      2020,
+      2
+    ],
+    "landmark": "Rừng dừa Bảy Mẫu",
+    "distanceKm": 0.01
+  },
+  "23": {
+    "id": "IB7mpZwdHp_3DE7gjbCKew",
+    "lat": 15.877913,
+    "lng": 108.300381,
+    "address": "14 Phạm Phán",
+    "date": [
+      2020,
+      2
+    ],
+    "landmark": "Làng gốm Thanh Hà",
+    "distanceKm": 0.02
+  },
+  "24": {
+    "id": "k68gQt6rV43o4UDW7dv3dg",
+    "lat": 15.967646,
+    "lng": 108.019819,
+    "address": "QL14G",
+    "date": [
+      2026,
+      3
+    ],
+    "landmark": "Khu du lịch Núi Thần Tài",
+    "distanceKm": 0.02
+  },
+  "25": {
+    "id": "Lqutdck3WroScNT7mqrw-A",
+    "lat": 15.957675,
+    "lng": 108.174036,
+    "address": "Đà Nẵng",
+    "date": [
+      2021,
+      6
+    ],
+    "landmark": "Chợ Hòa Tiến",
+    "distanceKm": 0.03
+  },
+  "26": {
+    "id": "hkuHX_FmrqY4JPQfJeGJvg",
+    "lat": 16.025905,
+    "lng": 108.034036,
+    "address": "Đà Nẵng",
+    "date": [
+      2022,
+      6
+    ],
+    "landmark": "Khu vực Bà Nà Hills",
+    "distanceKm": 0.0
+  },
+  "27": {
+    "id": "zN7ukE58iYab8JnCpW8KwA",
+    "lat": 15.47161,
+    "lng": 108.684601,
+    "address": "Kỳ Hà",
+    "date": [
+      2025,
+      3
+    ],
+    "landmark": "Cảng Kỳ Hà",
+    "distanceKm": 0.23
+  },
+  "28": {
+    "id": "OrGOkxrE9ofbzgYcvBklsg",
+    "lat": 15.412514,
+    "lng": 108.640736,
+    "address": "ĐT617",
+    "date": [
+      2025,
+      2
+    ],
+    "landmark": "Chợ Tam Mỹ",
+    "distanceKm": 0.24
+  },
+  "29": {
+    "id": "JcpPvDKVR3wbRqfdO7NCMw",
+    "lat": 15.493564,
+    "lng": 108.544663,
+    "address": "Đà Nẵng",
+    "date": [
+      2022,
+      6
+    ],
+    "landmark": "Khu công nghiệp Tam Anh",
+    "distanceKm": 0.64
+  },
+  "30": {
+    "id": "2pTOEalDtBO3_4P5YkCTgg",
+    "lat": 15.440216,
+    "lng": 108.471442,
+    "address": "Đà Nẵng",
+    "date": [
+      2020,
+      2
+    ],
+    "landmark": "Hồ Phú Ninh",
+    "distanceKm": 0.0
+  },
+  "31": {
+    "id": "cD-QZBapiTzc0aqauDhbvQ",
+    "lat": 15.548693,
+    "lng": 108.587336,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      3
+    ],
+    "landmark": "Bãi biển Tam Tiến",
+    "distanceKm": 0.06
+  },
+  "32": {
+    "id": "_6pWMPNhKvoKiBMauTzJlw",
+    "lat": 15.591284,
+    "lng": 108.378022,
+    "address": "Đ. Lê Văn Sỹ",
+    "date": [
+      2022,
+      6
+    ],
+    "distanceKm": 0.31
+  },
+  "33": {
+    "id": "U8pKXkzzVIWqRM0YAR7tnA",
+    "lat": 15.551398,
+    "lng": 108.414853,
+    "address": "160 Huỳnh Thúc Kháng",
+    "date": [
+      2025,
+      3
+    ],
+    "distanceKm": 0.06
+  },
+  "34": {
+    "id": "_2JTNj74nUnj1_aKmoo_pQ",
+    "lat": 15.481638,
+    "lng": 108.431527,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      3
+    ],
+    "distanceKm": 1.12
+  },
+  "35": {
+    "id": "mlAxY6q45u6_sZO7KhfTuA",
+    "lat": 15.446192,
+    "lng": 108.203892,
+    "address": "Lãnh Ngọc Hiệp",
+    "date": [
+      2020,
+      2
+    ],
+    "distanceKm": 0.27
+  },
+  "36": {
+    "id": "FyQmmChny6qSfVmXHr0lYg",
+    "lat": 15.493114,
+    "lng": 108.338657,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      3
+    ],
+    "distanceKm": 0.87
+  },
+  "37": {
+    "id": "uEf7tMtF9gBFWKzK0d4Chw",
+    "lat": 15.434527,
+    "lng": 108.319445,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      2
+    ],
+    "distanceKm": 0.7
+  },
+  "38": {
+    "id": "xyju2-On2pLinoH4lbL6ow",
+    "lat": 15.53903,
+    "lng": 108.258421,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      3
+    ],
+    "distanceKm": 0.33
+  },
+  "39": {
+    "id": "LbAC7BuPEvbeXFZ1vbi-sg",
+    "lat": 15.35627,
+    "lng": 108.376958,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      3
+    ],
+    "distanceKm": 1.86
+  },
+  "40": {
+    "id": "8UYl9MXrnLiNd1dz52q7TA",
+    "lat": 15.176517,
+    "lng": 108.184205,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      2
+    ],
+    "distanceKm": 7.32
+  },
+  "41": {
+    "id": "A8EDp06BRuiQoXSUz-tNKQ",
+    "lat": 15.242142,
+    "lng": 108.174967,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      2
+    ],
+    "distanceKm": 1.79
+  },
+  "42": {
+    "id": "hHjCPRXnxTzWWV-6YtpV9Q",
+    "lat": 15.316736,
+    "lng": 108.122814,
+    "address": "QL40B",
+    "date": [
+      2025,
+      2
+    ],
+    "distanceKm": 7.48
+  },
+  "43": {
+    "id": "ygGyrK0oUKJQGyp7KjSsPw",
+    "lat": 15.339653,
+    "lng": 108.219468,
+    "address": "52 Phan Châu Trinh",
+    "date": [
+      2025,
+      2
+    ],
+    "distanceKm": 0.09
+  },
+  "44": {
+    "id": "AgzSI48F5KJMmoEOfBcS0Q",
+    "lat": 15.135316,
+    "lng": 108.137187,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      2
+    ],
+    "distanceKm": 1.91
+  },
+  "45": {
+    "id": "-tLP78dBrWUPemi2EGYRIA",
+    "lat": 15.143102,
+    "lng": 108.109341,
+    "address": "QL. 40B",
+    "date": [
+      2025,
+      2
+    ],
+    "distanceKm": 5.59
+  },
+  "46": {
+    "id": "qXj-9sOgfxeHVEEzFiTkhg",
+    "lat": 15.146923,
+    "lng": 108.196325,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      2
+    ],
+    "distanceKm": 6.78
+  },
+  "47": {
+    "id": "z4WHblGqLTzf2t9JvswPhw",
+    "lat": 14.994482,
+    "lng": 108.062357,
+    "address": "QL40B",
+    "date": [
+      2025,
+      3
+    ],
+    "distanceKm": 3.95
+  },
+  "48": {
+    "id": "RgjEwfPP_T3swPdEE-E3Rg",
+    "lat": 15.241965,
+    "lng": 108.084089,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      3
+    ],
+    "distanceKm": 9.18
+  },
+  "49": {
+    "id": "yCViQR6GoQ9A0r3i69bT-A",
+    "lat": 15.722303,
+    "lng": 108.363242,
+    "address": "Đà Nẵng",
+    "date": [
+      2020,
+      2
+    ],
+    "distanceKm": 0.11
+  },
+  "50": {
+    "id": "-NCh8XJ6omE_Q0Tues4N2g",
+    "lat": 15.772477,
+    "lng": 108.404119,
+    "address": "Đông Trường Giang",
+    "date": [
+      2026,
+      2
+    ],
+    "distanceKm": 0.09
+  },
+  "51": {
+    "id": "EXlZffTwVChm61dyKbrhSw",
+    "lat": 15.684749,
+    "lng": 108.466865,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      2
+    ],
+    "distanceKm": 0.03
+  },
+  "52": {
+    "id": "GcW-KWbQwygRtCBAqBxfQQ",
+    "lat": 15.67209,
+    "lng": 108.420132,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      2
+    ],
+    "distanceKm": 0.05
+  },
+  "53": {
+    "id": "qilP3amJgwoDApLAdXpxqA",
+    "lat": 15.639197,
+    "lng": 108.353692,
+    "address": "Đà Nẵng",
+    "date": [
+      2022,
+      6
+    ],
+    "distanceKm": 0.25
+  },
+  "54": {
+    "id": "5FQFNKbSa6t93wE8xG0c1w",
+    "lat": 15.648749,
+    "lng": 108.289107,
+    "address": "Đà Nẵng",
+    "date": [
+      2020,
+      2
+    ],
+    "distanceKm": 0.22
+  },
+  "55": {
+    "id": "VPwS6nYLgrEy_lC5hYOdnw",
+    "lat": 15.71574,
+    "lng": 108.250913,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      3
+    ],
+    "distanceKm": 0.28
+  },
+  "56": {
+    "id": "osnv4Wa89F-WU-Wx1c6l5w",
+    "lat": 15.669877,
+    "lng": 108.193034,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      3
+    ],
+    "distanceKm": 0.31
+  },
+  "57": {
+    "id": "m5kkUfctJUr5CsXyOzb2FA",
+    "lat": 15.790278,
+    "lng": 108.304156,
+    "address": "Đà Nẵng",
+    "date": [
+      2026,
+      2
+    ],
+    "distanceKm": 0.09
+  },
+  "58": {
+    "id": "BDEjm_jsjDwKL7PvAPJv-Q",
+    "lat": 15.703573,
+    "lng": 108.103118,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      3
+    ],
+    "distanceKm": 0.31
+  },
+  "59": {
+    "id": "VwfeIargPVWVkQH2dcNa_w",
+    "lat": 15.642638,
+    "lng": 107.985678,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      2
+    ],
+    "distanceKm": 0.14
+  },
+  "60": {
+    "id": "6cermfZAsVjgHq7-boP1hg",
+    "lat": 15.841866,
+    "lng": 108.379317,
+    "address": "Đà Nẵng",
+    "date": [
+      2020,
+      2
+    ],
+    "distanceKm": 0.01
+  },
+  "61": {
+    "id": "zdKubXjaxkiaU6d0OxXdMA",
+    "lat": 15.827671,
+    "lng": 108.257855,
+    "address": "3 Nguyễn Văn Trỗi",
+    "date": [
+      2026,
+      3
+    ],
+    "distanceKm": 0.01
+  },
+  "62": {
+    "id": "Gzk5TqZYJaj9ZaqTwWTeJA",
+    "lat": 15.796919,
+    "lng": 108.195447,
+    "address": "Đà Nẵng",
+    "date": [
+      2026,
+      3
+    ],
+    "distanceKm": 1.91
+  },
+  "63": {
+    "id": "M9qEjMEiCKaHbmSQ29hiAw",
+    "lat": 15.791431,
+    "lng": 108.104434,
+    "address": "Đà Nẵng",
+    "date": [
+      2026,
+      3
+    ],
+    "distanceKm": 0.07
+  },
+  "64": {
+    "id": "yUCHgrEQ7854KNd4j-oCRg",
+    "lat": 15.888935,
+    "lng": 108.175743,
+    "address": "295 ĐT609",
+    "date": [
+      2026,
+      3
+    ],
+    "distanceKm": 0.01
+  },
+  "65": {
+    "id": "r8hg5_VKNCTSHnSioHVtVA",
+    "lat": 15.855862,
+    "lng": 108.225662,
+    "address": "57 Điện Trung",
+    "date": [
+      2026,
+      3
+    ],
+    "distanceKm": 0.14
+  },
+  "66": {
+    "id": "gS8607CiCCR-jjJAmz4CFQ",
+    "lat": 15.884064,
+    "lng": 108.111124,
+    "address": "Đà Nẵng",
+    "date": [
+      2020,
+      2
+    ],
+    "distanceKm": 0.02
+  },
+  "67": {
+    "id": "JARgr0X2OhoRIvN3xaI8SQ",
+    "lat": 15.86017,
+    "lng": 108.009416,
+    "address": "Đà Nẵng",
+    "date": [
+      2026,
+      3
+    ],
+    "distanceKm": 0.1
+  },
+  "68": {
+    "id": "ljLNZJGb1HecrqTT5kbW5Q",
+    "lat": 15.81918,
+    "lng": 107.891008,
+    "address": "Cầu Hội Khách",
+    "date": [
+      2026,
+      3
+    ],
+    "distanceKm": 2.91
+  },
+  "69": {
+    "id": "RtPFXGKfgkD6GG1iLeucRQ",
+    "lat": 15.854444,
+    "lng": 108.067856,
+    "address": "Đà Nẵng",
+    "date": [
+      2020,
+      2
+    ],
+    "distanceKm": 0.01
+  },
+  "70": {
+    "id": "jDzQjbKznGlFFl1B-BTaZA",
+    "lat": 15.798318,
+    "lng": 108.02587,
+    "address": "Đà Nẵng",
+    "date": [
+      2026,
+      3
+    ],
+    "distanceKm": 3.8
+  },
+  "71": {
+    "id": "KjUzM_apvgVhbdx0d0CGjA",
+    "lat": 15.749958,
+    "lng": 107.836882,
+    "address": "9 AH17",
+    "date": [
+      2026,
+      2
+    ],
+    "distanceKm": 0.08
+  },
+  "72": {
+    "id": "ZXUJBPM0NnTl7NTgcqBGCg",
+    "lat": 15.676514,
+    "lng": 107.731397,
+    "address": "QL14D",
+    "date": [
+      2026,
+      2
+    ],
+    "distanceKm": 1.05
+  },
+  "73": {
+    "id": "pg6adRmB34-7cJUzMnpZtA",
+    "lat": 15.637702,
+    "lng": 107.550781,
+    "address": "QL14D",
+    "date": [
+      2022,
+      6
+    ],
+    "distanceKm": 5.78
+  },
+  "75": {
+    "id": "o8gKZhRYhnTBd33FxudIbA",
+    "lat": 15.586627,
+    "lng": 107.423399,
+    "address": "QL14D",
+    "date": [
+      2022,
+      6
+    ],
+    "distanceKm": 4.16
+  },
+  "77": {
+    "id": "WwwhlzrarSDrsSZUc44N3Q",
+    "lat": 15.976978,
+    "lng": 107.905296,
+    "address": "Đà Nẵng",
+    "date": [
+      2026,
+      3
+    ],
+    "distanceKm": 1.95
+  },
+  "78": {
+    "id": "QvaOUL0nr99c4NAQbh9ZBQ",
+    "lat": 15.965857,
+    "lng": 107.784246,
+    "address": "QL14G",
+    "date": [
+      2026,
+      3
+    ],
+    "distanceKm": 1.37
+  },
+  "79": {
+    "id": "8Hdp56gguE748vrsiqSoYg",
+    "lat": 15.923828,
+    "lng": 107.648166,
+    "address": "Đà Nẵng",
+    "date": [
+      2026,
+      3
+    ],
+    "distanceKm": 0.05
+  },
+  "80": {
+    "id": "OWWaQGhtcApYVkjsIzksyg",
+    "lat": 15.852856,
+    "lng": 107.705093,
+    "address": "Đà Nẵng",
+    "date": [
+      2026,
+      2
+    ],
+    "distanceKm": 1.54
+  },
+  "81": {
+    "id": "ivXBAMEbISMbA7VtaWUE-A",
+    "lat": 15.94468,
+    "lng": 107.563164,
+    "address": "QL14",
+    "date": [
+      2026,
+      3
+    ],
+    "distanceKm": 2.96
+  },
+  "82": {
+    "id": "8dJPp0-1bUgnIGzHxkOK8g",
+    "lat": 15.934472,
+    "lng": 107.535115,
+    "address": "QL14",
+    "date": [
+      2026,
+      3
+    ],
+    "distanceKm": 8.2
+  },
+  "84": {
+    "id": "iPPdXqP1Ea5BDxPtRTOQYg",
+    "lat": 15.582213,
+    "lng": 108.11682,
+    "address": "121 Hùng Vương",
+    "date": [
+      2025,
+      2
+    ],
+    "distanceKm": 0.03
+  },
+  "85": {
+    "id": "9yjkOIiERsAMWHo9lJVs_g",
+    "lat": 15.5681,
+    "lng": 108.169283,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      3
+    ],
+    "distanceKm": 0.01
+  },
+  "86": {
+    "id": "ygw_fLVHkM0IauQn2TazWA",
+    "lat": 15.482366,
+    "lng": 108.065827,
+    "address": "Trường Sơn Đông",
+    "date": [
+      2025,
+      2
+    ],
+    "distanceKm": 0.03
+  },
+  "87": {
+    "id": "vy0C759OXIHhgcbEHsZhhA",
+    "lat": 15.439919,
+    "lng": 107.78994,
+    "address": "84 Nguyễn Chí Thanh",
+    "date": [
+      2025,
+      3
+    ],
+    "distanceKm": 0.01
+  },
+  "88": {
+    "id": "ejWcBinbnGc-tx-4wcZuxA",
+    "lat": 15.358719,
+    "lng": 107.74426,
+    "address": "CT02",
+    "date": [
+      2025,
+      3
+    ],
+    "distanceKm": 2.21
+  },
+  "89": {
+    "id": "CqIqn75ZF4EWMlRPtTfkMA",
+    "lat": 15.344912,
+    "lng": 107.744553,
+    "address": "CT02",
+    "date": [
+      2025,
+      3
+    ],
+    "distanceKm": 6.85
+  },
+  "91": {
+    "id": "XuBEk_DKUtGhjthOgyLlAw",
+    "lat": 15.45881,
+    "lng": 107.922543,
+    "address": "QL14E",
+    "date": [
+      2025,
+      3
+    ],
+    "distanceKm": 1.33
+  },
+  "93": {
+    "id": "V4fszBCEg0bNkxm0q477hA",
+    "lat": 15.485091,
+    "lng": 108.666618,
+    "address": "Đà Nẵng",
+    "date": [
+      2025,
+      3
+    ],
+    "distanceKm": 1.01
+  }
+}
